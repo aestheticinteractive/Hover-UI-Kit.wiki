@@ -27,6 +27,11 @@ All layouts can contain child layouts of the same shape. A parent layout can con
 
 In some scenarios, a parent layout can support a child layout of a different shape. Each shape defines its own rules for fitting itself within a different parent shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
 
+#### Anchors
+
+Most layouts provide some form of "Anchor" property, which specifies the location of the layout's pivot point. For example, a "bottom-left" anchor will cause the layout to be positioned relative to its lowest, left-most corner. All layouts use a "center" anchor by default. The available anchor types may vary between different layout shapes.
+
+The use of anchors within nested layouts can become confusing. Unless complex anchoring is required, the recommended approach is for child layouts to use the same anchor type as their parent layout.
 
 
 
@@ -44,6 +49,7 @@ This component has several properties:
 - The "SizeX" and "SizeY" property specifies the horizontal and vertical size (respectively) of the layout. For nested layouts, this property is always controlled by the parent layout component.
 - The "Outer Padding" property adds a gap between the outer bounds of the layout and the entire row. This does not increase the size of the layout. Instead, it reduces the amount of space available for the row elements.
 - The "Inner Padding" property adds a gap between each element of the row.
+- The "Anchor" property specifies the location of the layout's pivot point.
 
 #### Rect Relative Sizer
 
@@ -73,7 +79,14 @@ The [`HoverLayoutArcRow`](http://aestheticinteractive.github.io/Hover-VR-Interfa
 
 This component has several properties:
 
-- TODO
+- The "Arrangement" property specifies whether the layout elements should flow clockwise or counter-clockwise.
+- The "OuterRadius" property specifies the radius for the outside edge of the radial shape.
+- The "InnerRadius" property specifies the radius for the inside edge of radial shape.
+- The "ArcDegrees" property specifies the span of the radial shape, from very thin (a few degrees) to a full circle (360 degrees).
+- The "RadiusPadding" property adds a gap between the layout's radii and the row's radii. This does not increase the outer radius of the layout. Instead, it reduces the amount of thickness available for the row elements.
+- The "DegreePadding" property adds a gap between each element of the row. 
+- The "StartingDegree" property rotates the layout.
+- The "RectAnchor" property specifies the location of the layout's pivot point.
 
 #### Arc Stack
 
