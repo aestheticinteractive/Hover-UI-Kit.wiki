@@ -51,10 +51,14 @@ The [`HoverLayoutRectRelativeSizer`](http://aestheticinteractive.github.io/Hover
 
 This component has several properties:
 
-- TODO: make this like the "arc" relative sizer
-- The "Relative Size X" property (when used inside a horizontal row layout) and the "Relative Size Y" property (when used inside a vertical layout) specify the amount of space the element should consume, relative to its siblings. For example, a horizontal row has four items, with relative sizes 4, 1, 1, and 2. The sum of these sizes is 8, so the percentage widths (relative size divided by the sum) of row elements will be 50%, 12.5%, 12.5%, and 25%.
-- The "Relative Size X" property (when used inside a _vertical_ row layout) and the "Relative Size Y" property (when used inside a _horizontal_ layout) function as a multiplier for their original size.
-- The "Relative Position Offset X" and "Relative Position Offset Y" properties specify the amount to offset the element within the layout. These values are relative to the full width (for "Offset X") or full height (for "Offset Y") of the element. For example, an "X" offset of 0.5 will shift the element by 50% of its width to the right. An "X" offset of -2 will shift the element by 200% of its width to the left.
+- The "Relative Size X" property specifies how wide the element should be within the layout:
+    - Within a horizontal row, this is weighted against the relative widths of its siblings.
+    - Within a vertical row, this is a multiplier for the element's original width.
+- The "Relative Size Y" property specifies how tall the element should be within the layout:
+    - Within a horizontal row, this is a multiplier for the element's original height.
+    - Within a vertical row, this is weighted against the relative heights of its siblings.
+- The "Relative Position Offset X" property specifies how much to shift the element horizontally within the layout. The effect of this value is relative to the element's width.
+- The "Relative Position Offset Y" property specifies how much to shift the element vertically within the layout. The effect of this value is relative to the element's height.
 
 
 
@@ -83,13 +87,13 @@ This component has several properties:
 
 The [`HoverLayoutArcRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_relative_sizer.html) component is responsible for adjusting the thickness, angle, and position of an element within a layout.
 
-This component has several properties, which behave differently for:
+This component has several properties:
 
 - The "Relative Thickness" property specifies how thick (the distance between the arc's inner and outer radius) the element should be within the layout:
--- Within `HoverLayoutArcRow`, this is a multiplier for the element's original thickness.
--- Within `HoverLayoutArcStack`, this is weighted against the relative thicknesses of its siblings.
+    - Within `HoverLayoutArcRow`, this is a multiplier for the element's original thickness.
+    - Within `HoverLayoutArcStack`, this is weighted against the relative thicknesses of its siblings.
 - The "Relative Arc Degrees" property specifies how broad (the amount of degrees the arc spans) the element should be within the layout:
--- Within `HoverLayoutArcRow`, this is weighted against the relative arc degrees of its siblings.
--- Within `HoverLayoutArcStack`, this is a multiplier for the element's original arc degrees.
+    - Within `HoverLayoutArcRow`, this is weighted against the relative arc degrees of its siblings.
+    - Within `HoverLayoutArcStack`, this is a multiplier for the element's original arc degrees.
 - The "Relative Radius Offset" property shifts the element's inner radius, inward or outward, by an amount relative to the thickness of the element.
 - The "Relative Start Degree Offset" property rotates the element, clockwise or counterclockwise, by an amount relative to the arc degrees of the element.
