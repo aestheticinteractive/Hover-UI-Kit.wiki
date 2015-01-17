@@ -12,4 +12,16 @@
 
 1. Create a subclass of [`HenuNavComponent`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/HenuNavComponent.cs) (example: [`DemoNavComponent`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/HenuDemo/Scripts/DemoNavComponent.cs)). This component is responsible for giving your `INavDelegate` to Henu.
 
-1. In Unity, find your [`HenuSetup`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/HenuSetup.cs) component. For the "Nav Delegate Provider" property, select the `GameObject` in your scene that contains your custom `HenuNavComponent`.
+1. In Unity, select the desired `GameObject`, then add your custom `HenuNavComponent` as a component.
+
+1. In Unity, find your [`HenuSetup`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/HenuSetup.cs) component. To fill the "Nav Delegate Provider" property, select the `GameObject` in your scene that contains your custom `HenuNavComponent`.
+
+### Customization
+
+1. Optionally, create a subclass of [`HenuSettingsComponent`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/HenuSettingsComponent.cs) (example: [`DemoSettingsComponent`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/HenuDemo/Scripts/DemoSettingsComponent.cs). You can use the provided [`HenuDefaultSettingsComponent`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/Settings/HenuDefaultSettingsComponent.cs) to change the menu's overall colors, sizes, and fonts. A custom settings component is useful when you need specific menu items to have different settings or renderers.
+
+1. Optionally, create custom renderers that implement [`IUiArcSegmentRenderer`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/Display/IUiArcSegmentRenderer.cs), [`IUiPalmRenderer`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/Display/IUiPalmRenderer.cs), or [`IUiCursorRenderer`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/Display/IUiCursorRenderer.cs) (examples: the [default renderers](https://github.com/aestheticinteractive/Henu/tree/master/Unity/Assets/Henu/Scripts/Display/Default)). Custom renderers allow you to create entirely new graphics for menu items. Using `HenuSettingsComponent`, these renderers can be applied to all (or specific) menu items. 
+
+1. In Unity, select the desired `GameObject`, then add `HenuDefaultSettingsComponent` (or your custom subclass) as a component.
+
+1. In Unity, find your [`HenuSetup`](https://github.com/aestheticinteractive/Henu/blob/master/Unity/Assets/Henu/Scripts/HenuSetup.cs) component. To fill the "Settings Provider" property, select the `GameObject` in your scene that contains your desired `HenuSettingsComponent`.
