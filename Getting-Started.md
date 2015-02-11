@@ -62,7 +62,7 @@ These customization scripts must be attached to the same object that contains th
 
 **Menu Item Settings**
 
-To change the settings for a specific menu item, you can attach a `HovercastDefaultSegment` script (or any subclass of [`HovercastCustomSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomSegment.cs)) to it.
+To change the settings for a specific menu item, you can attach a `HovercastDefaultSegment` script (or any subclass of [`HovercastCustomSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomSegment.cs)) to it. The demo scene does this for the "Hue" slider, which changes its highlight colors based on the slider's current value. See the [`DemoHueSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Demo/Custom/DemoHueSegment.cs) script for implementation details.
 
 **Renderers**
 
