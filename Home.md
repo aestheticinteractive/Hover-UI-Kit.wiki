@@ -1,4 +1,5 @@
 Pages:
 
-- [Getting Started](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Getting-Started)
 - [Demo Screenshots](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Demo-Screenshots)
+- [Getting Started](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Getting-Started)
+ - [Types of Menu Items](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Types-of-Menu-Items)
