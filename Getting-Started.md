@@ -41,8 +41,24 @@ To handle an item's events and actions, you'll need to create a custom script. T
 ---
 ### 3. Add Customizations
 
-...
+Hovercast comes with a set of default **renderers**, which are responsible for drawing various aspects of the menu. These renderers offer a variety of **settings** for customization. Hovercast also provides interaction-related settings.
 
-### 4. Link Providers
+As a starting point, every Hovercast integration must include an object with the [`HovercastCustomizationProvider`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomizationProvider.cs) script attached. When used on its own, this script will use Hovercast's default renderers and settings.
+
+There are four customization scripts available:
+
+- [`HovercastCustomSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomSegment.cs) controls the appearance of the menu item "segments".
+- [`HovercastCustomPalm`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomPalm.cs) controls the appearance of the menu's palm "segment", where the title is displayed.
+- [`HovercastCustomCursor`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomCursor.cs) controls the appearance of the shape that follows the cursor's fingertip position.
+- [`HovercastCustomInteraction`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomInteraction.cs) controls settings related to menu interaction and usage, like distances and timings.
+
+These customization scripts must be attached to the same object that contains the `HovercastCustomizationProvider` script. The values provided in these scripts will override Hovercast's default settings.
+
+![Customization Provider and settings](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-Custom-ProviderAndSettings.png)
+
+> _The settings used by the demo._
+
+---
+### 4. Set Provider References
 
 ...
