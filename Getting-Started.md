@@ -24,7 +24,9 @@ When using **Leap Motion** input, `HovercastSetup` must be attached as a child o
 ---
 ### 2. Create Menu Items
 
-Hovercast supports a nested hierarchy of menu items, which you can create directly within the Unity editor. Starting with one object as the menu's "root", add one child object for each menu item. Each of these items can also have child objects.
+Hovercast supports a nested hierarchy of menu items, which you can create directly within the Unity editor. 
+
+The hierarchy begins with one one object as the menu's "root". Attach a [`HovercastNavProvider`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavProvider.cs) script to this object. Within this "root" object, add a child object for each menu item. Each of these items can also have child objects.
 
 ![Menu Hierarchy](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-MenuData-Hierarchy.png)
 
@@ -73,4 +75,12 @@ To create a custom renderers, you must implement your own versions of the classe
 ---
 ### 4. Set Provider References
 
-...
+To complete this process, Hovercast needs to know where to find its navigation, customization, and input information. Returning to your `HovercastSetup` script, you'll find input boxes for each.
+
+- **Navigation Provider:** In step 2, you attached a `HovercastNavProvider` script to the object at the "root" of your menu hierarchy. Drag that object into the "Navigation Provider" input.
+
+- **Customization Provider:** In step 3, you attached a `HovercastCustomizationProvider` script to an object. Drag that object into the "Customization Provider" input.
+
+- **Input Provider:** In step 1, you found the Leap Motion "HandController" object. Attach the [`HovercastInputProvider`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Input/HovercastInputProvider.cs) script to this object, and drag the object into the "Input Provider" input.
+
+- **Optional Camera Reference:** In the Leap Motion's "head-mounted" mode, the camera is already in the same position as the `HovercastSetup` object. In "table-mounted" mode, however, the camera is in a different position. When this occurs, some features (like the cursor shape's orientation) will not behave correctly. If necessary, drag the camera object into the "Optional Camera Reference" input.
