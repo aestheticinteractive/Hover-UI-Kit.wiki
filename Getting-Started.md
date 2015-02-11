@@ -41,15 +41,17 @@ To handle an item's events and actions, you'll need to create a custom script. T
 ---
 ### 3. Add Customizations
 
-Hovercast comes with a set of default **renderers**, which are responsible for drawing various aspects of the menu. These renderers offer a variety of **settings** for customization. Hovercast also provides interaction-related settings.
+Hovercast comes with a set of default renderers, which are responsible for drawing various aspects of the menu. These renderers offer a variety of settings for customization. Hovercast also provides interaction-related settings.
 
 As a starting point, every Hovercast integration must include an object with the [`HovercastCustomizationProvider`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomizationProvider.cs) script attached. When used on its own, this script will use Hovercast's default renderers and settings.
 
+**Global Settings**
+
 There are four customization scripts available:
 
-- [`HovercastCustomSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomSegment.cs) controls the appearance of the menu item "segments".
-- [`HovercastCustomPalm`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomPalm.cs) controls the appearance of the menu's palm "segment", where the title is displayed.
-- [`HovercastCustomCursor`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomCursor.cs) controls the appearance of the shape that follows the cursor's fingertip position.
+- [`HovercastDefaultSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastDefaultSegment.cs) controls the appearance of the menu item "segments".
+- [`HovercastDefaultPalm`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastDefaultPalm.cs) controls the appearance of the menu's palm "segment", where the title is displayed.
+- [`HovercastDefaultCursor`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastDefaultCursor.cs) controls the appearance of the shape that follows the cursor's fingertip position.
 - [`HovercastCustomInteraction`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomInteraction.cs) controls settings related to menu interaction and usage, like distances and timings.
 
 These customization scripts must be attached to the same object that contains the `HovercastCustomizationProvider` script. The values provided in these scripts will override Hovercast's default settings.
@@ -57,6 +59,16 @@ These customization scripts must be attached to the same object that contains th
 ![Customization Provider and settings](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-Custom-ProviderAndSettings.png)
 
 > _The settings used by the demo._
+
+**Menu Item Settings**
+
+To change the settings for a specific menu item, you can attach a `HovercastDefaultSegment` script (or any subclass of [`HovercastCustomSegment`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Custom/HovercastCustomSegment.cs)) to it.
+
+**Renderers**
+
+Hovercast allows you to create your own renderers, which replace the default look-and-feel with your own custom graphics. You can also extend the settings options to support renderer-specific features. 
+
+To create a custom renderers, you must implement your own versions of the classes listed above. You can review and follow the implementation of these default renderers. This is an advanced topic, and won't be discussed in detail here. 
 
 ---
 ### 4. Set Provider References
