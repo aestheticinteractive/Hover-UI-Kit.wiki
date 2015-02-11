@@ -22,7 +22,7 @@ The demo code provides [several examples](https://github.com/aestheticinteractiv
 
 All of the demo's custom listeners inherit from a custom base class called [`DemoBaseListener`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Demo/Navigation/DemoBaseListener.cs) (which, in turn, inherits from `HovercastNavItemListener`). `DemoBaseListener` finds references to the demo environment and menu settings, which are needed by several listeners.
 
-The `DemoColorModeListener` script has several important details to consider:
+The `DemoColorModeListener` script is used by the three "Radio" items within the "Color" section: "White", "Random", and "Custom". The code for this custom listener is short, but has several important details to consider:
 
 - **`HueSlider` field:** This reference allows the "Custom" item to enable the "Hue" item, and the "White" and "Random" items to disable it. To set this reference in the Unity editor, you can drag the "Hue" object into the "Hue Slider" input box.
 
