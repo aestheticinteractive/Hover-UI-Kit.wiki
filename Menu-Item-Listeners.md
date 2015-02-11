@@ -32,7 +32,7 @@ The `DemoColorModeListener` script is used by three menu items within the "Color
 
 - **`BroadcastInitialValue()` function:** The `HandleValueChanged` handler is called manually. This initializes the demo environment using the menu item's initial value.
 
-- **`HandleValueChanged()` function:** Menu items with "Radio" type have two states: "off" and "on". This function only completes when the item has been switched to the "on" state. It enables/disables the "Hue" slider (based on the selected "Mode") and updates the demo environment's current color mode.
+- **`HandleValueChanged()` function:** This event handler function only completes when the item has been switched to the "on" state. It enables/disables the "Hue" slider (based on the selected "Mode") and also updates the demo environment's current color mode.
 
 
 
