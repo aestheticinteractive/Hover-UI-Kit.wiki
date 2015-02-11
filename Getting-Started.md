@@ -26,12 +26,19 @@ When using **Leap Motion** input, `HovercastSetup` must be attached as a child o
 
 Hovercast supports a nested hierarchy of menu items, which you can create directly within the Unity editor. Starting with one object as the menu's "root", add one child object for each menu item. Each of these items can also have child objects.
 
-![Hierarchy](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-MenuData-Hierarchy.png)
+![Menu Hierarchy](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-MenuData-Hierarchy.png)
 
 > _The full demo menu hierarchy, as seen in the demo video._
 
-Each object in this hierarchy must have a [`HovercastNavItem`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavItem.cs) script attached to it. This script provides several editor fields, where you can enter the menu item's details. [See "Types of Menu Items" for more details >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Types-of-Menu-Items)
+**Add Details**
 
+Each object in this hierarchy must have a [`HovercastNavItem`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavItem.cs) script attached to it. This script provides several editor fields, where you can enter the menu item's details. **[See "Types of Menu Items" for more >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Types-of-Menu-Items)**
+
+**Add Listeners**
+
+To handle an item's events and actions, you'll need to create a custom script. This script must inherit from [`HovercastNavItemListener`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavItemListener.cs), which provides the structure required to create the listener. **[See "Menu Item Listeners" for more >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Menu-Item-Listeners)**
+
+---
 ### 3. Add Customizations
 
 ...
