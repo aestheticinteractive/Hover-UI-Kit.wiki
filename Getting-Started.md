@@ -19,13 +19,18 @@ When using **Leap Motion** input, `HovercastSetup` must be attached as a child o
  
 ![HovercastSetup is a child of HandController](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-Setup-HandController.png)
 
-_The "Hovercast" object is a child of "HandController", and contains a `HovercastSetup` script._
+> _The "Hovercast" object is a child of "HandController", and contains a `HovercastSetup` script._
 
 ---
 ### 2. Create Menu Items
 
-...
+Hovercast supports a nested hierarchy of menu items, which you can create directly within the Unity editor. Starting with one object as the menu's "root", add one child object for each menu item. Each of these items can also have child objects.
+
 ![Hierarchy](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-MenuData-Hierarchy.png)
+
+> _The full demo menu hierarchy, as seen in the demo video._
+
+Each object in this hierarchy must have a [`HovercastNavItem`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavItem.cs) script attached to it. This script provides several editor fields, where you can enter the menu item's details. [See "Types of Menu Items" for more details >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Types-of-Menu-Items)
 
 ### 3. Add Customizations
 
