@@ -1,6 +1,13 @@
 This page links to videos, animations, posts, and articles about the **Hovercast VR Menu**.
 
 ---
+### [Hovercast VR Menu: Demo](https://www.youtube.com/watch?v=Phn3Ix-YxPA)
+
+**YouTube** / Video / 2015-01-24
+
+> Hovercast is a customizable menu interface for virtual reality applications. It provides menu navigation, buttons, sliders, and toggles – all using simple, reliable gestures.
+
+---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
 
 **Prosthetic Knowledge** / Blog post / 2015-02-05
