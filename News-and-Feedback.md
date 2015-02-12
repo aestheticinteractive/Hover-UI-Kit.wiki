@@ -1,3 +1,6 @@
+This page links to videos, animations, posts, and articles about the **Hovercast VR Menu**.
+
+---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
 
 **Prosthetic Knowledge** / Blog post / 2015-02-05
