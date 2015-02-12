@@ -18,11 +18,36 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 
 > **Check out the #Hovercast VR Menu.**  A proof of concept demo as an #interface method for #VR . I like how things are attached to your fingers as you have somewhat decent control and knowledge of where your hands are, even when in a VR environment. 
 
+>- Now THIS is a great UI design for VR augmented apps!﻿
+- this interface seems good for when you're on the move. Also, the frictionless sliding control is great.
+
 [CyberPunk](https://plus.google.com/+N0whereNet/posts/XyZ5CKuVsWK) / Google+ / 2015-02-06
 
 > Hovercast VR Menu - An experimental, hand-based menu for Leap Motion and Oculus Rift
 
 > http://n0where.net/hovercast-vr-menu/﻿
+
+Twitter (sorry, not linked):
+
+>- This finger-centric interface from @zachkinstner has some super cool concepts.
+- Oculus Rift met Leap Motion = <3
+- Your fingers are your natural interface. Next level of Steve Job's bold proposition w/ the iPhone
+- #OculusRift, #LeapMotion mashup delivers a new kind of virtual reality interface: #hovercast 
+- Wow! Very Cool interface for #VirtualReality: #Hovercast #VR Menu: Demo 2015-01-24
+- The future of virtual reality gaming is here!
+- "Developers are planning to get our bodies to fully interact with these virtual environments"
+- More companies are combining @Oculus and @LeapMotion for new levels of virtual reality
+- "Oculus Rift, Leap Motion mashup delivers a new kind of virtual reality interface"
+- Check out this #Hovercast menu interface demo for #VR applications:
+- Pretty intense. Love the development of the virtual/physical UIs | Oculus Rift, Leap Motion mashup
+- Virtual reality may be better than we think
+- This is one interesting tech mashup we're definitely keeping our eyes on!
+- Oculus Rift, Leap Motion mashup Hovercast looks like a super cool immersive user interface concept
+- Future like the movies :)
+- Very happy to see a Leap Motion developer get so much love from the media. Congrats @zachkinstner!
+- New kind of virtual reality! #VR #oculusrift #socialmedia #RDM #tech #business #awesome #life
+- Amazing stuff by Aesthetic Interactive 
+- Hovercast VR Menu - exciting to see some drop-in standards for UI in VR emerging. Maybe one day an entire OS? 
 
 ---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
