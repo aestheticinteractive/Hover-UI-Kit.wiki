@@ -8,7 +8,7 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 > Hovercast is a customizable menu interface for virtual reality applications. It provides menu navigation, buttons, sliders, and toggles – all using simple, reliable gestures.
 
 ---
-### Social Media
+### Top Social Media
 
 [prosthetic knowledge](https://plus.google.com/111894265408158847442/posts/68QmAccmGYa) / Google+ / 2015-02-05
 
@@ -17,6 +17,12 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 [Jason Mayes](https://plus.google.com/+JasonMayes/posts/CPdJtLDavQ2) / Google+ / 2015-02-06
 
 > **Check out the #Hovercast VR Menu.**  A proof of concept demo as an #interface method for #VR . I like how things are attached to your fingers as you have somewhat decent control and knowledge of where your hands are, even when in a VR environment. 
+
+[CyberPunk](https://plus.google.com/+N0whereNet/posts/XyZ5CKuVsWK) / Google+ / 2015-02-06
+
+> Hovercast VR Menu - An experimental, hand-based menu for Leap Motion and Oculus Rift
+
+> http://n0where.net/hovercast-vr-menu/﻿
 
 ---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
