@@ -8,6 +8,17 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 > Hovercast is a customizable menu interface for virtual reality applications. It provides menu navigation, buttons, sliders, and toggles – all using simple, reliable gestures.
 
 ---
+### Social Media
+
+[prosthetic knowledge](https://plus.google.com/111894265408158847442/posts/68QmAccmGYa) / Google+ / 2015-02-05
+
+> **Hovercast VR Menu:** Functional proof-of-concept demo by Aesthetic Interactive is an interface method for VR using your open hand as a menu system.
+
+[Jason Mayes](https://plus.google.com/+JasonMayes/posts/CPdJtLDavQ2) / Google+ / 2015-02-06
+
+> **Check out the #Hovercast VR Menu.**  A proof of concept demo as an #interface method for #VR . I like how things are attached to your fingers as you have somewhat decent control and knowledge of where your hands are, even when in a VR environment. 
+
+---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
 
 **Prosthetic Knowledge** / Blog post / 2015-02-05
@@ -32,7 +43,7 @@ _With several animated GIFs created from the Hovercast YouTube video._
 ---
 ### [Control This VR Menu By Making A Fist](http://www.fastcodesign.com/3042117/control-this-vr-menu-by-altering-your-hand-gestures)
 
-**Fast Company: Design** / Article / 2015.02.10
+**Fast Company: Design** / Article / 2015-02-10
 
 > This working prototype shows how gestural controls could be used for a simple VR menu.
 
@@ -47,7 +58,7 @@ _With several animated GIFs created from the Hovercast YouTube video._
 ---
 ### [Oculus Rift, Leap Motion mashup delivers a new kind of virtual reality interface](http://mashable.com/2015/02/11/hovercast-virtual-reality/)
 
-**Mashable** / Article / 2015.02.11
+**Mashable** / Article / 2015-02-11
 
 > During last month's CES, we happened upon a jerry-rigged set up from Razer OSVR that combined the Oculus Rift and the Leap Motion, an interesting, albeit clunky virtual reality gaming interface experiment.
 
@@ -55,8 +66,6 @@ _With several animated GIFs created from the Hovercast YouTube video._
 
 > Aside from a slicker look, Hovercast is also meant to be a platform of sorts, allowing anyone to develop a customizable menu interface for virtual reality environments.
 
-> Of course, to get it to work you'll need the Oculus Rift and a Leap Motion, but once you have those, the developers say the interface provides proximity-based item selection, button and slider options and hierarchical menu navigation.
-
-> [...] But even without putting the interface to the test, the fact that more companies are taking the initiative to combine the Oculus Rift with the gesture capabilities of the Leap Motion is another indication that the next step in virtual reality adoption is beyond mere visual immersion. Developers are planning to get our bodies to fully interact with these virtual environments.
+> [...] another indication that the next step in virtual reality adoption is beyond mere visual immersion. Developers are planning to get our bodies to fully interact with these virtual environments.
 
 > It's not the Star Trek holodeck just yet, but you can start getting excited.
