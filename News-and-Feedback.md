@@ -8,7 +8,7 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 > Hovercast is a customizable menu interface for virtual reality applications. It provides menu navigation, buttons, sliders, and toggles – all using simple, reliable gestures.
 
 ---
-### Top Social Media
+### Social Media
 
 [prosthetic knowledge](https://plus.google.com/111894265408158847442/posts/68QmAccmGYa) / Google+ / 2015-02-05
 
@@ -48,6 +48,7 @@ Twitter (sorry, not linked):
 - New kind of virtual reality! #VR #oculusrift #socialmedia #RDM #tech #business #awesome #life
 - Amazing stuff by Aesthetic Interactive 
 - Hovercast VR Menu - exciting to see some drop-in standards for UI in VR emerging. Maybe one day an entire OS? 
+- WOW ! Aesthetic Interactive has released a slick #VR interace using oculus Rift & leapmotion
 
 ---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
