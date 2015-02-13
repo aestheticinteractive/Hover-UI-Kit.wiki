@@ -39,7 +39,7 @@ This "Quick Start" guide shows you how to attach a simple Hovercast menu to **Le
 1. Rename these items to "B" and "C".
 1. Set the `HovercastNavItem` fields accordingly.
 
-**Play**
+**Play!**
 
 1. Click play to start the scene.
 1. Put on your head-mounted **Leap Motion** controller.
