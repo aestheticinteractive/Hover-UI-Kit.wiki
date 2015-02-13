@@ -27,9 +27,7 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 
 [CyberPunk](https://plus.google.com/+N0whereNet/posts/XyZ5CKuVsWK) / Google+ / 2015-02-06
 
-> Hovercast VR Menu - An experimental, hand-based menu for Leap Motion and Oculus Rift
-
-> http://n0where.net/hovercast-vr-menu/﻿
+> Hovercast VR Menu - An experimental, hand-based menu for Leap Motion and Oculus Rift: http://n0where.net/hovercast-vr-menu/﻿
 
 Twitter (sorry, not linked):
 
