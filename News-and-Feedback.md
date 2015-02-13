@@ -90,6 +90,17 @@ _With several animated GIFs created from the Hovercast YouTube video._
 > It's impressive, watching the demo video, how seamlessly the gestures trigger the menu's commands, but we think Hovercast's coolest feature is the ability to go back to the previous menu by clenching your fist and then opening it again—an extremely intuitive gesture for "back." Hovercast's technology is built to be integrated into any VR experience, providing an easy way to adjust settings without using other hardware.
 
 ---
+### [GIF of the Day: The Sci-fi Future Comes to Your Fingertips](http://artfcity.com/2015/02/10/gif-of-the-day-the-sci-fi-future-comes-to-your-fingertips/)
+
+**Art F City** / Article / 2015-02-10
+
+> Ever since the advent of smart phones, hands have become the main conduit between ourselves and our technology. (Even Google Glass was designed to be activated by the tap of a finger.)
+
+> Yes, typing connected our fingers to our keyboards, but within the last several years, the entire motion of the hand has taken on a new role with swiping, shaking, or slicing our devices. Digital art has not ignored the potential of the hand—see “Digital Handwork” in Rhizome—and neither have tech start ups.
+
+> Aesthetic Interactive produced this GIF, and other animations, to demonstrate the Hovercast, a demo app allowing your fingers to become a menu in virtual-reality simulations. Coming to a screen near you.
+
+---
 ### [Oculus Rift, Leap Motion mashup delivers a new kind of virtual reality interface](http://mashable.com/2015/02/11/hovercast-virtual-reality/)
 
 **Mashable** / Article / 2015-02-11
