@@ -7,6 +7,15 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 
 > Hovercast is a customizable menu interface for virtual reality applications. It provides menu navigation, buttons, sliders, and toggles – all using simple, reliable gestures.
 
+> _Comments/shares:_
+
+>- Finally a viable VR menu using Leap Motion... wow﻿
+- Virtual operating system. The future begins. _(translated)_
+- This + Microsoft HoloLens﻿
+- User Experience done in #vr. I love the way this pretty new field starts to pick up speed. #UX ﻿
+- Good Job with this. I am going to try and incorporate this into a project.
+- virtual reality is making headway. Reminds me of the movie "The Lawnmower Man". 
+
 ---
 ### Social Media
 
@@ -17,6 +26,8 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 [Jason Mayes](https://plus.google.com/+JasonMayes/posts/CPdJtLDavQ2) / Google+ / 2015-02-06
 
 > **Check out the #Hovercast VR Menu.**  A proof of concept demo as an #interface method for #VR . I like how things are attached to your fingers as you have somewhat decent control and knowledge of where your hands are, even when in a VR environment. 
+
+> _Comments/shares:_
 
 >- Now THIS is a great UI design for VR augmented apps!﻿
 - This is a very novel and intuitive way to deal with menus in VR world.
