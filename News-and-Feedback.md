@@ -20,6 +20,7 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 
 >- Now THIS is a great UI design for VR augmented apps!﻿
 - this interface seems good for when you're on the move. Also, the frictionless sliding control is great.
+- Careful... Magic Leap might see this and put it in their patents.
 
 [CyberPunk](https://plus.google.com/+N0whereNet/posts/XyZ5CKuVsWK) / Google+ / 2015-02-06
 
