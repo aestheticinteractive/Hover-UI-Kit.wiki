@@ -12,7 +12,7 @@ This document describes how to add Hovercast to your project. The integration pr
 
 ![Quick Start animation](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-QuickStart-865px.gif)
 
-In a hurry? Don't need to know the details? The [Quick Start guide](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Quick-Start) shows how to rapidly create a scene with a Hovercast menu and Leap Motion input.
+In a hurry? Don't need to know the details? The **[Quick Start guide](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Quick-Start)** shows how to rapidly create a scene with a Hovercast menu and Leap Motion input.
 
 ---
 _These instructions and examples are based on the ["LeapVR" demo scene](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes). This particular scene (in **Unity 3D**) uses **Oculus Rift** cameras and **Leap Motion** input. See the other demo scenes for variations._
