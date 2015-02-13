@@ -19,8 +19,11 @@ This page links to videos, animations, posts, and articles about the **Hovercast
 > **Check out the #Hovercast VR Menu.**  A proof of concept demo as an #interface method for #VR . I like how things are attached to your fingers as you have somewhat decent control and knowledge of where your hands are, even when in a VR environment. 
 
 >- Now THIS is a great UI design for VR augmented apps!﻿
+- This is a very novel and intuitive way to deal with menus in VR world.
 - this interface seems good for when you're on the move. Also, the frictionless sliding control is great.
 - Careful... Magic Leap might see this and put it in their patents.
+- This is a very novel and intuitive way to deal with menus in VR world.
+- I love seeing these concepts for 3D interaction taking off. When it was 'just' the O.Rift it was easy to think the paradigm shift was still five years or so from starting in earnest. 
 
 [CyberPunk](https://plus.google.com/+N0whereNet/posts/XyZ5CKuVsWK) / Google+ / 2015-02-06
 
