@@ -125,3 +125,29 @@ _With several animated GIFs created from the Hovercast YouTube video._
 > [...] another indication that the next step in virtual reality adoption is beyond mere visual immersion. Developers are planning to get our bodies to fully interact with these virtual environments.
 
 > It's not the Star Trek holodeck just yet, but you can start getting excited.
+
+---
+### [Hovercast VR Menu: Power At Your Fingertips](http://blog.leapmotion.com/hovercast-vr-menu-power-fingertips/)
+
+**Leap Motion Blog** / by @zachkinstner / Blog Post / 2015-02-13
+
+> [...] And all of this is easy, because every tool you need is in the palm of your hand.
+
+> Hovercast is a menu interface for virtual reality environments. Built as a tool for developers, it’s highly customizable, and can include many nested levels of selectors, toggles, triggers, and sliders. All menu actions – including navigation between levels – are controlled by simple hand movements and reliable gestures.
+
+> [and much more...]
+
+---
+### [Hovercast VR Menu: Behind the Design](http://blog.leapmotion.com/hovercast-vr-menu-behind-design/)
+
+**Leap Motion Blog** / by @zachkinstner / Blog Post / 2015-02-14
+
+> [...] For the array of new 3D input devices, especially in virtual reality, the lack of options and standards can create significant development challenges.
+
+> [...] I started to see a disappointing pattern: beyond each project’s primary features and interactions, the complexity increased dramatically.
+
+> Where there are problems, there is opportunity – so I began thinking about solutions. I realized that this “complexity wall” is an obstacle that almost any virtual reality project will face. I wanted to create a versatile user interface that could manage this complexity, without adding to the project’s learning curve. The Hovercast project was born.
+
+> [and much more...]
+
+_Includes several informal design guidelines for VR interfaces, tips for building VR tools, and some considerations for working with Leap Motion input._
