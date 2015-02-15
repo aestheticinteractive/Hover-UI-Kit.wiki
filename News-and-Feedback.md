@@ -129,7 +129,7 @@ _With several animated GIFs created from the Hovercast YouTube video._
 ---
 ### [Hovercast VR Menu: Power At Your Fingertips](http://blog.leapmotion.com/hovercast-vr-menu-power-fingertips/)
 
-**Leap Motion Blog** / by @zachkinstner / Blog Post / 2015-02-13
+**Leap Motion Blog** / by **[@zachkinstner](https://github.com/zachkinstner)** / Blog Post / 2015-02-13
 
 > [...] And all of this is easy, because every tool you need is in the palm of your hand.
 
@@ -140,7 +140,7 @@ _With several animated GIFs created from the Hovercast YouTube video._
 ---
 ### [Hovercast VR Menu: Behind the Design](http://blog.leapmotion.com/hovercast-vr-menu-behind-design/)
 
-**Leap Motion Blog** / by @zachkinstner / Blog Post / 2015-02-14
+**Leap Motion Blog** / by **[@zachkinstner](https://github.com/zachkinstner)** / Blog Post / 2015-02-14
 
 > [...] For the array of new 3D input devices, especially in virtual reality, the lack of options and standards can create significant development challenges.
 
