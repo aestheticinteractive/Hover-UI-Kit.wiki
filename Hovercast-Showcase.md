@@ -7,7 +7,7 @@
 ---
 ### [Graffiti 3D](http://jscottk.itch.io/graffiti-3d)
 
-[Scott Kuehnert](jscottk.net) / 2015-02-16
+[Scott Kuehnert](http://jscottk.net) / 2015-02-16
 
 ![Graffiti 3D screenshot](http://www.aestheticinteractive.com/clients/hovercast/showcase/Graffiti-3D-Hovercast.png)
 
@@ -15,4 +15,4 @@ This is a straightforward application with one purpose: enable you to doodle in 
 
 _Thoughts on Hovercast:_
 
-> I think it's brilliant! It wasn't too difficult to adapt to my project and its surprisingly easy to use/robust. There are many options for customizing different components, and the library is extremely well organized and easy to jump in with. It took me less than 2 hours to get Hovercast in my project and start tinkering with it.
+> I think it's brilliant! It wasn't too difficult to adapt to my project and its surprisingly easy to use/robust. There are many options for customizing different components, and the library is extremely well organized and easy to jump in with. It took me less than 2 hours to get Hovercast in my project and start tinkering with it. [...] Hovercast was just too cool to pass up.
