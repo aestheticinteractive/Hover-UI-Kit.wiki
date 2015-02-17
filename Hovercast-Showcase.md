@@ -15,4 +15,4 @@ This is a straightforward application with one purpose: enable you to doodle in 
 
 _Thoughts on Hovercast:_
 
-> I think it's brilliant! It wasn't too difficult to adapt to my project and its surprisingly easy to use /robust. There are many options for customizing different components, and the library is extremely well organized and easy to jump in with. It took me less than 2 hours to get Hovercast in my project and start tinkering with it.
+> I think it's brilliant! It wasn't too difficult to adapt to my project and its surprisingly easy to use/robust. There are many options for customizing different components, and the library is extremely well organized and easy to jump in with. It took me less than 2 hours to get Hovercast in my project and start tinkering with it.
