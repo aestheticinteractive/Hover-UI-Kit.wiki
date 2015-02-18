@@ -1,7 +1,12 @@
 Hovercast is built in a way that can support a variety of 3D input methods and VR/AR headsets. Support for different input, in particular, is introduced via [input modules](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices). These modules must implement Hovercast's various [input interfaces](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Core/Input).
 
-This page describes the input modules that are currently available.
+---
+Each input module has its own "Provider" script. This script must be attached to the correct Unity object in the scene. For example, the [`HovercastLeapInputProvider`](hhttps://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Devices/Leap/HovercastLeapInputProvider.cs) script must be attached to the Leap Motion "HandController" object.
 
+Once the input module is setup, drag this object (the one with the "provider" script attached to it) into the `HovercastSetup` script's "Input Provider" field. The [Getting Started](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Getting-Started) document provides instructions for a `Leap` input module scenario.
+
+---
+_The following sections describe the input modules that are currently available._
 
 ---
 ### Leap
