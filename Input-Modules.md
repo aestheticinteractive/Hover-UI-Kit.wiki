@@ -6,16 +6,31 @@ This page describes the input modules that are currently available.
 ---
 ### Leap
 
-[See the "Leap" module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/Leap)
+[See the `Leap` module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/Leap)
+
+- **Menu:** controlled by Leap Motion hand data (either the left or right hand).
+- **Cursor:** controlled by Leap Motion hand data (opposite of the menu hand).
+- **Usage:**
+ - Does not require a VR headset.
+ - The menu appears when the menu hand has a "palm toward eyes" orientation.
+ - You can move your cursor finger toward the menu items to select them, or move the menu hand toward the cursor, or some combination of both.
 
 ---
 ### LeapLook
 
-[See the "LeapLook" module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/LeapLook)
+[See the `LeapLook` module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/LeapLook)
+
+- **Menu:** controlled Leap Motion hand data (either the left or right hand).
+- **Cursor:** controlled by the "look" orientation of any VR headset (using its `Transform` data).
+- **Usage:**
+ - The cursor appears near the center of your vision.
+ - The cursor can optionally be pushed away from the menu hand (horizontally) to provide more room for the menu hand to move around without causing selections.
+ - The menu appears when the menu hand has a "palm toward eyes" orientation.
+ - You can look at the menu items to select them, or move the menu hand toward the cursor, or some combination of both.
 
 ---
 ### Test
 
-[See the "Test" module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/Test)
+[See the `Test` module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/Test)
 
 ![Test Input animation](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-TestInput-865px.gif)
