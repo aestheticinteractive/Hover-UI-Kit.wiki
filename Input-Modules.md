@@ -18,10 +18,8 @@ This page describes the input modules that are currently available.
  - Does not require a VR headset.
  - Move the cursor toward the menu items, or move the menu hand toward the cursor, or both.
 - **Example Scenes:**
- - [`HovercastDemo-QuickStart.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
-/Assets/Hovercast/Demo/Scenes)
- - [`HovercastDemo-LeapVR.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
-/Assets/Hovercast/Demo/Scenes)
+ - [`HovercastDemo-QuickStart.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
+ - [`HovercastDemo-LeapVR.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
  - [`HovercastDemo-LeapOnly-HeadMount.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
  - [`HovercastDemo-LeapOnly-TableMount.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
 
@@ -40,8 +38,7 @@ This page describes the input modules that are currently available.
 - **Usage:**
  - Look at the menu items, or move the menu hand toward the look-based cursor, or both.
 - **Example Scenes:**
- - [`HovercastDemo-LeapLookVR.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
-/Assets/Hovercast/Demo/Scenes)
+ - [`HovercastDemo-LeapLookVR.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
 
 ---
 ### Test
@@ -60,5 +57,4 @@ This page describes the input modules that are currently available.
 - **Usage:**
  - Create a Unity object hierarchy (with correct object names) as shown in the example scene.
 - **Example Scenes:**
- - [`HovercastDemo-Test.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
-/Assets/Hovercast/Demo/Scenes)
+ - [`HovercastDemo-Test.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
