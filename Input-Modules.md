@@ -61,5 +61,7 @@ _The following sections describe the input modules that are currently available.
  - Change the "SideRight/Cursor" object's position to control the cursor.
 - **Usage:**
  - Create a Unity object hierarchy (with correct object names) as shown in the example scene.
+ - Useful for testing menu items and interactions without use of a 3D input device.
+ - Animate the various object `Transform`s to repeatedly test specific scenarios. For example, animate the cursor object's position so that it selects an item, then moves a slider.
 - **Example Scenes:**
  - [`HovercastDemo-Test.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Demo/Scenes)
