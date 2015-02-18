@@ -8,12 +8,15 @@ This page describes the input modules that are currently available.
 
 [See the `Leap` module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/Leap)
 
-- **Menu:** controlled by Leap Motion hand data (either the left or right hand).
-- **Cursor:** controlled by Leap Motion hand data (opposite of the menu hand).
+- **Menu:**
+ - Controlled by Leap Motion hand data (either the left or right hand).
+ - Appears when the menu hand has a "palm toward eyes" orientation.
+- **Cursor:**
+ - Controlled by Leap Motion hand data (opposite of the menu hand).
+ - Aappears at the fingertip position of the index finger (by default; customizable).
 - **Usage:**
  - Does not require a VR headset.
- - The menu appears when the menu hand has a "palm toward eyes" orientation.
- - You can move your cursor finger toward the menu items to select them, or move the menu hand toward the cursor, or some combination of both.
+ - Move the cursor toward the menu items, or move the menu hand toward the cursor, or both.
 - **Example Scenes:**
  - [`HovercastDemo-QuickStart.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
 /Assets/Hovercast/Demo/Scenes)
@@ -27,13 +30,15 @@ This page describes the input modules that are currently available.
 
 [See the `LeapLook` module source code >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices/LeapLook)
 
-- **Menu:** controlled Leap Motion hand data (either the left or right hand).
-- **Cursor:** controlled by the "look" orientation of any VR headset (using its `Transform` data).
-- **Usage:**
- - The cursor appears near the center of your vision.
- - The cursor can optionally be pushed away from the menu hand (horizontally) to provide more room for the menu hand to move around without causing selections.
+- **Menu:**
+ - Controlled Leap Motion hand data (either the left or right hand).
  - The menu appears when the menu hand has a "palm toward eyes" orientation.
- - You can look at the menu items to select them, or move the menu hand toward the cursor, or some combination of both.
+- **Cursor:**
+ - Controlled by the "look" orientation of any VR headset (using its `Transform` data).
+ - Appears near the center of your vision.
+ - Optionally, can be pushed horizontally _away_ from the menu hand to provide more room for the menu to move without causing selections.
+- **Usage:**
+ - Look at the menu items, or move the menu hand toward the look-based cursor, or both.
 - **Example Scenes:**
  - [`HovercastDemo-LeapLookVR.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
 /Assets/Hovercast/Demo/Scenes)
@@ -45,13 +50,15 @@ This page describes the input modules that are currently available.
 
 ![Test Input animation](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-TestInput-865px.gif)
 
-- **Menu:** controlled by the `Transform` data of a Unity object.
-- **Cursor:** controlled by the `Transform` data of a Unity object.
-- **Usage:**
- - Create a Unity object hierarchy as used in the example scene.
+- **Menu:**
+ - Controlled by the `Transform` data of a Unity object.
  - Change the "SideLeft/Menu" object's position and rotation to control the menu.
  - Change the "SideLeft/Menu" object's "Navigate Back Strength" to `1`, then `0`, to return to the active menu's parent level.
+- **Cursor:**
+ - Controlled by the `Transform` data of a Unity object.
  - Change the "SideRight/Cursor" object's position to control the cursor.
+- **Usage:**
+ - Create a Unity object hierarchy (with correct object names) as shown in the example scene.
 - **Example Scenes:**
  - [`HovercastDemo-Test.unity`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity
 /Assets/Hovercast/Demo/Scenes)
