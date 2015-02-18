@@ -88,6 +88,6 @@ To complete this process, Hovercast needs to know where to find its navigation, 
 
 - **Customization Provider:** In step 3, you attached a `HovercastCustomizationProvider` script to an object. Drag that object into the "Customization Provider" input.
 
-- **Input Provider:** In step 1, you found the Leap Motion "HandController" object. Attach the [`HovercastLeapInputProvider`](hhttps://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Devices/Leap/HovercastLeapInputProvider.cs) script to this object, and drag the object into the "Input Provider" input.
+- **Input Provider:** In step 1, you found the Leap Motion "HandController" object. Attach the [`HovercastLeapInputProvider`](hhttps://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Devices/Leap/HovercastLeapInputProvider.cs) script to this object, and drag the object into the "Input Provider" input. **[See "Input Modules" for more >](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Input-Modules)**
 
 - **Optional Camera Reference:** In the Leap Motion's "head-mounted" mode, the camera is already in the same position as the `HovercastSetup` object. In "table-mounted" mode, however, the camera is in a different position. When this occurs, some features (like the cursor shape's orientation) will not behave correctly. If necessary, drag the camera object into the "Optional Camera Reference" input.
