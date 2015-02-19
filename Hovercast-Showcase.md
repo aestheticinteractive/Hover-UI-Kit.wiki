@@ -11,7 +11,7 @@
 
 ![Graffiti 3D screenshot](http://www.aestheticinteractive.com/clients/hovercast/showcase/Graffiti-3D-Hovercast.png)
 
-This is a straightforward application with one purpose: enable you to doodle in 3d space with 3d meshes in a color scheme of your choice. That's all there is to it, but this little app turned out to be extremely fun to play around with. **[Watch the video >](http://youtu.be/K1uejFfymBI)**
+This is a straightforward application with one purpose: enable you to doodle in 3d space with 3d meshes in a color scheme of your choice. That's all there is to it, but this little app turned out to be extremely fun to play around with. **[Watch the video >](https://www.youtube.com/watch?v=bUmUxLh2hn0)**
 
 _Thoughts on Hovercast:_
 
