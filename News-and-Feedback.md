@@ -62,6 +62,9 @@ Twitter (sorry, not linked):
 - Amazing stuff by Aesthetic Interactive 
 - Hovercast VR Menu - exciting to see some drop-in standards for UI in VR emerging. Maybe one day an entire OS? 
 - WOW ! Aesthetic Interactive has released a slick #VR interace using oculus Rift & leapmotion
+- Awesome project - Hovercast VR Menu
+- The future of customized entertainment will be in the combined form of holography and hovercast.#vision #innovation
+- a new and more interactive interface for virtual reality _(translated)_
 
 ---
 ### [Proof-of-Concept Demo](http://prostheticknowledge.tumblr.com/post/110186088036/hovercast-vr-menu-functional-proof-of-concept-demo)
