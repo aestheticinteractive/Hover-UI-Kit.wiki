@@ -154,3 +154,10 @@ _With several animated GIFs created from the Hovercast YouTube video._
 > [and much more...]
 
 _Includes several informal design guidelines for VR interfaces, tips for building VR tools, and some considerations for working with Leap Motion input._
+
+---
+### [Developer Spotlight: Zach Kinstner, Hovercast VR](http://www.twitch.tv/leapmotiondeveloper/b/638196472)
+
+**Twitch.TV** / Live Interview / Zach Kinstner with [Wilbur Yu](http://blog.leapmotion.com/author/wilburyu/) / 2015-03-17
+
+Zach discusses his Hovercast and Hoverboard VR interface projects, his recent Fragmental 3D game, design and user experience with VR and Leap Motion, and more.
