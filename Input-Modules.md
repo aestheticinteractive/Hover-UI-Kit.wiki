@@ -1,3 +1,6 @@
+#### NOTE: This document is out-of-date as of March 30, 2015. While many of the general concepts remain correct, several of the script names and technical details have changed. Please see [issue #21](https://github.com/aestheticinteractive/Hovercast-VR-Menu/issues/21) for details and discussion. Updated documentation is coming soon.
+
+---
 Hovercast is built in a way that can support a variety of 3D input methods and VR/AR headsets. Support for different input, in particular, is introduced via [input modules](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Devices). These modules must implement Hovercast's various [input interfaces](https://github.com/aestheticinteractive/Hovercast-VR-Menu/tree/master/Unity/Assets/Hovercast/Core/Input).
 
 ---
