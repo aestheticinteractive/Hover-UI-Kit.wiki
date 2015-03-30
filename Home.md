@@ -1,11 +1,13 @@
-Pages:
+# Hover VR Interfaces
 
-- [Demo Screenshots](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Demo-Screenshots)
-- [Getting Started](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Getting-Started)
- - [Quick Start](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Quick-Start)
- - [Types of Menu Items](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Types-of-Menu-Items)
- - [Menu Item Listeners](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Menu-Item-Listeners)
- - [Input Modules](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Input-Modules)
-- [Hovercast Showcase](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Hovercast-Showcase)
-- [News and Feedback](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/News-and-Feedback)
-- [Hovercast Licensing](https://github.com/aestheticinteractive/Hovercast-VR-Menu/wiki/Hovercast-Licensing)
+The user interfaces included the **Hover VR** project are built for use in virtual reality environments, with three-dimensional input from devices like the Leap Motion controller. They are available as open-source developer tools (please read the [license details](License Details)) for a wide range of use cases, and provide extensive out-of-the-box customization.
+
+A key aspect of these user interfaces is the use of the hover interaction. A hover begins when the cursor (for example, a finger-tip) moves toward an item. Once the cursor moves within the item's selection threshold, a timer begins. If the cursor stays within the selection threshold for the duration of that timer, a selection event occurs. All user interfaces in the **Hover VR** project use visual indicators (which show progress from 0 to 100%) for both the cursor's proximity and the selection timer.
+
+### Projects
+
+Visit the project overview pages to learn more:
+
+- **[Hovercursor](Hovercursor):** provides cursor functionality for all **Hover VR** projects.
+- **[Hovercast](Hovercast):** an arc-shaped, hand-attached, hierarchical menu interface.
+- **[Hoverboard](Hoverboard):** a general-use interface for attaching buttons to 3D planes.
