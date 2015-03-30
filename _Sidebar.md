@@ -1,6 +1,5 @@
 **General**
 - [Home](Home)
-- [News & Feedback](News and Feedback)
 - [GPLv3 Licensing Details](Licensing Details)
 
 ---
@@ -11,6 +10,7 @@
 - [Overview/Integration](Hovercast)
 - [Showcase](Hovercast Showcase)
 - [Media](Demo Screenshots)
+- [News & Feedback](Hovercast | News And Feedback)
 
 **Hoverboard**
 - [Overview/Integration](Hoverboard)
