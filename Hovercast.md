@@ -33,8 +33,8 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
 
 1. Add/configure the Leap Motion _HandController_ Prefab.
     1. Attach the `HovercastLeapInput` script to it.
-        1. For head-mounted mode, set the "Active Palm Direction" property to [0, -1, 0].
-        1. For table-mounted mode, set the "Active Palm Direction" property to [0, -0.5, -1].
+        1. If head-mounted, set the "Active Palm Direction" property to [0, -1, 0].
+        1. If table-mounted, set the "Active Palm Direction" property to [0, -0.5, -1].
 1. Create an empty GameObject named _HovercastMenu_.
     1. Attach the `HovercastItemHierarchy` script to it.
 1. Create GameObjects, each representing a menu item, as children of _HovercastMenu_ (or as children of other menu items).
@@ -61,7 +61,22 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
 
 **Notes**
 
+- `HovercastSetup` obtains its "Item Hierarchy" using the following priorities:
+    1. Use the script specified in the "Item Hierarchy" property.
+    1. Use the first `HovercastItemHierarchy`-based script found in the scene.
+    1. Throw an exception.
+- `HovercastSetup` obtains its "Hovercursor" using the following priorities:
+    1. Use the script specified in the "Hovercursor" property.
+    1. Use the first `HovercursorSetup`-based script found in the scene.
+    1. Throw an exception.
 - `HovercastSetup` obtains its "Default Item Visual Settings" using the following priorities:
     1. Use the script specified in the "Default Item Visual Settings" property.
-    1. Use the first `HovercastItemVisualSettings`-based script found in the scene.
     1. Create, attach, and use the default `HovercastItemVisualSettingsStandard` script.
+- `HovercastSetup` obtains its "Interaction Settings" using the following priorities:
+    1. Use the script specified in the "Interaction Settings" property.
+    1. Use the first `HovercastInteractionSettings`-based script found in the scene.
+    1. Create, attach, and use the default `HovercastInteractionSettings` script.
+- `HovercastSetup` obtains its "Input" using the following priorities:
+    1. Use the script specified in the "Input" property.
+    1. Use the first `HovercastInput`-based script found in the scene.
+    1. Throw an exception.
