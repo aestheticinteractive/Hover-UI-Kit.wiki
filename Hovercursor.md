@@ -43,7 +43,7 @@ Use the steps for only one of the input modules below.
     - Select a specific `HovercursorVisualSettings` instance for the "Default Visual Settings" property.
     - Select a specific `HovercursorInput` instance for the "Input" property.
 
-**Notes**
+**Technical Notes**
 
 - `HovercursorSetup` obtains its "Default Visual Settings" using the following priorities:
     1. Use the script specified in the "Default Visual Settings" property.
