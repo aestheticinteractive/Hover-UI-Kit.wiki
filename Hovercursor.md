@@ -9,10 +9,10 @@ Each interface (like Hovercast and Hoverboard) registers its own [`IHovercursorD
 
 Hovercursor requires the following assemblies. Replace `[MODULE]` with the desired input module (like `Leap` or `Look`).
 
-- `Hover.Common`
-- `Hover.Common.Input.[MODULE]` (if it exists)
-- `Hover.Cursor`
-- `Hover.Cursor.Input.[MODULE]`
+- `Hover.Common.dll`
+- `Hover.Common.Input.[MODULE].dll` (if it exists)
+- `Hover.Cursor.dll`
+- `Hover.Cursor.Input.[MODULE].dll`
 
 
 ---
