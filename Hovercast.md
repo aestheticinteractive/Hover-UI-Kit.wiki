@@ -66,7 +66,7 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
     - Attach a custom-written, `HovercastItemListener`-based script to it.
         - Adjust any properties that it might have.
 
-**Notes**
+**Technical Notes**
 
 - `HovercastSetup` obtains its "Item Hierarchy" using the following priorities:
     1. Use the script specified in the "Item Hierarchy" property.
