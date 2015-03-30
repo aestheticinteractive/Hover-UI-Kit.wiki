@@ -1,0 +1,24 @@
+**General**
+- [Home](Home)
+- [News & Feedback](News and Feedback)
+- [GPLv3 Licensing](Hovercast Licensing)
+
+---
+**Hovercursor**
+- [Overview/Integration](Hovercursor)
+
+**Hovercast**
+- [Overview/Integration](Hovercast)
+- [Showcase](Hovercast Showcase)
+- [Media](Demo Screenshots)
+
+**Hoverboard**
+- [Overview/Integration](Hoverboard)
+
+---
+**Old Docs**
+- [[Getting Started]]
+- [[Quick Start]]
+- [[Input Modules]]
+- [[Menu Item Listeners]]
+- [[Types of Menu Items]]
