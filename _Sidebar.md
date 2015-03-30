@@ -8,8 +8,8 @@
 
 **Hovercast**
 - [Overview/Integration](Hovercast)
-- [Showcase](Hovercast Showcase)
-- [Media](Demo Screenshots)
+- [Showcase](Hovercast | Showcase)
+- [Media](Hovercast | Media)
 - [News & Feedback](Hovercast | News And Feedback)
 
 **Hoverboard**
