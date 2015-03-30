@@ -87,6 +87,6 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
     1. Use the script specified in the "Input" property.
     1. Use the first `HovercastInput`-based script found in the scene.
     1. Throw an exception.
-- A GameObject that representings a menu item (which has an `HovercastItem` script attached) can also have:
+- A GameObject that represents a menu item (which has an `HovercastItem` script attached) can also have:
     - One `HovercastItemVisualSettings`-based script attached, which changes only that item's visual settings.
     - One or more `HovercastItemListener`-based scripts attached, which allow for custom handling of that item's events.
