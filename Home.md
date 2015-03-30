@@ -8,6 +8,6 @@ A key aspect of these user interfaces is the use of the hover interaction. A hov
 
 Visit the project overview pages to learn more:
 
-- **[Hovercursor](Hovercursor):** provides cursor functionality for all other projects.
+- **[Hovercursor](Hovercursor):** provides cursor-related functionality for all other projects.
 - **[Hovercast](Hovercast):** an arc-shaped, hand-attached, hierarchical menu interface.
 - **[Hoverboard](Hoverboard):** a general-use interface for attaching buttons to 3D planes.
