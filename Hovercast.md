@@ -58,6 +58,13 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
     - Select a specific `HovercastVisualSettings` instance for the "Default Item Visual Settings" property.
     - Select a specific `HovercastInteractionSettings` instance for the "Interaction Settings" property.
     - Select a specific `HovercastInput` instance for the "Input" property.
+- Find any menu item GameObject (one with an attached `HovercastItem` script).
+    - Attach the `HovercastItemVisualSettingsStandard` script to it.
+        - Adjust the various properties.
+    - Attach a custom-written, `HovercastItemVisualSettings`-based script to it (instead of the previous step).
+        - Adjust any properties that it might have.
+    - Attach a custom-written, `HovercastItemListener`-based script to it.
+        - Adjust any properties that it might have.
 
 **Notes**
 
@@ -80,3 +87,6 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
     1. Use the script specified in the "Input" property.
     1. Use the first `HovercastInput`-based script found in the scene.
     1. Throw an exception.
+- A GameObject that representings a menu item (which has an `HovercastItem` script attached) can also have:
+    - One `HovercastItemVisualSettings`-based script attached, which changes only that item's visual settings.
+    - One or more `HovercastItemListener`-based scripts attached, which allow for custom handling of that item's events.
