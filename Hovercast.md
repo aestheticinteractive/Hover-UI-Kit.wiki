@@ -55,7 +55,7 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
 - Find _Hovercast_'s `HovercastSetup` script.
     - Select a specific `HovercastItemHierarchy` instance for the "Item Hierarchy" property.
     - Select a specific `HovercursorSetup` instance for the "Hovercursor" property.
-    - Select a specific `HovercastVisualSettings` instance for the "Default Item Visual Settings" property.
+    - Select a specific `HovercastItemVisualSettings` instance for the "Default Item Visual Settings" property.
     - Select a specific `HovercastInteractionSettings` instance for the "Interaction Settings" property.
     - Select a specific `HovercastInput` instance for the "Input" property.
 - Find any menu item GameObject (one with an attached `HovercastItem` script).
