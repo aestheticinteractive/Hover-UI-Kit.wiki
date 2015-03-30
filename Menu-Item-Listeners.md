@@ -1,3 +1,6 @@
+#### NOTE: This document is out-of-date as of March 30, 2015. While many of the general concepts remain correct, several of the script names and technical details have changed. Please see [issue #21](https://github.com/aestheticinteractive/Hovercast-VR-Menu/issues/21) for details and discussion. Updated documentation is coming soon.
+
+---
 When building the menu hierarchy in Unity, each menu item is created as an object with an attached [`HovercastNavItem`](https://github.com/aestheticinteractive/Hovercast-VR-Menu/blob/master/Unity/Assets/Hovercast/Core/Navigation/HovercastNavItem.cs) script. To handle that menu item's events and actions, you'll also need to attach a custom "listener" script. Here's an example from the demo:
 
 ![Item with a custom HovercastNavItemListener](http://www.aestheticinteractive.com/clients/hovercast/docs/Hovercast-MenuData-Listener.png)
