@@ -23,4 +23,45 @@ Hovercast requires the following assemblies. Replace `[CAST_MODULE]` with the de
 ---
 ### Integration
 
-Use the steps for only one of the input modules below.
+Use the steps for only one of the input modules below. Note that Hovercast and Hovercursor can use different input modules.
+
+**Cursor**
+
+1. Add Hovercursor support using [these integration steps](Hovercursor#integration).
+
+**"Leap" Input Module**
+
+1. Add/configure the Leap Motion _HandController_ Prefab.
+    1. Attach the `HovercastLeapInput` script to it.
+        1. For head-mounted mode, set the "Active Palm Direction" property to [0, -1, 0].
+        1. For table-mounted mode, set the "Active Palm Direction" property to [0, -0.5, -1].
+1. Create an empty GameObject named _HovercastMenu_.
+    1. Attach the `HovercastItemHierarchy` script to it.
+1. Create GameObjects, each representing a menu item, as children of _HovercastMenu_ (or as children of other menu items).
+    1. Attach the `HovercastItem` script to each.
+        1. Enter a short string for the "Label" property.
+        1. Select the desired option for the "Item Type" property.
+        1. Adjust the other properties. Some properties are only available for specific item types.
+1. Create an empty GameObject named _Hovercast_ as a child of _HandController_.
+    1. Attach the `HovercastSetup` script to it.
+
+**Optional Steps**
+
+- Find _Hovercast_.
+    - Attach the `HovercastItemVisualSettingsStandard` script to it.
+        - Adjust the various properties.
+    - Attach the `HovercastInteractionSettings` script to it.
+        - Adjust the various properties.
+- Find _Hovercast_'s `HovercastSetup` script.
+    - Select a specific `HovercastItemHierarchy` instance for the "Item Hierarchy" property.
+    - Select a specific `HovercursorSetup` instance for the "Hovercursor" property.
+    - Select a specific `HovercastVisualSettings` instance for the "Default Item Visual Settings" property.
+    - Select a specific `HovercastInteractionSettings` instance for the "Interaction Settings" property.
+    - Select a specific `HovercastInput` instance for the "Input" property.
+
+**Notes**
+
+- `HovercastSetup` obtains its "Default Item Visual Settings" using the following priorities:
+    1. Use the script specified in the "Default Item Visual Settings" property.
+    1. Use the first `HovercastItemVisualSettings`-based script found in the scene.
+    1. Create, attach, and use the default `HovercastItemVisualSettingsStandard` script.
