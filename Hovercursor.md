@@ -36,12 +36,12 @@ Use the steps for only one of the input modules below.
 **Optional Steps**
 
 - Find _Hovercursor_.
-    - Attach the `HovercursorVisualSettings` script to it.
+    - Attach the `HovercursorVisualSettingsStandard` script to it.
         - Adjust the various properties.
 - Find _Hovercursor_'s `HovercursorSetup` script.
     - Select a `Transform` for the "Camera Transform" property.
-    - Select a specific `HovercursorVisualSettings` instance for the "Default Visual Settings" property.
-    - Select a specific `HovercursorInput` instance for the "Input" property.
+    - Select a specific `HovercursorVisualSettings`-based instance for the "Default Visual Settings" property.
+    - Select a specific `HovercursorInput`-based instance for the "Input" property.
 
 **Notes**
 
