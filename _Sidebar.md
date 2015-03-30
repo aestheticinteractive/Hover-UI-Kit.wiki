@@ -1,7 +1,7 @@
 **General**
 - [Home](Home)
 - [News & Feedback](News and Feedback)
-- [GPLv3 Licensing](Hovercast Licensing)
+- [GPLv3 Licensing Details](Licensing Details)
 
 ---
 **Hovercursor**
