@@ -37,7 +37,7 @@ Use the steps for only one of the input modules below. Note that Hovercast and H
         1. If table-mounted, set the "Active Palm Direction" property to [0, -0.5, -1].
 1. Create an empty GameObject named _HovercastMenu_.
     1. Attach the `HovercastItemHierarchy` script to it.
-1. Create GameObjects, each representing a menu item, as children of _HovercastMenu_ (or as children of other menu items).
+1. Create empty GameObjects, each representing a menu item, as children of _HovercastMenu_ (or as children of other menu items).
     1. Attach the `HovercastItem` script to each.
         1. Enter a short string for the "Label" property.
         1. Select the desired option for the "Item Type" property.
