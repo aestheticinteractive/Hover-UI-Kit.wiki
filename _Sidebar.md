@@ -12,7 +12,7 @@
 - [Integration](Hovercast Integration)
 - [Item Types](Hovercast Item Types)
 - [Showcase](Hovercast Showcase)
-- [Media](Hovercast Media)
+- [Video & Images](Hovercast Video And Images)
 - [News & Feedback](Hovercast News And Feedback)
 
 **Hoverboard**
