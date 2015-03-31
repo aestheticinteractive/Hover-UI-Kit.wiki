@@ -1,3 +1,13 @@
+### Assemblies
+
+Hovercursor requires the following assemblies. Replace `[MODULE]` with the desired input module (like `Leap` or `Look`).
+
+- `Hover.Common.dll`
+- `Hover.Common.Input.[MODULE].dll` (if it exists)
+- `Hover.Cursor.dll`
+- `Hover.Cursor.Input.[MODULE].dll`
+
+---
 ### Input Modules
 
 Use the steps for only one of the input modules below.
