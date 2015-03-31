@@ -15,7 +15,8 @@
 - [News & Feedback](Hovercast News And Feedback)
 
 **Hoverboard**
-- [Overview/Integration](Hoverboard)
+- [Overview](Hoverboard)
+- [Integration](Hoverboard Integration)
 
 ---
 **Old Docs**
