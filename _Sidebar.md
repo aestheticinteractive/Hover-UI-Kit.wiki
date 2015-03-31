@@ -11,6 +11,7 @@
 - [Overview](Hovercast)
 - [Integration](Hovercast Integration)
 - [Item Types](Hovercast Item Types)
+- [Item Listeners](Hovercast Item Listeners)
 - [Showcase](Hovercast Showcase)
 - [Video & Images](Hovercast Video And Images)
 - [News & Feedback](Hovercast News And Feedback)
@@ -24,4 +25,3 @@
 - [[Getting Started]]
 - [[Quick Start]]
 - [[Input Modules]]
-- [[Menu Item Listeners]]
