@@ -4,7 +4,8 @@
 
 ---
 **Hovercursor**
-- [Overview/Integration](Hovercursor)
+- [Overview](Hovercursor)
+- [Integration](Hovercursor Integration)
 
 **Hovercast**
 - [Overview/Integration](Hovercast)
