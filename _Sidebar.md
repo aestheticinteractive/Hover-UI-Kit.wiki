@@ -8,7 +8,8 @@
 - [Integration](Hovercursor Integration)
 
 **Hovercast**
-- [Overview/Integration](Hovercast)
+- [Overview](Hovercast)
+- [Integration](Hovercast Integration)
 - [Showcase](Hovercast Showcase)
 - [Media](Hovercast Media)
 - [News & Feedback](Hovercast News And Feedback)
