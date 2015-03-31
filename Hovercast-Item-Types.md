@@ -1,6 +1,3 @@
-#### NOTE: This document is out-of-date as of March 30, 2015. While many of the general concepts remain correct, several of the script names and technical details have changed. Please see [issue #21](https://github.com/aestheticinteractive/Hovercast-VR-Menu/issues/21) for details and discussion. Updated documentation is coming soon.
-
----
 All item types extend from the [`BaseItem`](../blob/master/Core/Solution/Hover.Common/Items/BaseItem.cs) class.
 
 |Type | Description |
