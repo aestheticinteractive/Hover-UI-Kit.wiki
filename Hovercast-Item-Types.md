@@ -1,3 +1,5 @@
+### Core Items
+
 All item types extend from the [`BaseItem`](../blob/master/Core/Solution/Hover.Common/Items/BaseItem.cs) class.
 
 |Type | Description |
@@ -10,7 +12,9 @@ All item types extend from the [`BaseItem`](../blob/master/Core/Solution/Hover.C
 |[**Slider**](../blob/master/Core/Solution/Hover.Common/Items/Types/SliderItem.cs)|An input for selecting a value within a range. The range can be continuous, or have a number of evenly spaced snapping points. Uses a Sticky item as its handle. When the handle is selected, it follows the position of the cursor.|
 
 ---
-Attaching the [`HovercastItem`](../blob/master/Core/Solution/Hover.Cast/Items/HovercastItem.cs) script to a GameObject makes several item-related properties available. These properties represent the item's initial state -- after the application starts, use item classes above to make changes via code.
+### Unity Item Setup
+
+Attaching the [`HovercastItem`](../blob/master/Core/Solution/Hover.Cast/Items/HovercastItem.cs) script to a GameObject makes several item-related properties available. These properties represent the item's initial state -- after the application starts, use "Core Item" classes above to make changes.
 
 Here are several examples from the Hovercast demo:
 
