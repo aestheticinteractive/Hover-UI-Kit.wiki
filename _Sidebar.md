@@ -8,9 +8,9 @@
 
 **Hovercast**
 - [Overview/Integration](Hovercast)
-- [Showcase](Hovercast | Showcase)
-- [Media](Hovercast | Media)
-- [News & Feedback](Hovercast | News And Feedback)
+- [Showcase](Hovercast Showcase)
+- [Media](Hovercast Media)
+- [News & Feedback](Hovercast News And Feedback)
 
 **Hoverboard**
 - [Overview/Integration](Hoverboard)
