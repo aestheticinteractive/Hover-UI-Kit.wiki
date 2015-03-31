@@ -10,6 +10,7 @@
 **Hovercast**
 - [Overview](Hovercast)
 - [Integration](Hovercast Integration)
+- [Item Types](Hovercast Item Types)
 - [Showcase](Hovercast Showcase)
 - [Media](Hovercast Media)
 - [News & Feedback](Hovercast News And Feedback)
@@ -24,4 +25,3 @@
 - [[Quick Start]]
 - [[Input Modules]]
 - [[Menu Item Listeners]]
-- [[Types of Menu Items]]
