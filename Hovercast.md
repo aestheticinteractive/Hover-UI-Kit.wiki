@@ -1,4 +1,6 @@
-### Overview
+![Loading animation...](http://www.aestheticinteractive.com/hover/cast/Hovercast-Main-640.gif)
+
+#### An arc-shaped menu interface that extends from your fingertips.
 
 Hovercast is an arc-shaped menu interface that follows the 3D position/rotation of a user's hand (or other input point). The interface provides virtual reality applications with support for complex controls and actions, all powered by simple, reliable movements and gestures.
 
