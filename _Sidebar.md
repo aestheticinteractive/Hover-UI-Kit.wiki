@@ -20,6 +20,7 @@
 **Hoverboard**
 - [Overview](Hoverboard)
 - [Integration](Hoverboard Integration)
+- [Video & Images](Hoverboard Video And Images)
 
 ---
 **Old Docs**
