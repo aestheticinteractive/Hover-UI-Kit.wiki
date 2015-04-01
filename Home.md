@@ -1,4 +1,4 @@
-# Hover VR Interfaces
+# Hover VR Interface Kit
 
 The user interfaces included the **Hover VR** project are built for use in virtual reality environments, with three-dimensional input from devices like the Leap Motion controller. They are available as open-source developer tools (please read the [license details](License Details)) for a wide range of use cases, and provide extensive out-of-the-box customization.
 
