@@ -1,4 +1,6 @@
-### Overview
+![Loading animation...](http://www.aestheticinteractive.com/hover/board/Hoverboard-Main-640.gif)
+
+#### Interactive panels, placed relative to the camera or anywhere else.
 
 Hoverboard is a user interface that places buttons onto three-dimensional planes. The interface provides virtual reality applications with support for complex controls and actions, all powered by simple, reliable movements and gestures.
 
