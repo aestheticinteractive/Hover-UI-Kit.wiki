@@ -6,6 +6,7 @@
 **Hovercursor**
 - [Overview](Hovercursor)
 - [Integration](Hovercursor Integration)
+- [Video & Images](Hovercursor Video And Images)
 
 **Hovercast**
 - [Overview](Hovercast)
