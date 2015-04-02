@@ -7,7 +7,7 @@ The purpose and vision of this project is to create interface elements that are 
 This project is open-source, and is available for use by other open-source developers. The [license details](License Details) page describes this in greater detail. Closed-source or commercial licensing is available, as well as software contracting/consultation services -- please [contact the developer](mailto:hover@aestheticinteractive.com) for more information.
 
 ---
-**Hover VR** is designed and built by **Zach Kinstner** -- find him at [GitHub](http://github.com/zachkinstner), [Twitter](http://twitter.com/zachkinstner) (please follow!), and [StackOverflow](http://stackoverflow.com/users/2890781/zachkinstner) (ask `hover-vr`-tagged questions). Zach works on client-based and in-house projects via his one-man software development company, **[Aesthetic Interactive](http://aestheticinteractive.com)**.
+**Hover VR** is designed and built by **Zach Kinstner** -- find him at [GitHub](http://github.com/zachkinstner), [Twitter](http://twitter.com/zachkinstner) (please follow!), and [StackOverflow](http://stackoverflow.com/users/2890781/zachkinstner) (ask `hover-vr`-tagged questions!). Zach works on client-based and in-house projects via his one-man software development company, **[Aesthetic Interactive](http://aestheticinteractive.com)**.
 
 ---
 ### Projects
