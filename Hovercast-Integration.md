@@ -31,7 +31,7 @@ Hovercast requires the following assemblies. Replace `[CAST_MODULE]` with the de
 ---
 ### Input Modules
 
-Use the steps for only one of the input modules below. Note that Hovercast and Hovercursor can use different input modules.
+Note: Hovercast and Hovercursor may use different [input modules](Hovercast Input Modules).
 
 ##### `Leap`
 
