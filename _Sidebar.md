@@ -5,6 +5,7 @@
 **Hovercursor**
 - [Overview](Hovercursor)
 - [Integration](Hovercursor Integration)
+- [Input Modules](Hovercursor Input Modules)
 - [Video & Images](Hovercursor Video And Images)
 
 **Hovercast**
