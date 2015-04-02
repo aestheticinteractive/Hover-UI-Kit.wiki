@@ -23,7 +23,7 @@ Use the links below (or the side-bar at the right) to find project details, inte
 ---
 ### Themes
 
-The projects in the **Hover VR** family share various common themes.
+The projects in the **Hover VR** family share several common themes. These themes promote a particular vision for usability and user experience in virtual reality. They also ensure that the products have consistent interactions and behaviors.
 
 #### Hover
 
