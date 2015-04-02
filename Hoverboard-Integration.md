@@ -12,6 +12,7 @@ Hoverboard requires the following assemblies. Replace `[CURSOR_MODULE]` with the
 ---
 ### Prerequisites
 
+1. Download [the latest **Hover VR** release](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), then import it into your Unity project.
 1. [Add **Hovercursor** support](Hovercursor Integration).
 
 ---
