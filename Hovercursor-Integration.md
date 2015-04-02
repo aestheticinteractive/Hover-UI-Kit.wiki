@@ -8,6 +8,11 @@ Hovercursor requires the following assemblies. Replace `[MODULE]` with the desir
 - `Hover.Cursor.Input.[MODULE].dll`
 
 ---
+### Prerequisites
+
+1. Download [the latest **Hover VR** release](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), then import it into your Unity project.
+
+---
 ### Input Modules
 
 Use the steps for only one of the input modules below.
