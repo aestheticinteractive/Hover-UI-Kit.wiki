@@ -11,6 +11,7 @@
 **Hovercast**
 - [Overview](Hovercast)
 - [Integration](Hovercast Integration)
+- [Input Modules](Hovercast Input Modules)
 - [Item Types](Hovercast Item Types)
 - [Item Listeners](Hovercast Item Listeners)
 - [Showcase](Hovercast Showcase)
