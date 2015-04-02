@@ -2,7 +2,7 @@
 
 #### An arc-shaped menu interface that extends from your fingertips.
 
-**[Visit the Integration page to get started >](Hovercast Integration)**
+**[Read the integration guide to get started >](Hovercast Integration)**
 
 Hovercast is an arc-shaped menu interface that follows the 3D position/rotation of a user's hand (or other input point). The interface provides virtual reality applications with support for complex controls and actions, all powered by simple, reliable movements and gestures.
 
