@@ -21,7 +21,7 @@ The `Leap` input module places cursors at the fingertips and/or palm-center of e
 ---
 ### Look
 
-The `Look` input module places a cursor based on the a `Transform` that represents the direction of the camera. For a VR headset, this is typically a GameObject oriented between the left/right cameras. Hovercursor casts a ray (with a forward direction `0, 0, 1`) from this `Transform`, and sets the cursor position based upon the ray's intersection with the nearest **Hover VR** interface plane.
+The `Look` input module places a cursor based on the a `Transform` that represents the direction of the camera. For a VR headset, this is typically a GameObject oriented between the left/right cameras. The cursor position is placed at the intersection of the line-of-sight (a ray with a forward direction `(0, 0, 1)`, relative to the provided `Transform`) and with the nearest **Hover VR** interface plane.
 
 - **Assembly**: `Hover.Cursor.Input.Look.dll`
 - **Hardware**: No specific requirements; works well with [Oculus Rift](https://www.oculus.com/) headset
