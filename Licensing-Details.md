@@ -4,7 +4,7 @@
 
 - **Open-source projects** (commercial or not) may use **Hover VR** freely. Technically, these projects are also supposed to use a GPLv3-compatible license. Open-source projects allow other developers to see real-life integration examples, to review/help with integration issues/ideas, and to also see any modifications made to the Hovercast source code. All of these details can help to improve and expand the **Hover VR** project.
 
-- **Closed-source projects** must [contact the **Hover VR** developer](hovercast@aestheticinteractive.com) to arrange a per-project licensing agreement. For commercial projects, this may include licensing fees.
+- **Closed-source projects** must [contact the developer](hover@aestheticinteractive.com) to arrange a per-project licensing agreement. For commercial projects, this may include licensing fees. Software contracting/consultation services are available via [Aesthetic Interactive](http://aestheticinteractive.com).
 
 ---
 ### Let Us Know!
