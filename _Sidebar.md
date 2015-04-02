@@ -27,4 +27,3 @@
 **Old Docs**
 - [[Getting Started]]
 - [[Quick Start]]
-- [[Input Modules]]
