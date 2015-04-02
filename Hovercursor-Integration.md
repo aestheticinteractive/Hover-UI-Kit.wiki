@@ -15,7 +15,7 @@ Hovercursor requires the following assemblies. Replace `[MODULE]` with the desir
 ---
 ### Input Modules
 
-Use the steps for only one of the input modules below.
+Use the steps for only one of the [input modules](Hovercursor Input Modules) below.
 
 ##### `Leap`
 
