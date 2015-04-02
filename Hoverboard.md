@@ -2,7 +2,7 @@
 
 #### Interactive panels, placed relative to the camera or anywhere else.
 
-**[Visit the Integration page to get started >](Hoverboard Integration)**
+**[Read the integration guide to get started >](Hoverboard Integration)**
 
 Hoverboard is a user interface that places buttons onto three-dimensional planes. The interface provides virtual reality applications with support for complex controls and actions, all powered by simple, reliable movements and gestures.
 
