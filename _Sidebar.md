@@ -2,7 +2,6 @@
 - [Home](Home)
 - [GPLv3 Licensing Details](Licensing Details)
 
----
 **Hovercursor**
 - [Overview](Hovercursor)
 - [Integration](Hovercursor Integration)
