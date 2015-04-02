@@ -9,7 +9,7 @@
 ---
 ### Let Us Know!
 
-In all cases, please do [contact **Hover VR**](mailto:hovercast@aestheticinteractive.com) about your project. Your project can be included on a [Showcase page](Hovercast Showcase), and also receive various social media mentions. The goal of the **Hover VR** project is to help developers make great virtual reality experiences, and we want to help share them!
+In all cases, please [notify **Hover VR**](mailto:hover@aestheticinteractive.com) about your project. Your project can be included on a [Showcase page](Hovercast Showcase), and also receive various social media mentions. The goal of the **Hover VR** project is to help developers make great virtual reality experiences, and we want to help share them!
 
 ---
 ### Attribution, Please!
