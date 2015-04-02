@@ -13,3 +13,4 @@ The `Leap` input module places the menu interface via the position and orientati
 - **Hovercursor**:
     - Cursor(s) become inactive when the menu interface is not available.
     - The hand-attached menu interface represents one interaction plane.
+    - The requested cursor types are only applied to the non-menu hand.
