@@ -25,7 +25,7 @@ The `Look` input module places a cursor based on the a `Transform` that represen
 
 - **Assembly**: `Hover.Cursor.Input.Look.dll`
 - **Hardware**: No specific requirements; works well with [Oculus Rift](https://www.oculus.com/) headset
-- **Integration**: [View instructions](Hovercursor Integration#leap)
-- **Source**: [View source](../tree/master/Core/Solution/Hover.Cursor.Input.Leap)
+- **Integration**: [View instructions](Hovercursor Integration#look)
+- **Source**: [View source](../tree/master/Core/Solution/Hover.Cursor.Input.Look)
 - **Supported Cursor Types**: 
     - `Look`
