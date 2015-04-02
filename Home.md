@@ -1,11 +1,18 @@
 # Hover VR Interface Kit
 
-The user interfaces included the **Hover VR** project are built for use in virtual reality environments, with three-dimensional input from devices like the Leap Motion controller. They are available as open-source developer tools (please read the [license details](License Details)) for a wide range of use cases, and provide extensive out-of-the-box customization.
+The user interfaces in the **Hover VR** family are designed for use in virtual reality environments, paired with three-dimensional input devices (like the Leap Motion controller). These interfaces can support a wide range of use cases, and provide extensive out-of-the-box customization. 
+
+The purpose and vision of this project is to create interface elements that are suitable for immersive interaction within a virtual reality environment. Users can perform complex actions and controls without requiring traditional input devices like a mouse or keyboard. Developers can create better, more complete experiences -- without the need to build their own specialized interface elements.
+
+This project is open-source, and is available for use by other open-source developers. The [license details](License Details) page describes this in greater detail. Closed-source or commercial licensing is available, as well as software contracting/consultation services -- please [contact the developer](mailto:hover@aestheticinteractive.com) for more information.
+
+---
+**Hover VR** is designed and built by **Zach Kinstner**. You can find him at [GitHub](http://github.com/zachkinstner), [Twitter](http://twitter.com/zachkinstner) (please follow!), and [StackOverflow](http://stackoverflow.com/users/2890781/zachkinstner) (ask `hover-vr`-tagged questions). Zach works on client-based and in-house projects via his one-man software development company, **[Aesthetic Interactive](http://aestheticinteractive.com)**.
 
 ---
 ### Projects
 
-Visit the project overview pages to learn more:
+Use the links below (or the side-bar at the right) to find project details, integration guides, animations, images, and more.
 
 |Project|Description|
 |:---|:---|
