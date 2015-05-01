@@ -161,3 +161,23 @@ _Includes several informal design guidelines for VR interfaces, tips for buildin
 **Twitch.TV** / Live Interview / Zach Kinstner with [Wilbur Yu](http://blog.leapmotion.com/author/wilburyu/) / 2015-03-17
 
 Zach discusses his Hovercast and Hoverboard VR interface projects, his recent Fragmental 3D game, design and user experience with VR and Leap Motion, and more.
+
+---
+### [Building Graffiti 3D: A Journey through Space and Design](http://blog.leapmotion.com/building-graffiti-3d-journey-space-design/)
+
+**Leap Motion Blog** / by Scott Kuehnert / Blog Post / 2015-03-08
+
+> I knew I needed to adopt a menu system of some sort. The new Arm HUD Widget by Leap Motion looked good, but I knew it wouldn’t be released for some time. Then I discovered Hovercast.
+
+> Hovercast opened up a world of possibilities within my application. Before integrating it, I didn’t quite appreciate how much the settings interactions impacted the utility of the application. [...] the colors rarely got modified by anyone; users just seemed to default to whatever presets came with the app. Now people can control the precise output color while in the game using sliders in Hovercast (that I mapped to hue, saturation, and brightness).
+
+> The novelty of seeing the menu at your fingertips seemed to be enough to entertain some people. They would sit and happily poke buttons for minutes before trying to draw anything.
+
+---
+### [4 Design Problems for VR Tracking (And How to Solve Them)](http://blog.leapmotion.com/4-design-problems-vr-tracking-solve/)
+
+**Leap Motion Blog** / by Alex Colgan / Blog Post / 2015-04-13
+
+> While our software is constantly getting better at tracking potential hand poses, some will always track better than others. Whenever possible, encourage users to keep their fingers splayed and hands perpendicular to the field of view – like the [Hovercast Menu system](http://blog.leapmotion.com/hovercast-vr-menu-power-fingertips/) at the top of this post. This is by far the most reliable VR tracking pose.
+
+_Displays a Hovercast animation as the header graphic._
