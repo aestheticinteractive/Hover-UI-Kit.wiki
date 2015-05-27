@@ -181,3 +181,10 @@ Zach discusses his Hovercast and Hoverboard VR interface projects, his recent Fr
 > While our software is constantly getting better at tracking potential hand poses, some will always track better than others. Whenever possible, encourage users to keep their fingers splayed and hands perpendicular to the field of view – like the [Hovercast Menu system](http://blog.leapmotion.com/hovercast-vr-menu-power-fingertips/) at the top of this post. This is by far the most reliable VR tracking pose.
 
 _Displays a Hovercast animation as the header graphic._
+
+---
+### [2015 SVVR - The Future of Wearable Displays and Inputs (David Holz)](https://www.youtube.com/watch?v=xAUG6prB2nA&feature=youtu.be&t=14m3s)
+
+**Presentation at SVVR** / by David Holz / see 14:03 / 2015-05-19
+
+> As we're losing these physical interfaces, you might ask, "Where do I put them?" [...] It gets very confusing. The trend we're seeing is what we call "virtual wearable interfaces" [...] [Hovercast] puts the interface on people's hands. [...] You're tilting your hand towards the camera, and these interface elements come out. [...] This is super-powerful and super-cool.
