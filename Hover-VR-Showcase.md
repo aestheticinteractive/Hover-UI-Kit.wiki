@@ -15,7 +15,7 @@ Ever wanted to build your own firework? Watch one explode from up close? Make it
 
 _Thoughts on Hoverboard:_
 
-> Overall, I see the fireworks as being a cool/enticing aspect of the app, but my real focus is on nailing down a really nice next-generation UI using Hoverboard. I want people to look at it and see the future ;)
+> Overall, I see the fireworks as being a cool/enticing aspect of the app, but my primary focus is creating a really nice, next-generation UI using Hoverboard. For this project, I have built some custom Hoverboard renderers to display 3D icons on buttons, created some flip/slide/fade panel animations, etc.
 
 ---
 ### [Graffiti 3D](http://jscottk.itch.io/graffiti-3d)
