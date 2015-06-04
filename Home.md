@@ -10,6 +10,11 @@ This project is open-source, and is available for use by other open-source devel
 **Hover VR** is designed and built by **Zach Kinstner** -- find him at [GitHub](http://github.com/zachkinstner), [Twitter](http://twitter.com/zachkinstner) (please follow!), and [StackOverflow](http://stackoverflow.com/users/2890781/zachkinstner) (ask `hover-vr`-tagged questions!). Zach works on client-based and in-house projects via his one-man software development company, **[Aesthetic Interactive](http://aestheticinteractive.com)**.
 
 ---
+### Getting Started
+
+Before diving into the detailed integration guides for each **Hover VR** interface project, please review the **[[Getting Started]]** page for an overview of the main steps.
+
+---
 ### Projects
 
 Use the links below (or the side-bar at the right) to find project details, integration guides, animations, images, and more.
