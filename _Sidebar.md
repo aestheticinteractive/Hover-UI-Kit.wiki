@@ -1,5 +1,6 @@
 **General**
 - [Home](Home)
+- [[Getting Started]]
 - [GPLv3 Licensing Details](Licensing Details)
 
 **Hovercursor**
@@ -22,8 +23,3 @@
 - [Overview](Hoverboard)
 - [Integration](Hoverboard Integration)
 - [Video & Images](Hoverboard Video And Images)
-
----
-**Old Docs**
-- [[Getting Started]]
-- [[Quick Start]]
