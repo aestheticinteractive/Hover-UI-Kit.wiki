@@ -12,6 +12,8 @@ Hovercursor requires the following assemblies. Replace `[MODULE]` with the desir
 
 1. Download [the latest **Hover VR** release](../releases), then import it into your Unity project.
 
+**Important note:** by default, Hovercursor will not display cursors on its own. Cursors will appear once there is a Hovercast or Hoverboard element in the scene.
+
 ---
 ### Input Modules
 
@@ -55,3 +57,4 @@ Use the steps for only one of the [input modules](Hovercursor Input Modules) bel
     1. Throw an exception.
 - `HovercursorSetup` uses the "Camera Transform" property to ensure that the cursor elements always face toward the desired object. This object should either represent the camera itself, or the center of two VR cameras.
 - `HovercursorLookInput` uses the "Headset Camera Transform" property to fire a ray (relative to this transform) the `Vector3.forward` direction. The "Look" cursor appears at the intersection of this ray and the nearest interaction plane.
+- It is possible to display cursors _without_ a Hovercast or Hoverboard element in the scene. To do this,  create a custom [`IHovercursorDelegate`](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/blob/master/Core/Solution/Hover.Cursor/State/IHovercursorDelegate.cs) implementation, and [send that delegate to `HovercursorState`](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/blob/master/Core/Solution/Hover.Cursor/State/IHovercursorState.cs#L27).
