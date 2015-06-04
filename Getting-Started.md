@@ -22,6 +22,8 @@ Please note that the nature of the **Hover VR** license requires any changes to 
 
 The **Hover VR** project offers various "input modules" for particular devices. It is safe to delete any `.dll` files (in the `/Assets/Plugins` folder) that are not necessary for your project's needs. These input module are named with the format `Hover.[Common|Cursor|Cast|Board].Input.[Device name].dll`.
 
+At the moment, the **Hover VR** project is not dependent upon any specific VR headset. Scenarios like the "Look" input module obtain a headset's orientation information via its `Transform`.
+
 Of course, be sure to include the Assets/SDK for any VR or 3D input devices that your project requires. These files are not included in the **Hover VR** release builds.
 
 ---
