@@ -2,6 +2,7 @@
 - [Home](Home)
 - [[Getting Started]]
 - [GPLv3 Licensing Details](Licensing Details)
+- [Showcase](Hover VR Showcase)
 
 **Hovercursor**
 - [Overview](Hovercursor)
@@ -15,7 +16,6 @@
 - [Input Modules](Hovercast Input Modules)
 - [Item Types](Hovercast Item Types)
 - [Item Listeners](Hovercast Item Listeners)
-- [Showcase](Hovercast Showcase)
 - [Video & Images](Hovercast Video And Images)
 - [News & Feedback](Hovercast News And Feedback)
 
