@@ -10,6 +10,7 @@ Hovercursor requires the following assemblies. Replace `[MODULE]` with the desir
 ---
 ### Prerequisites
 
+1. Review the [[Getting Started]] page.
 1. Download [the latest **Hover VR** release](../releases), then import it into your Unity project.
 
 **Important note:** by default, Hovercursor will not display cursors on its own. Cursors will appear once there is a Hovercast or Hoverboard element in the scene.
