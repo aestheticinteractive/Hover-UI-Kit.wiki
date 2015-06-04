@@ -1,4 +1,3 @@
----
 ### 1. Licensing
 
 Please be sure to review the [licensing details](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/wiki/Licensing%20Details) for the **Hover VR** project. There are some scenarios where usage is free, some where usage requires permission, and others which require a formal/paid licensing agreement. In any case, don't hesitate to [email the developer](mailto:hover@aestheticinteractive.com) about your project and usage ideas!
@@ -34,3 +33,8 @@ Each interface project within **Hover VR** has its own detailed integration inst
 - [Hovercursor Integration](Hovercursor Integration)
 - [Hovercast Integration](Hovercast Integration)
 - [Hoverboard Integration](Hoverboard Integration)
+
+---
+### 5. Examples
+
+There are [several demo scenes](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/tree/master/Unity/Assets/Hover/Demo) available in the **Hover VR** code repository. These scenes cover a variety of scenarios for each of the different interface projects. In addition to the basic "test" scenes, the more complex scenes from the Hovercast and Hoverboard demos (and demo videos) are also available.
