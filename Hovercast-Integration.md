@@ -14,6 +14,7 @@ Hovercast requires the following assemblies. Replace `[CAST_MODULE]` with the de
 ---
 ### Prerequisites
 
+1. Review the [[Getting Started]] page.
 1. Download [the latest **Hover VR** release](../releases), then import it into your Unity project.
 1. [Add **Hovercursor** support](Hovercursor Integration).
 
