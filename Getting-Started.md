@@ -1,7 +1,7 @@
 ---
 ### 1. Licensing
 
-Please be sure to review the [licensing details](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/wiki/Licensing%20Details) for the **Hover VR** project. There are some scenarios where usage is free, some where usage requires permission, and others which require a formal/paid licensing agreement. In any case, don't hesitate to [email the developer](hover@aestheticinteractive.com) about your project and usage ideas!
+Please be sure to review the [licensing details](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/wiki/Licensing%20Details) for the **Hover VR** project. There are some scenarios where usage is free, some where usage requires permission, and others which require a formal/paid licensing agreement. In any case, don't hesitate to [email the developer](mailto:hover@aestheticinteractive.com) about your project and usage ideas!
 
 ---
 ### 2a. Release Builds
