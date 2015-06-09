@@ -29,6 +29,7 @@ Hoverboard requires the following assemblies. Replace `[CURSOR_MODULE]` with the
     1. Attach the `HoverboardItem` script to each.
         1. Enter a short string for the "Label" property.
         1. Enter the item's width (relative to its fixed height) for the "Width" property.
+        1. Adjust the other properties. Some properties are only available for specific item types.
 
 ---
 ### General
