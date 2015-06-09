@@ -19,15 +19,13 @@ Hoverboard requires the following assemblies. Replace `[CURSOR_MODULE]` with the
 ---
 ### Items
 
-Note: Hoverboard is still very new. This setup process (notably, creating panel/grid layouts) may change dramatically.
-
 1. Create empty GameObjects, each representing a panel (3D plane). These can be children of any GameObject.
     1. Set the position, rotation, and scale for each.
     1. Attach the `HoverboardPanel` script to each.
-1. Create empty GameObjects, each representing an item grid, as children of the desired panel GameObject.
-    1. Attach the `HoverboardGrid` script to each.
-        1. Adjust the various properties to determine the grid's position and arrangement on the panel.
-1. Create empty GameObjects, each representing a selectable item, as children of the desired grid GameObject.
+1. Create empty GameObjects, each representing a row or column of items, as children of the desired panel GameObject.
+    1. Attach the `HoverboardLayout` script to each.
+        1. Adjust the various properties to determine the layout's position and arrangement on the panel.
+1. Create empty GameObjects, each representing a selectable item, as children of the desired layout GameObject.
     1. Attach the `HoverboardItem` script to each.
         1. Enter a short string for the "Label" property.
         1. Enter the item's width (relative to its fixed height) for the "Width" property.
