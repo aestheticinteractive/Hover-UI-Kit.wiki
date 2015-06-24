@@ -11,7 +11,7 @@
 
 ![Firework Factory VR screenshot](http://www.aestheticinteractive.com/clients/hovercast/showcase/Firework-Factory-VR-Hoverboard.jpg)
 
-Ever wanted to build your own firework? Watch one explode from up close? Make it explode in reverse? Take a look at what you can do with Firework Factory VR. **[Watch the video >](https://www.youtube.com/watch?v=pJXiKb_R_2s)**
+In the Firework Factory, you can customize virtual fireworks, share your favorites, watch them explode from any angle, and even control time itself! Drift slowly amongst bullet-time fireworks passing by, get up-close-and-personal with the most explosive fireworks, view a slow zen-like firework implosion, or anywhere in-between. The entire experience is up to you. **[Watch the video >](https://www.youtube.com/watch?v=pJXiKb_R_2s)**
 
 _Thoughts on Hoverboard:_
 
