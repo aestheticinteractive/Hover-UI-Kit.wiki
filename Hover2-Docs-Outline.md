@@ -7,9 +7,10 @@
     - [ ] why use it
 - [x] Packages/Releases 
 - [x] Themes
-- [ ] Licensing
-- [ ] Getting Started
-    - [ ] Download latest release, import into project
+- [x] Licensing
+- [ ] :clock2: Getting Started
+    - [x] Confirm licensing
+    - [x] Download latest release, import into project
     - [ ] Setup
         - [ ] managers
         - [ ] cursor setup
