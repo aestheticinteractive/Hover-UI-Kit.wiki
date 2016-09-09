@@ -1,6 +1,8 @@
 ## Releases
 
-Hover UI Kit v2.0 is not released yet, but will soon be available to developers as an "alpha" release. The project is functionally ready to go, but it may be difficult to use until proper documentation is ready. For those that want to get started anyway, the `master` branch contains the latest v2.0 code and assets.
+_Hover UI Kit v2.0 is not released yet, but will soon be available to developers as an "alpha" release. The project is functionally ready to go, but it may be difficult to use until proper documentation is ready. For those that want to get started anyway, the `master` branch contains the latest v2.0 code and assets._
+
+Using a **Hover UI Kit** release build is the recommended way to get started. Download the `.unitypackage` files (including any optional modules) provided in the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), then import the package(s) into a Unity project. See details about the available packages below. No additional files from the code repository are needed.
 
 ## Packages
 
