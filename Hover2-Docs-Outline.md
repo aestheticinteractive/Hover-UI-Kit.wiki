@@ -1,0 +1,55 @@
+## Outline
+
+- Overview
+    - what is Hover UI Kit
+    - who can use it
+    - how might it be used
+    - why use it
+- Licensing
+- Getting Started
+    - Download latest release, import into project
+    - Setup
+        - managers
+        - cursor setup
+        - cursor renderers
+    - New item
+        - switch types
+        - switch renderers
+        - move cursors via transform
+    - See "X" section for...
+    - See "Y" section for...
+- Items
+    - Types
+    - Managers
+    - Events
+- Cursors
+    - Provider
+    - Capabilities (raycast, triggers, follower)
+    - Data
+    - Idle
+- Renderers
+    - Shapes
+    - Meshes
+    - Fills
+    - Updaters
+    - Items
+    - Cursors
+- Layouts
+    - Arc
+    - Rect
+- Input Module
+    - None (transforms)
+    - Leap Motion
+    - Leap Motion (Old)
+    - Vive
+    - Creating custom module
+- Interface Module
+    - Cast
+    - Cursor
+    - Key
+    - Panel
+    - Creating custom module
+- Renderer Module
+    - Alpha
+    - Opaque
+    - Creating custom module
