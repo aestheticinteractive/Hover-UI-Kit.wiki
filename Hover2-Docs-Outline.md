@@ -14,11 +14,10 @@
     - [x] Setup
         - [x] managers
         - [x] cursor setup
-        - [ ] cursor renderers
-    - [ ] New item
-        - [ ] switch types
-        - [ ] switch renderers
-        - [ ] move cursors via transform
+    - [ ] New items
+        - [ ] button type
+        - [ ] slider type
+    - [ ] move cursors via transform
     - [ ] See "X" section for...
     - [ ] See "Y" section for...
 - [ ] Items
