@@ -8,13 +8,17 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 ## Scene Setup
 
-1. Place the **HoverManagers** prefab into your scene. Within this prefab...
-    1. Optional: Adjust the cursor properties (in particular, to disable unwanted cursors).
+1. Place the **HoverManagers** prefab into your scene.
 1. Create an empty GameObject named _CursorRenderers_.
-1. Add the `HoverCursorRenderersBuilder` component to _CursorRenderers_. Within this component...
-    1. Optional: Adjust the properties as desired.
+1. Add the `HoverCursorRenderersBuilder` component to _CursorRenderers_.
     1. Click the "Build Cursor Renderers" button.
-    1. Optional: Double-click _CursorRenderers_ in the Hierarchy to show them all in the Scene view.
+
+#### Optional
+
+- Adjust the **HoverManagers** prefab's cursor properties (in particular, to disable unwanted cursors).
+- Adjust the `HoverCursorRenderersBuilder` component's properties (before clicking the "Build" button).
+- Double-click _CursorRenderers_ in the Hierarchy to show all of the renderers in the Scene view.
+
 
 #### Details
 
