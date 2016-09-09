@@ -8,12 +8,12 @@
 - [x] Packages/Releases 
 - [x] Themes
 - [x] Licensing
-- [ ] :clock2: Getting Started
+- [ ] :clock3: Getting Started
     - [x] Confirm licensing
     - [x] Download latest release, import into project
-    - [ ] Setup
-        - [ ] managers
-        - [ ] cursor setup
+    - [x] Setup
+        - [x] managers
+        - [x] cursor setup
         - [ ] cursor renderers
     - [ ] New item
         - [ ] switch types
