@@ -5,6 +5,7 @@
     - who can use it
     - how might it be used
     - why use it
+- Packages/Releases
 - Licensing
 - Getting Started
     - Download latest release, import into project
