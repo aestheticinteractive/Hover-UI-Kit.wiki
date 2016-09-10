@@ -28,11 +28,12 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**HoverManagers**](TODO) prefab and its components **TODO:link**
 - The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component) **TODO:link**
-
+- See the [**GettingStarted-SceneSetup**](TODO) example scene. **TODO:link**
 
 
 ## Checkbox Item
 
+1. Complete the **Scene Setup** steps above.
 1. Create an empty GameObject named _CheckboxItem_.
 1. Add the `HoverItemBuilder` component to _CheckboxItem_.
     1. Change the "Item Type" property to "Checkbox".
@@ -51,11 +52,12 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
-
+- See the [**GettingStarted-CheckboxAndSliderItems**](TODO) example scene. **TODO:link**
 
 
 ## Slider Item
 
+1. Complete the **Scene Setup** steps above.
 1. Create an empty GameObject named _SliderItem_.
 1. Add the `HoverItemBuilder` component to _SliderItem_.
     1. Change the "Item Type" property to "Slider".
@@ -74,3 +76,4 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
+- See the [**GettingStarted-CheckboxAndSliderItems**](TODO) example scene. **TODO:link**
