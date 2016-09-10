@@ -20,6 +20,8 @@
     - [x] move cursors via transform
     - [ ] :clock8: See X/Y/Z sections for... [need real links]
     - [ ] :clock10: See example scenes [need real links]
+    - [ ] Animations for each step
+    - [ ] Split into individual pages
 - [ ] Items
     - [ ] Types
     - [ ] Managers
