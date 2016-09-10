@@ -16,7 +16,7 @@ Each item has one main GameObject with several item-specific components attached
 
 The item's main GameObject has a child GameObject (often a prefab reference), with its own hierarchy of objects and components. These components handle the item's visual appearance -- shape, size, colors, textures, fonts, indicator styles, animations, etc. This visual portion is typically referred to as the **renderer**.
 
-Each item needs a compatible renderer (for example, the renderer provides a "hit area" for item selections). However, the item is not dependent upon any particular structure or graphics within the renderer. Instead, the renderer is responsible for updating itself using the latest information from the item.
+Each item needs a compatible renderer (for example, the renderer provides a "hit area" for item selections). However, the item is not dependent upon any particular structure or graphics within the renderer.
 
 #### Types
 
@@ -77,3 +77,11 @@ This component also provides read-only information in the Unity inspector's "Ite
 The [`HoverItemSelectionState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_selection_state.html) component is responsible for calculating the item's selection progress. This progress can only occur while the item has 100% highlight progress, and (unlike the highlight progress) it grows based on time duration.
 
 This component also provides read-only information in the Unity inspector's "Item Selection Information" foldout.
+
+#### Hover Renderer Updater
+
+The [`HoverRendererUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_renderer_updater.html) component is responsible for instantiating the item's renderer (via prefab reference), switching between renderers when the item type changes, and updating the renderer with item-related data.
+
+This component has "Button Renderer Prefab" and "Slider Renderer Prefab" properties, which are pre-set with references to the default renderer prefabs. There are two separate renderer types here because the requirements for a "button" renderer and a "slider" renderer are very different. You can set these properties to use different prefab references. Note that the renderer prefabs also determine the item's shape (for example, there are "Rect" and "Arc" variants of all default renderer prefabs).
+
+This component also has a "Rebuild Renderer" button. Changing the prefab properties (described above) automatically generates a rebuild action, so the primary reason for this button is to delete/overwrite any item-specific changes that were made to the renderer.
