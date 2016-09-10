@@ -4,13 +4,17 @@ Please review the [licensing details](Hover2-Licensing) for the **Hover UI Kit**
 
 
 
+
 ## Download and Import
 
 Download the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), including any optional modules, then import these packages into your Unity project. See details on the [Releases and Packages](Hover2-Releases-And-Packages) page (recommended).
 
 
 
+
 ## Scene Setup
+
+In the following steps, you'll prepare a scene to use **Hover UI Kit**.
 
 1. Place the **HoverManagers** prefab into your scene.
 1. Create an empty GameObject named _CursorRenderers_.
@@ -28,10 +32,14 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**HoverManagers**](TODO) prefab and its components **TODO:link**
 - The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component) **TODO:link**
-- See the [**GettingStarted-SceneSetup**](TODO) example scene. **TODO:link**
+- See the [**GettingStarted-SceneSetup**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
+
+
 
 
 ## Checkbox Item
+
+In the following steps, you'll use a convenient "builder" component to create a checkbox item and its renderer.
 
 1. Complete the **Scene Setup** steps above.
 1. Create an empty GameObject named _CheckboxItem_.
@@ -52,10 +60,14 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
-- See the [**GettingStarted-CheckboxAndSliderItems**](TODO) example scene. **TODO:link**
+- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
+
+
 
 
 ## Slider Item
+
+In the following steps, you'll use a convenient "builder" component to create a slider item and its renderer.
 
 1. Complete the **Scene Setup** steps above.
 1. Create an empty GameObject named _SliderItem_.
@@ -76,7 +88,8 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
-- See the [**GettingStarted-CheckboxAndSliderItems**](TODO) example scene. **TODO:link**
+- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
+
 
 
 ## Play Scene
