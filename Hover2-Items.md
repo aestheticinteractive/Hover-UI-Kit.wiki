@@ -18,6 +18,8 @@ The item's main GameObject has a child GameObject (often a prefab reference), wi
 
 Each item needs a compatible renderer (for example, the renderer provides a "hit area" for item selections). However, the item is not dependent upon any particular structure or graphics within the renderer. Instead, the renderer is responsible for updating itself using the latest information from the item.
 
-#### Positioning
+#### Transform
 
-Use the 
+Use the item's transform (not the renderer's transform) to move and rotate the item. 
+
+Note: when items are grouped within a [layout](TODO) **TODO:link**, the layout will control some aspects of the item's position and rotation.
