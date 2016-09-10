@@ -39,6 +39,7 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - Adjust the `HoverCursorRenderersBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
 - Toggle the `HoverItemDataCheckbox` component's "Checkbox Value" property.
+- Change the `HoverItem` component's "Item Type" property. The item (and possibly its renderer) will automatically update to support the selected type.
 
 #### Details
 
