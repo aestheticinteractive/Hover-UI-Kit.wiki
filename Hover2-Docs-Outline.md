@@ -23,10 +23,10 @@
     - [ ] Animations for each step
     - [ ] Split into individual pages
 - [x] HoverManagers prefab
-- [ ] Items
-    - [ ] Types
-    - [ ] Managers
-    - [ ] Events
+- [x] Items
+    - [x] Types
+    - [x] Managers
+    - [x] Events
 - [ ] Cursors
     - [ ] Provider
     - [ ] Capabilities (raycast, triggers, follower)
