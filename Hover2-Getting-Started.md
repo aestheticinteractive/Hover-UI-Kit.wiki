@@ -2,9 +2,13 @@
 
 Please review the [licensing details](Hover2-Licensing) for the **Hover UI Kit** project. There are some scenarios where usage is free, some where usage requires permission, and others which require a formal/paid licensing agreement. In any case, don't hesitate to [email the developer](mailto:hover@aestheticinteractive.com) about project and usage ideas!
 
+
+
 ## Download and Import
 
 Download the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), including any optional modules, then import these packages into your Unity project. See details on the [Releases and Packages](Hover2-Releases-And-Packages) page (recommended).
+
+
 
 ## Scene Setup
 
@@ -25,6 +29,8 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 - The [**HoverManagers**](TODO) prefab and its components **TODO:link**
 - The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component) **TODO:link**
 
+
+
 ## Checkbox Item
 
 1. Create an empty GameObject named _CheckboxItem_.
@@ -37,8 +43,31 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 #### Optional
 
-- Adjust the `HoverCursorRenderersBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
+- Adjust the `HoverItemBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
 - Toggle the `HoverItemDataCheckbox` component's "Checkbox Value" property.
+- Change the `HoverItem` component's "Item Type" property. The item (and possibly its renderer) will automatically update to support the selected type.
+
+#### Details
+
+- The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
+- The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
+
+
+
+## Slider Item
+
+1. Create an empty GameObject named _SliderItem_.
+1. Add the `HoverItemBuilder` component to _SliderItem_.
+    1. Change the "Item Type" property to "Slider".
+    1. Click the "Build Item and Renderer" button.
+1. Find the `HoverItemDataSlider` component that on _SliderItem_.
+    1. Change the "Label" property to "Item B".
+1. Adjust the _SliderItem_ transform to the desired position and rotation.
+
+#### Optional
+
+- Adjust the `HoverItemBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
+- Toggle the `HoverItemDataSlider` component's "Slider Range Value" property.
 - Change the `HoverItem` component's "Item Type" property. The item (and possibly its renderer) will automatically update to support the selected type.
 
 #### Details
