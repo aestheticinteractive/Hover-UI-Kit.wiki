@@ -22,7 +22,7 @@
     - [ ] :clock10: See example scenes [need real links]
     - [ ] Animations for each step
     - [ ] Split into individual pages
-- [ ] HoverManagers prefab
+- [x] HoverManagers prefab
 - [ ] Items
     - [ ] Types
     - [ ] Managers
