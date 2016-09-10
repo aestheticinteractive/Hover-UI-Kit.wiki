@@ -46,7 +46,7 @@ The following sections describe the components that are attached to the item's m
 
 #### Tree Updater
 
-The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame.
+The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame. This is a general-use component.
 
 #### Item
 
@@ -56,8 +56,16 @@ This component has an "Item Type" property that can be changed at any time (in t
 
 #### Highlight State
 
-The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) percentage. 
+The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) progress. 
 
 The item-to-cursor distances are calculated by determining the nearest point, compared to each cursor, that falls within the item's "hit area". Because the renderer controls the item's size and shape, the renderer (via the "ProximityProvider" property) is responsible for calculating the nearest point.
 
 This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverManagers** prefab](Hover2-HoverManagers-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
+
+This component also provides read-only information in the Unity inspector's "Item Highlight Information" foldout.
+
+#### Selection State
+
+The [`HoverItemSelectionState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_selection_state.html) component is responsible for calculating the item's selection progress. This progress can only occur while the item has 100% highlight progress, and (unlike the highlight progress) it grows based on time duration.
+
+This component also provides read-only information in the Unity inspector's "Item Selection Information" foldout.
