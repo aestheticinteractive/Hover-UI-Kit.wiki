@@ -26,8 +26,8 @@ Each item type provides a different behavior. The item type is also reflected in
 |:---|:---|
 |Selector|A "trigger" style button with no on/off state.|
 |Sticky|A "press-and-hold" style button that stays selected until the cursor moves far enough away from it.|
-|Checkbox|A button with toggles an on/off state upon selection.|
-|Radio|A button that is toggled on by direct selection, but can be toggled off when another item within its "radio group" is selected.|
+|Checkbox|A button that toggles an on/off state upon selection.|
+|Radio|A button that toggles on when selected directly, but toggles off when another item within its "radio group" is selected.|
 |Slider|A "track" that represents a range of values, with a "handle" (a sub-item "Sticky" button) that moves along the track to select a value within the range.|
 |Text|A non-selectable item.|
 
