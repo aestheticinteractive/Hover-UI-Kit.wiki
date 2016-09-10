@@ -58,7 +58,7 @@ In the following steps, you'll use a convenient "builder" component to create a 
 
 #### Details
 
-- The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
+- The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
 - See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
 
@@ -86,7 +86,7 @@ In the following steps, you'll use a convenient "builder" component to create a 
 
 #### Details
 
-- The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
+- The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
 - See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
 
