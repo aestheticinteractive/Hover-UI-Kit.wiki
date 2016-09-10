@@ -16,7 +16,7 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 In the following steps, you'll prepare a scene to use **Hover UI Kit**.
 
-1. Place the [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) into your scene.
+1. Place the **HoverManagers** prefab into your scene.
 1. Create an empty GameObject named _CursorRenderers_.
 1. Add the `HoverCursorRenderersBuilder` component to _CursorRenderers_.
     1. Click the "Build Cursor Renderers" button.
@@ -30,8 +30,8 @@ In the following steps, you'll prepare a scene to use **Hover UI Kit**.
 
 #### Details
 
-- The [**HoverManagers**](TODO) prefab and its components **TODO:link**
-- The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component) **TODO:link**
+- The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) and its components.
+- The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component). **TODO:link**
 - See the [**GettingStarted-SceneSetup**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
 
 
