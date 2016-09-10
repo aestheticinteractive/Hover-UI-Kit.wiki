@@ -24,3 +24,23 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 - The [**HoverManagers**](TODO) prefab and its components **TODO:link**
 - The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component) **TODO:link**
+
+## Checkbox Item
+
+1. Create an empty GameObject named _CheckboxItem_.
+1. Add the `HoverItemBuilder` component to _CheckboxItem_.
+    1. Change the "Item Type" property to "Checkbox".
+    1. Click the "Build Item and Renderer" button.
+1. Find the `HoverItemDataCheckbox` component that on _CheckboxItem_.
+    1. Change the "Label" property to "Item A".
+1. Adjust the _CheckboxItem_ transform to the desired position and rotation.
+
+#### Optional
+
+- Adjust the `HoverCursorRenderersBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
+- Toggle the `HoverItemDataCheckbox` component's "Checkbox Value" property.
+
+#### Details
+
+- The [**Items**](TODO) page describes how to adjust the item's data, events, etc. **TODO:link**
+- The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
