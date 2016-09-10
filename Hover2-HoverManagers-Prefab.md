@@ -1,0 +1,20 @@
+The **HoverManagers** prefab contains components that provide manager, settings, and cursor components that are used to power **Hover UI Kit** within a Unity scene. Placing this prefab into your scene is the first step toward using **Hover UI Kit** in your app or project. 
+
+The following sections describe the purpose and configurable properties of each component.
+
+
+
+
+## Items Manager
+
+The [`HoverItemsManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_manager.html) component is responsible for maintaining a list of all the [items](TODO) **TODO:link** in your scene. It finds an initial list of items at startup, and also tracks items as they are added or removed during runtime. It provides `public` methods for querying the item lists.
+
+This component triggers events when the item list is first initialized, when an item is added at runtime, and when an item is removed at runtime.
+
+
+
+## Raycast Manager
+
+The [`HoverItemsRaycastManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_raycast_manager.html) component is responsible for calculating the best/nearest results for each raycast-enabled cursor. Unlike standard cursors, raycast-enabled cursors can have both "origin" and "hit" positions, where the "hit" position is the best/nearest intersection between the ray and a particular item.
+
+This component has a "Cursor Data Provider" property, which is pre-set to the provider that is present within the **HoverManagers** prefab.
