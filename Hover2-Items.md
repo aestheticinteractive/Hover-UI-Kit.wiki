@@ -36,3 +36,28 @@ Each item type provides a different behavior. The item type is also reflected in
 Use the item's transform (not the renderer's transform) to move and rotate the item. 
 
 Note: when items are grouped within a [layout](TODO) **TODO:link**, the layout will control some aspects of the item's position and rotation.
+
+
+
+
+## Item Components
+
+The following sections describe the components that are attached to the item's main GameObject.
+
+#### Tree Updater
+
+The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame.
+
+#### Item
+
+The [`HoverItem`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item.html) component is responsible for selecting the item type, and maintaining the data (as much as possible) after a change to the item type.
+
+This component has an "Item Type" property that can be changed at any time (in the Unity editor or during runtime). The item (and sometimes, its renderer) will automatically update to support the new item type.
+
+#### Highlight State
+
+The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) percentage. 
+
+The item-to-cursor distances are calculated by determining the nearest point, compared to each cursor, that falls within the item's "hit area". Because the renderer controls the item's size and shape, the renderer (via the "ProximityProvider" property) is responsible for calculating the nearest point.
+
+This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverManagers** prefab](Hover2-HoverManagers-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
