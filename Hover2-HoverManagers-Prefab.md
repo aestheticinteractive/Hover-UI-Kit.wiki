@@ -7,9 +7,11 @@ The following sections describe the purpose and configurable properties of each 
 
 ## Root Level
 
+This section describes components that are attached at the root level of the prefab (the _HoverManagers_ object).
+
 #### Items Manager
 
-The [`HoverItemsManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_manager.html) component is responsible for maintaining a list of all the [items](TODO) **TODO:link** in your scene. It finds an initial list of items at startup, and then tracks items as they are added or removed during runtime. It provides `public` methods for querying the item list in various ways.
+The [`HoverItemsManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_manager.html) component is responsible for maintaining a list of all the [items](TODO) **TODO:link** in your scene. It finds an initial list of items at startup, and then tracks items as they are added or removed during runtime. It provides methods for querying the item list in various ways.
 
 This component triggers events when the item list is first initialized, when an item is added at runtime, and when an item is removed at runtime.
 
@@ -28,3 +30,16 @@ The [`HoverItemsStickyManager`](http://aestheticinteractive.github.io/Hover-VR-I
 #### Radio Manager
 
 The [`HoverItemsRadioManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_radio_manager.html) component ensures that no more than one radio item is selected within each radio group.
+
+
+
+
+## Cursor Level
+
+This section describes cursor-related components that are attached below the root level of the prefab (the _HoverManagers/Cursors_ object and its children).
+
+#### Cursor Data Provider
+
+The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is responsible for maintaining a list of all the cursors. It serves as a shared interface for all other components to obtain cursors (and their data).
+
+This component provides methods for obtaining cursors by cursor type. It also provides methods, which are typically used by [input modules](TODO) **TODO:link**, to report whether each particular cursor is available.
