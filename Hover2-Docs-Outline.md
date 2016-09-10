@@ -8,18 +8,18 @@
 - [x] Packages/Releases 
 - [x] Themes
 - [x] Licensing
-- [ ] :clock3: Getting Started
+- [ ] 🕘 Getting Started
     - [x] Confirm licensing
     - [x] Download latest release, import into project
     - [x] Setup
         - [x] managers
         - [x] cursor setup
-    - [ ] New items
-        - [ ] button type
-        - [ ] slider type
-    - [ ] move cursors via transform
-    - [ ] See "X" section for...
-    - [ ] See "Y" section for...
+    - [x] New items
+        - [x] checkbox type
+        - [x] slider type
+    - [x] move cursors via transform
+    - [ ] :clock8: See X/Y/Z sections for... [need real links]
+    - [ ] :clock10: See example scenes [need real links]
 - [ ] Items
     - [ ] Types
     - [ ] Managers
