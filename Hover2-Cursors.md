@@ -1,0 +1,5 @@
+Cursors are points (in 3D space) that can interact with [items](Hover2-Items).
+
+The position and state of each cursor is typically controlled by a 3D input device (for example, a Leap Motion Controller, a Vive Controller, a VR/AR headset, etc.). The use of cursors makes it possible to implement **Hover UI Kit** support any 3D input device (via [input modules](TODO) **TODO:link**).
+
+In **Hover UI Kit**, user interactions are greatly simplified by the use of single-point cursors. Regardless of the item type or input device, the user quickly learns that all items react (visually and functionally) to distance between the items and their cursors. There are no "hidden" gestures or poses to perform, no series of steps to guess or remember, and no requirements for traditional input devices (like a mouse or keyboard). Instead, a user needs only to bring a cursor near to an item, holding it there for a moment until the item selects. Visual indicators, on both the cursor and the item, teach and guide users the whole time.
