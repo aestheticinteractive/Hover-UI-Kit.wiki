@@ -8,7 +8,7 @@
 - [x] Packages/Releases 
 - [x] Themes
 - [x] Licensing
-- [ ] 🕘 Getting Started
+- [x] Getting Started
     - [x] Confirm licensing
     - [x] Download latest release, import into project
     - [x] Setup
@@ -18,20 +18,17 @@
         - [x] checkbox type
         - [x] slider type
     - [x] move cursors via transform
-    - [ ] :clock8: See X/Y/Z sections for... [need real links]
-    - [ ] :clock10: See example scenes [need real links]
-    - [ ] Animations for each step
-    - [ ] Split into individual pages
+    - [x] See example scenes
 - [x] HoverManagers prefab
 - [x] Items
     - [x] Types
     - [x] Managers
     - [x] Events
-- [ ] Cursors
-    - [ ] Provider
-    - [ ] Capabilities (raycast, triggers, follower)
-    - [ ] Data
-    - [ ] Idle
+- [ ] 🕙 Cursors
+    - [x] Capabilities (raycast, triggers, follower)
+    - [x] Data
+    - [x] Idle
+    - [ ] :clock8: Components
 - [ ] Renderers
     - [ ] Shapes
     - [ ] Meshes
