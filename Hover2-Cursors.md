@@ -34,3 +34,30 @@ For Sticky items, the idle feature is useful as a secondary way to deselect the 
 For Sticky items that follow the cursor once selected, the idle feature might be the only possible way to deselect the item (and thus, end the cursor-following action). For example, a UI element has a Sticky item on its corner; once selected, it follows the cursor on the X/Y plane to resize the element. In another example, a 3D object has a Sticky item near it; once selected, it follows the cursor in all X/Y/Z directions to move the object. In these scenarios, it may be confusing or impossible for the user to perform the pull-away interaction correctly.
 
 The [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html) and [`HoverItemDataSticky`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_sticky.html) components both have an "Allow Idle Deselection" property. By default, this property is enabled for Slider items, but disabled for Sticky items.
+
+
+
+
+## Cursor Components
+
+The following sections describe the components related to cursors.
+
+#### Cursor Data Provider
+
+The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component...
+
+#### Cursor Data
+
+The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component...
+
+#### Cursor Idle State
+
+The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component...
+
+#### Interaction Settings
+
+The [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component...
+
+#### Cursor Follower
+
+The [`HoverCursorFollower`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_follower.html) component...
