@@ -22,3 +22,15 @@ The position and state of each cursor is typically controlled by a 3D input devi
 #### Interaction
 
 In **Hover UI Kit**, user interactions are greatly simplified by the use of single-point cursors. Regardless of the item type or input device, the user quickly learns that all items react (visually and functionally) to distance between the items and their cursors. There are no "hidden" gestures or poses to perform, no series of steps to guess or remember, and no requirements for traditional input devices (like a mouse or keyboard). Instead, a user needs only to bring a cursor near to an item, holding it there for a moment until the item selects. Visual indicators, on both the cursor and the item, teach and guide users the whole time.
+
+#### Idle
+
+Cursors support an "idle" feature for Sticky and Slider item types. A "sticky-selected" item typically requires the cursor to move away from the item to deselect it. With the idle feature, however, the item can become deselected simply by holding the cursor still. The motion threshold and duration of the idle interaction are configurable. The idle feature has its own visual indicator within a [cursor renderer](TODO) **TODO:link**.
+
+For Slider items, the idle feature makes it easier to deselect the slider handle without changing the desired slider value. With the typical pull-away interaction, it can sometimes be difficult to choose a slider value accurately.
+
+For Sticky items, the idle feature is useful as a secondary way to deselect the item. Perhaps the item is very large, and it is difficult for the user to perform the pull-away interaction correctly. 
+
+For Sticky items that follow the cursor once selected, the idle feature might be the only possible way to deselect the item (and thus, end the cursor-following action). For example, a UI element has a Sticky item on its corner; once selected, it follows the cursor on the X/Y plane to resize the element. In another example, a 3D object has a Sticky item near it; once selected, it follows the cursor in all X/Y/Z directions to move the object. In these scenarios, it may be confusing or impossible for the user to perform the pull-away interaction correctly.
+
+The [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html) and [`HoverItemDataSticky`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_sticky.html) components both have an "Allow Idle Deselection" property. By default, this property is enabled for Slider items, but disabled for Sticky items.
