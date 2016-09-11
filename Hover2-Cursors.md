@@ -44,11 +44,22 @@ The following sections describe the components related to cursors.
 
 #### Cursor Data Provider
 
-The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component...
+The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is documented with the [**HoverManagers** prefab](Hover2-HoverManagers-Prefab).
 
 #### Cursor Data
 
-The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component...
+The [`HoverCursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component is responsible for maintaining user-input and interaction information about a cursor. The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). Cursor data is exposed to [input modules](TODO) **TODO:link** via the [`ICursorDataForInput`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data_for_input.html) interface, and exposed to the rest of the scene via the [`ICursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html) interface.
+
+This component has properties that affect the cursor's functionality:
+
+- The "Capability" property can be set to "None" (ignored), "Transform Only" (it moves based on user input), and "Full" (it moves based on user input _and_ can generate item interactions).
+- The "Is Raycast" property toggles the cursor into Raycast mode, which enables "laser-pointer" style interactions.
+- The "Raycast Local Direction" property specifies which direction the cursor will shoot its "laser-pointer". It is specified in local space (relative to the cursor itself), and defaults to the `Vector3.forward` direction.
+
+This component has other properties that are typically controlled by an [input module](TODO) **TODO:link**:
+
+- The "Size" property specifies how large the cursor renderer should be, and may vary based upon the input device. Interfaces and other interactions may use this value in various ways (for example, a hand-based menu could adjust its size based on the "Palm" cursor's size).
+- The "Trigger Strength" property is a numerical value (between 0 and 1). The source of this value, or the user action required to generate it, may vary based upon the input device (for example, it might be controlled by grab strength, or a controller's analog trigger button). Interfaces and other interactions may use this value in various ways (for example, a menu could perform an action when the trigger strength crosses a threshold).
 
 #### Cursor Idle State
 
