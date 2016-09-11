@@ -52,6 +52,6 @@ Individual cursors are child objects of the _HoverManagers/Cursors_ object, such
 - _HoverManagers/Cursors/RightHand/RightThumb_
 - _HoverManagers/Cursors/Look_
 
-For more detailed discussion, please see the [cursor](TODO) **TODO:link** documentation.
+For more detailed discussion, please see the [cursor](Hover2-Cursors) documentation.
 
 Note that each cursor object contains a sphere mesh, which can be made visible by enabling the cursor's `MeshRenderer` component. This can be helpful for debugging. It also allows you to select a cursor object by clicking its sphere in the Unity "scene" view (rather than selecting it via the Unity inspector).
