@@ -75,7 +75,7 @@ A scene may have multiple `HoverInteractionSettings` components. While it is not
 
 This component has several properties:
 
-- The "Highlight Distance Min" and "Max" properties determine the item-to-cursor distance where the item's highlight
+- The "Highlight Distance Min" and "Highlight Distance Max" properties determine the item-to-cursor distance where the item's highlight
 progress begins ("Min") and ends ("Max").
 - The "Sticky Release Distance" property determines the minimum item-to-cursor distance required to end an item's sticky-selection state. This value is typically at the center of the highlight distance range.
 - The "Selection Milliseconds" property determines how long it takes (while the highlight progress is at 100%) for an item to become selected.
@@ -84,4 +84,12 @@ progress begins ("Min") and ends ("Max").
 
 #### Cursor Follower
 
-The [`HoverCursorFollower`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_follower.html) component...
+The [`HoverCursorFollower`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_follower.html) component is responsible for updating its GameObject's transform and active states based upon the specified cursor. As the name implies, this is useful for making objects (for example, a cursor renderer or a wearable menu interface) follow the cursor as it moves and rotates.
+
+This component has several properties:
+
+- The "Cursor Data Provider" property is pre-set to the provider within the **HoverManagers** prefab.
+- The "Cursor Type" property specifies which cursor to follow.
+- The "Follow Cursor Active" property, when enabled, causes the GameObjects in the "Objects To Active" list to follow the cursor's active/inactive state. Do not add this component's own GameObject to the list; if this component gets deactivated, it will be unable to react when the cursor becomes active again.
+- The "Follow Cursor Position" and "Follow Cursor Rotation" properties, when enabled, cause the transform's world-space position and rotation (respectively) to match the cursor.
+- The "Scale Using Cursor Size" property, when enabled, causes the transform's scale to match the cursor's size, multiplied by the "Cursor Size Multiplier".
