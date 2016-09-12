@@ -24,11 +24,11 @@
     - [x] Types
     - [x] Managers
     - [x] Events
-- [ ] 🕙 Cursors
+- [x] Cursors
     - [x] Capabilities (raycast, triggers, follower)
     - [x] Data
     - [x] Idle
-    - [ ] :clock8: Components
+    - [x] Components
 - [ ] Renderers
     - [ ] Shapes
     - [ ] Meshes
