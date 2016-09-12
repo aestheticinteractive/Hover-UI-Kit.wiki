@@ -32,8 +32,7 @@ In the following steps, you'll prepare a scene to use **Hover UI Kit**.
 
 - The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) and its components.
 - The [**"Cursors" Interface Module**](TODO) (including the `HoverCursorRenderersBuilder` component). **TODO:link**
-- See the [**GettingStarted-SceneSetup**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
-
+- See the [**GettingStarted-SceneSetup**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
 
 
 
@@ -60,7 +59,7 @@ In the following steps, you'll use a convenient "builder" component to create a 
 
 - The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
-- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
+- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
 
 
 
@@ -88,7 +87,7 @@ In the following steps, you'll use a convenient "builder" component to create a 
 
 - The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
 - The [**Item Renderers**](TODO) page describes how to adjust the item's appearance. **TODO:link**
-- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverDemos/Hover-v2.0/) example scene. **TODO:link**
+- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
 
 
 
