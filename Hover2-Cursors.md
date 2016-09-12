@@ -25,7 +25,7 @@ In **Hover UI Kit**, user interactions are greatly simplified by the use of sing
 
 #### Idle
 
-Cursors support an "idle" feature for Sticky and Slider item types. A "sticky-selected" item typically requires the cursor to move away from the item to deselect it. With the idle feature, however, the item can become deselected simply by holding the cursor still. The motion threshold and duration of the idle interaction are configurable. The idle feature has its own visual indicator within a [cursor renderer](TODO) **TODO:link**.
+Cursors support an "idle" feature for Sticky and Slider item types. A "sticky-selected" item typically requires the cursor to move away from the item to deselect it. With the idle feature, however, the item can become deselected simply by holding the cursor still. The distance threshold and duration of the idle interaction are configurable. The idle feature has its own visual indicator within a [cursor renderer](TODO) **TODO:link**.
 
 For Slider items, the idle feature makes it easier to deselect the slider handle without changing the desired slider value. With the typical pull-away interaction, it can sometimes be difficult to choose a slider value accurately.
 
@@ -63,7 +63,9 @@ This component has other properties that are typically controlled by an [input m
 
 #### Cursor Idle State
 
-The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component...
+The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component is responsible for tracking the cursor position over time, and determining how long it has remained within a particular distance threshold. This information is provided via the [`ICursorData.Data`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html#a0e4c7b50889a548b3d061254f8770b68) property.
+
+This component has an "Interaction Settings" property, which provides the threshold and duration settings, and is pre-set to the settings within the **HoverManagers** prefab. It also has a "Drift Strength" property, which determines how rapidly the cursor's smoothed historical position converges with its current position.
 
 #### Interaction Settings
 
