@@ -63,13 +63,24 @@ This component has other properties that are typically controlled by an [input m
 
 #### Cursor Idle State
 
-The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component is responsible for tracking the cursor position over time, and determining how long it has remained within a particular distance threshold. This information is provided via the [`ICursorData.Data`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html#a0e4c7b50889a548b3d061254f8770b68) property.
+The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component is responsible for tracking the cursor position over time, and determining how long it has remained within a particular distance threshold. This information is provided via the [`ICursorData.Data`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html#a0e4c7b50889a548b3d061254f8770b68) property. The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). 
 
-This component has an "Interaction Settings" property, which provides the threshold and duration settings, and is pre-set to the settings within the **HoverManagers** prefab. It also has a "Drift Strength" property, which determines how rapidly the cursor's smoothed historical position converges with its current position.
+This component has an "Interaction Settings" property, which provides the threshold and duration settings, and is pre-set to the settings within the **HoverManagers** prefab. It also has a "Drift Strength" property, which determines how rapidly the cursor's average recent position converges with its current position.
 
 #### Interaction Settings
 
-The [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component...
+The [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component is responsible for providing interaction-related settings to the rest of the scene. The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) includes one of these components with default values. 
+
+A scene may have multiple `HoverInteractionSettings` components. While it is not recommended (due to its lack of consistency), each item and cursor could potentially use a different settings component.
+
+This component has several properties:
+
+- The "Highlight Distance Min" and "Max" properties determine the item-to-cursor distance where the item's highlight
+progress begins ("Min") and ends ("Max").
+- The "Sticky Release Distance" property determines the minimum item-to-cursor distance required to end an item's sticky-selection state. This value is typically at the center of the highlight distance range.
+- The "Selection Milliseconds" property determines how long it takes (while the highlight progress is at 100%) for an item to become selected.
+- The "Idle Distance Threshold" property determines how far a cursor can move (compared to its average recent position) before it restarts the idle interaction timer. This value will vary based upon the desired input device (for example, a 3D controller that provides highly-accurate position values can have a smaller distance threshold than a 3D controller that provides jittery values).
+- The "Idle Milliseconds" property determines the amount of time that the cursor must remain relatively still before the idle action occurs (which deselects an item's sticky-selection).
 
 #### Cursor Follower
 
