@@ -1,4 +1,4 @@
-Layouts provide an automatic way to arrange [items](Hover2-Items]. There are various shapes and patterns available, with configurable settings for each. Layouts can be nested within each other, allowing for complex (and sometimes, mixed-shape) item arrangements.
+Layouts provide an automatic way to arrange [items](Hover2-Items]. There are various shapes and patterns available, with configurable settings for each. Layouts can be nested within each other, allowing for complex (and sometimes, mixed-shape) arrangements.
 
 The layout system is calculated in a top-down manner, using relative sizes to arrange, resize, pad, and offset items (or child layouts). Optional "relative sizer" components allow an item (or child layout) to adjust its size, offset, and other values (for example, one item within a four-item row may need to fill 50% of the row's available width).
 
@@ -11,7 +11,7 @@ In both the Unity editor and at runtime, layouts are immediately responsive and 
 
 Rectangular-shaped layouts (which use "Rect" in their component names) always form a horizontal or vertical row. These can be nested together to form grids and other more complex layouts.
 
-Because these layouts form a rectangular bounding area, they are typically able to contain items (or child layouts) of different shapes. This can occur in various ways, depending on the shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
+Because these layouts form a rectangular bounding area, they are typically able to contain elements of non-rectangular shapes. Each shape defines its own rules for fitting itself within a rectangle shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
 
 #### Rect Row
 
@@ -26,7 +26,7 @@ This component has several properties:
 
 #### Rect Relative Sizer
 
-The [`HoverLayoutRectRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_relative_sizer.html) component is responsible for adjusting the size and position of an item (or child layout) within a layout.
+The [`HoverLayoutRectRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_relative_sizer.html) component is responsible for adjusting the size and position of an element within a layout.
 
 This component has several properties:
 
@@ -38,3 +38,30 @@ This component has several properties:
 
 
 ## Arc-Shaped Layouts
+
+
+
+
+#### Arc Row
+
+The [`HoverLayoutArcRow`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_row.html) component is responsible for creating radial row arrangements, which divides elements via degrees. Each element in the layout receives a "slice" of the layout's available arc. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcRow` and `HoverLayoutArcStack` components, allowing for nested radial layouts.
+
+This component has several properties:
+
+- TODO
+
+#### Arc Stack
+
+The [`HoverLayoutArcStack`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_stack.html) component is responsible for creating radial stack arrangements, which divides elements via radius. Each element in the layout receives a "slice" of the layout's available thickness. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcStack` and `HoverLayoutArcRow` components, allowing for nested radial layouts.
+
+This component has several properties:
+
+- TODO
+
+#### Arc Relative Sizer
+
+The [`HoverLayoutArcRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_relative_sizer.html) component is responsible for adjusting the thickness, angle, and position of an element within a layout.
+
+This component has several properties:
+
+- TODO
