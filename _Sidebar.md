@@ -1,10 +1,11 @@
-**v2.0 Pages**
+**v2.0 Pages** _(not released yet)_
 - [Getting Started](Hover2-Getting-Started)
 - [Releases and Packages](Hover2-Releases-and-Packages)
 - [Themes](Hover2-Themes)
 - [HoverManagers Prefab](Hover2-HoverManagers-Prefab)
 - [Items](Hover2-Items)
 - [Cursors](Hover2-Cursors)
+- [Layouts](Hover2-Layouts)
 - [Licensing](Hover2-Licensing)
 
 **General**
