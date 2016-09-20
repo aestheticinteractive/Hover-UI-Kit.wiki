@@ -7,6 +7,12 @@ The layout system is calculated in a top-down manner, using relative sizes to ar
 
 ## Layout Overview
 
+#### Nested Layouts
+
+All layouts can contain child layouts of the same shape. A parent layout can contain a mix of items and child layouts. From the parent layout's perspective, the children are all the same (they all implement the same "layoutable" interface).
+
+In some scenarios, a parent layout can support a child layout of a different shape. Each shape defines its own rules for fitting itself within a different parent shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
+
 #### Relative Sizes
 
 A "relative sizer" component can adjust an element's size within a layout. The term "size" may mean different things based on the layout's shape. There are two scenarios that occur.
@@ -20,12 +26,6 @@ A more complex scenario occurs when the adjusted size affects the "axis" of the 
 A "relative sizer" component can offset an element's position within a layout. The term "offset" may mean different things based on the layout's shape.
 
 In all scenarios, the relative offset value acts a multiplier. The actual offset applied to an element is equal to its relative offset multiplied by its relevant "size" value. For example, an "X" offset of 0.5 will shift the element by 50% of its width to the right. An "X" offset of -2 will shift the element by 200% of its width to the left.
-
-#### Nested Layouts
-
-All layouts can contain child layouts of the same shape. A parent layout can contain a mix of items and child layouts. From the parent layout's perspective, the children are all the same (they all implement the same "layoutable" interface).
-
-In some scenarios, a parent layout can support a child layout of a different shape. Each shape defines its own rules for fitting itself within a different parent shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
 
 #### Anchors
 
@@ -99,7 +99,7 @@ This component has several properties:
 - The "StartingDegree" property rotates the layout.
 - The "RectAnchor" property specifies the location of the layout's pivot point within a rectangular layout.
 
-#### Arc Padding settings
+#### Arc Padding Settings
 
 The [`HoverLayoutArcPaddingSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_padding_settings.html) class provides padding-related settings for arc-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
 
@@ -118,10 +118,10 @@ The [`HoverLayoutArcRelativeSizer`](http://aestheticinteractive.github.io/Hover-
 This component has several properties:
 
 - The "Relative Thickness" property specifies how thick (the distance between the arc's inner and outer radius) the element should be within the layout:
-    - Within `HoverLayoutArcRow`, this is a multiplier for the element's original thickness.
-    - Within `HoverLayoutArcStack`, this is weighted against the relative thicknesses of its siblings.
+    - Within a row, this is a multiplier for the element's original thickness.
+    - Within a stack, this is weighted against the relative thicknesses of its siblings.
 - The "Relative Arc Degrees" property specifies how broad (the amount of degrees the arc spans) the element should be within the layout:
-    - Within `HoverLayoutArcRow`, this is weighted against the relative arc degrees of its siblings.
-    - Within `HoverLayoutArcStack`, this is a multiplier for the element's original arc degrees.
+    - Within a row, this is weighted against the relative arc degrees of its siblings.
+    - Within a stack, this is a multiplier for the element's original arc degrees.
 - The "Relative Radius Offset" property shifts the element's inner radius, inward or outward, by an amount relative to the thickness of the element.
 - The "Relative Start Degree Offset" property rotates the element, clockwise or counterclockwise, by an amount relative to the arc degrees of the element.
