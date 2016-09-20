@@ -35,7 +35,7 @@ Each item type provides a different behavior. The item type is also reflected in
 
 Use the item's transform (not the renderer's transform) to move and rotate the item. 
 
-Note: when items are grouped within a [layout](TODO) **TODO:link**, the layout will control some aspects of the item's position and rotation.
+Note: when items are grouped within a [layout](Hover2-Layouts), the layout will control some aspects of the item's position and rotation.
 
 
 
