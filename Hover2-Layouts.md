@@ -1,4 +1,4 @@
-Layouts provide an automatic way to arrange [items](Hover2-Items]. There are various shapes and patterns available, with configurable settings for each. Layouts can be nested within each other, allowing for complex (and sometimes, mixed-shape) arrangements.
+Layouts provide an automatic way to arrange [items](Hover2-Items). There are various shapes and patterns available, with configurable settings for each. Layouts can be nested within each other, allowing for complex (and sometimes, mixed-shape) arrangements.
 
 The layout system is calculated in a top-down manner, using relative sizes to arrange, resize, pad, and offset items (or child layouts). In both the Unity editor and at runtime, layouts are immediately responsive and reactive to size and settings changes. This is especially helpful in the Unity editor, allowing for precise layout adjustments at design-time.
 
@@ -80,13 +80,11 @@ The [`HoverLayoutArcRow`](http://aestheticinteractive.github.io/Hover-VR-Interfa
 This component has several properties:
 
 - The "Arrangement" property specifies whether the layout elements should flow clockwise or counter-clockwise.
-- The "OuterRadius" property specifies the radius for the outside edge of the radial shape.
-- The "InnerRadius" property specifies the radius for the inside edge of radial shape.
-- The "ArcDegrees" property specifies the span of the radial shape, from very thin (a few degrees) to a full circle (360 degrees).
-- The "RadiusPadding" property adds a gap between the layout's radii and the row's radii. This does not increase the outer radius of the layout. Instead, it reduces the amount of thickness available for the row elements.
-- The "DegreePadding" property adds a gap between each element of the row. 
+- The "OuterRadius" property specifies the radius for the outside edge of the arc shape.
+- The "InnerRadius" property specifies the radius for the inside edge of arc shape.
+- The "ArcDegrees" property specifies the span of the arc shape, from very thin (a few degrees) to a full circle (360 degrees).
 - The "StartingDegree" property rotates the layout.
-- The "RectAnchor" property specifies the location of the layout's pivot point.
+- The "RectAnchor" property specifies the location of the layout's pivot point within a rectangular layout.
 
 #### Arc Stack
 
@@ -94,7 +92,24 @@ The [`HoverLayoutArcStack`](http://aestheticinteractive.github.io/Hover-VR-Inter
 
 This component has several properties:
 
-- TODO
+- The "Arrangement" property specifies whether the layout elements should flow from the inner or outer position.
+- The "OuterRadius" property specifies the radius for the outside edge of the arc shape.
+- The "InnerRadius" property specifies the radius for the inside edge of arc shape.
+- The "ArcDegrees" property specifies the span of the arc shape, from very thin (a few degrees) to a full circle (360 degrees).
+- The "StartingDegree" property rotates the layout.
+- The "RectAnchor" property specifies the location of the layout's pivot point within a rectangular layout.
+
+#### Arc Padding settings
+
+The [`HoverLayoutArcPaddingSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_padding_settings.html) class provides padding-related settings for arc-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
+
+This component has several properties:
+
+- The "Outer Radius" property applies padding to the outside edge of the arc shape.
+- The "Inner Radius" property applies padding to the inside edge of the arc shape.
+- The "Start Degree" property applies padding to the starting degree of the arc shape.
+- The "End Degree" property applies padding to the end degree of the arc shape.
+- The "Between" property applies padding evenly between the layout elements. The result of this padding varies based on the layout type.
 
 #### Arc Relative Sizer
 
