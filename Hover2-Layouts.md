@@ -13,6 +13,12 @@ All layouts can contain child layouts of the same shape. A parent layout can con
 
 In some scenarios, a parent layout can support a child layout of a different shape. Each shape defines its own rules for fitting itself within a different parent shape. For example, when an arc-shaped item or layout is placed within a rectangular-shaped layout, the arc is treated as a full circle, sized to fit as large as possible, and centered within the rectangular space.
 
+#### Shapes
+
+For an item to become a layout element, it must have a "shape" component (for example, [`HoverShapeRect`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_rect_1_1_hover_shape_rect.html) or [`HoverShapeArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_arc_1_1_hover_shape_arc.html)) attached to it. The shape to be attached to the item will typically match the item renderer's shape type. With a "shape" component attached to the item, the layout will include the item (due to the shape's "layoutable" interface) when sizing and positioning its layout elements.
+
+When creating a new item, a "shape" component is not attached by default. This is because the item itself, by default, is independent from the shape (and size, appearance, etc.) of its item renderer. The item's renderer will always have a "shape" component attached to it.
+
 #### Relative Sizes
 
 A "relative sizer" component can adjust an element's size within a layout. The term "size" may mean different things based on the layout's shape. There are two scenarios that occur.
