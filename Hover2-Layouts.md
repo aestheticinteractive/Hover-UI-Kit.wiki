@@ -47,9 +47,20 @@ This component has several properties:
 
 - The "Arrangement" property specifies whether a row should flow from the right or left (for horizontal rows) or flow from the top or bottom (for vertical rows).
 - The "SizeX" and "SizeY" property specifies the horizontal and vertical size (respectively) of the layout. For nested layouts, this property is always controlled by the parent layout component.
-- The "Outer Padding" property adds a gap between the outer bounds of the layout and the entire row. This does not increase the size of the layout. Instead, it reduces the amount of space available for the row elements.
-- The "Inner Padding" property adds a gap between each element of the row.
+- The "Padding" property group specifies the amount of padding around and between the layout elements.
 - The "Anchor" property specifies the location of the layout's pivot point.
+
+#### Rect Padding Settings
+
+The [`HoverLayoutRectPaddingSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_padding_settings.html) class provides padding-related settings for rect-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
+
+This component has several properties:
+
+- The "Top" property applies padding to the top edge of the rect shape.
+- The "Bottom" property applies padding to the bottom edge of the rect shape.
+- The "Left" property applies padding to the left edge of the rect shape.
+- The "Right" property applies padding to the right edge of the rect shape.
+- The "Between" property applies padding evenly between the layout elements. The result of this padding varies based on the layout type.
 
 #### Rect Relative Sizer
 
@@ -83,6 +94,7 @@ This component has several properties:
 - The "OuterRadius" property specifies the radius for the outside edge of the arc shape.
 - The "InnerRadius" property specifies the radius for the inside edge of arc shape.
 - The "ArcDegrees" property specifies the span of the arc shape, from very thin (a few degrees) to a full circle (360 degrees).
+- The "Padding" property group specifies the amount of padding around and between the layout elements.
 - The "StartingDegree" property rotates the layout.
 - The "RectAnchor" property specifies the location of the layout's pivot point within a rectangular layout.
 
@@ -96,6 +108,7 @@ This component has several properties:
 - The "OuterRadius" property specifies the radius for the outside edge of the arc shape.
 - The "InnerRadius" property specifies the radius for the inside edge of arc shape.
 - The "ArcDegrees" property specifies the span of the arc shape, from very thin (a few degrees) to a full circle (360 degrees).
+- The "Padding" property group specifies the amount of padding around and between the layout elements.
 - The "StartingDegree" property rotates the layout.
 - The "RectAnchor" property specifies the location of the layout's pivot point within a rectangular layout.
 
