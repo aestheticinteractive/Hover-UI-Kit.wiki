@@ -36,9 +36,9 @@
     - [ ] Updaters
     - [ ] Items
     - [ ] Cursors
-- [ ] Layouts
-    - [ ] Arc
-    - [ ] Rect
+- [x] Layouts
+    - [x] Arc
+    - [x] Rect
 - [ ] Input Module
     - [ ] None (transforms)
     - [ ] Leap Motion
