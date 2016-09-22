@@ -44,14 +44,15 @@
     - [x] Leap Motion
     - [x] Leap Motion (Old)
     - [x] Vive
-    - [ ] Creating custom module
 - [ ] Interface Module
     - [ ] Cast
     - [ ] Cursor
     - [ ] Key
     - [ ] Panel
-    - [ ] Creating custom module
 - [ ] Renderer Module
     - [ ] Alpha
     - [ ] Opaque
-    - [ ] Creating custom module
+- [ ] Customization
+    - [ ] Renderer Modules
+    - [ ] Input Modules
+    - [ ] Interface Modules
