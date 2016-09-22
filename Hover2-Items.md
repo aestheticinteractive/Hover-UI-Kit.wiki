@@ -1,4 +1,4 @@
-Items are a core part of **Hover UI Kit**, and are built to be extremely flexible. You can:
+Items are interactive interface elements (like buttons, checkboxes, and sliders) that react to [cursors](Hover2-Cursors). They are built to be extremely flexible. You can:
 
 - Configure them for a variety of behaviors (like a checkbox or slider).
 - Listen for their events to trigger changes in a scene.
