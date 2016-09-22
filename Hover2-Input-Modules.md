@@ -13,7 +13,7 @@ All input modules are contained within the `/Assets/Hover/InputModules/` folder.
 
 Each input module includes a scene that contains everything needed to use that particular input device. These scenes follow the naming convention "HoverInputModule-X", where "X" is the input module name.
 
-To use an input module, drag the module's scene from the Unity "Project" window into the "Hierarchy" window ([learn about Multi-Scene Editing](https://docs.unity3d.com/Manual/MultiSceneEditing.html)). In many cases (especially for VR-related modules), the default "Main Camera" should be disabled in the original scene.
+To use an input module, drag the module's scene from the Unity "Project" window into the "Hierarchy" window ([learn about Multi-Scene Editing](https://docs.unity3d.com/Manual/MultiSceneEditing.html)). In many cases (especially for VR-related modules) the module's scene will contain cameras, so cameras in the main scene can be disabled.
 
 An alternative approach would have been to create a single prefab for each input module. However, this would break any device-specific prefab references (for example, Leap Motion's "head-mounted rig" prefab). The scene-based approach maintains those prefab references, which should make it easier to upgrade to new device SDKs.
 
@@ -27,7 +27,7 @@ All device-specific input module code is contained within `#if HOVER_INPUT_X` [p
 
 #### Input Device SDKs
 
-An input module typically uses assets from a third-party device SDK (for example, the "Leap Motion" input module uses a prefab, components, and the API from the Leap Motion SDK). However, these third-party SDKs are **not** included within a **Hover UI Kit** release (or within its source repository).
+An input module typically uses assets from a third-party device SDK (for example, the "Leap Motion" input module uses a prefab, components, and the API from the Leap Motion SDK). However, these third-party SDKs are not included within a **Hover UI Kit** release (or within its source repository).
 
 When using an input module, you are responsible for downloading and installing any required third-party SDKs. An input module **will not work** until you do so.
 
