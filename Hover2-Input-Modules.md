@@ -27,9 +27,9 @@ All device-specific input module code is contained within `#if HOVER_INPUT_X` [p
 
 #### Input Device SDKs
 
-An input module typically uses assets from a third-party device SDK (for example, the "Leap Motion" input module uses a prefab, components, and the API from the Leap Motion SDK). However, these third-party SDKs are not included within a **Hover UI Kit** release (or within its source repository).
+An input module **will not work** until you install the SDK(s) required for the input device.
 
-When using an input module, you are responsible for downloading and installing any required third-party SDKs. An input module **will not work** until you do so.
+Input modules typically depend on assets from a third-party SDK (for example, the "Leap Motion" input module uses a prefab, components, and the API from the Leap Motion SDK). These third-party SDKs are not included within a **Hover UI Kit** release (or within its source repository).
 
 
 
