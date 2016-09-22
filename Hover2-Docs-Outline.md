@@ -39,11 +39,11 @@
 - [x] Layouts
     - [x] Arc
     - [x] Rect
-- [ ] Input Module
-    - [ ] None (transforms)
-    - [ ] Leap Motion
-    - [ ] Leap Motion (Old)
-    - [ ] Vive
+- [x] Input Module
+    - [x] None (transforms)
+    - [x] Leap Motion
+    - [x] Leap Motion (Old)
+    - [x] Vive
     - [ ] Creating custom module
 - [ ] Interface Module
     - [ ] Cast
