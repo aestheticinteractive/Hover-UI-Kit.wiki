@@ -1,14 +1,18 @@
-Items are interactive interface elements (like buttons, checkboxes, and sliders) that react to [cursors](Hover2-Cursors). They are built to be extremely flexible. You can:
+Items are interactive elements (like buttons, checkboxes, and sliders) that react to [cursors](Hover2-Cursors). 
+
+
+
+## Item Overview
+
+#### Capabilities
+
+Items are provide a variety of functionality, and are extremely flexible. You can:
 
 - Configure them for a variety of behaviors (like a checkbox or slider).
 - Listen for their events to trigger changes in a scene.
 - Render them with any shape, size, or visual appearance.
 - Position, rotate, arrange, and animate them within any layout.
 - Modify functionality or appearance in the Unity editor and at runtime.
-
-
-
-## Item Overview
 
 #### Structure
 
