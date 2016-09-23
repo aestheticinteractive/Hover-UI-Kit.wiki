@@ -6,6 +6,7 @@
 - [Items](Hover2-Items)
 - [Cursors](Hover2-Cursors)
 - [Layouts](Hover2-Layouts)
+- [Input Modules](Hover2-Input-Modules)
 - [Licensing](Hover2-Licensing)
 
 **General**
