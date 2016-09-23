@@ -12,14 +12,15 @@ TODO
 
 ## Modules
 
-#### Hovercast (Cast)
+#### Hovercast
+
+[TODO](Hover2-Interface-Modules:-Hovercast) / 
+[[Hover2 Interface Modules: Hovercast]]
+
+#### Hoverkey
 
 TODO
 
-#### Hoverkey (Key)
-
-TODO
-
-#### Hoverpanel (Panel)
+#### Hoverpanel
 
 TODO
