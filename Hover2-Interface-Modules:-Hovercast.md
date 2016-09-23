@@ -33,6 +33,8 @@ TODO (how to setup navigation via item events)
 
 ## Components
 
+TODO: Decide whether per-component info should really be here, or (more likely) placed only in the code reference. Better content here would probably be to highlight common settings/tasks for this interface, providing quick direction about how to achieve it, and where to find more info.
+
 #### Builder
 
 TODO
