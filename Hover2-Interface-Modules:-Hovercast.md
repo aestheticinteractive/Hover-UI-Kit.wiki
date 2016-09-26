@@ -30,6 +30,24 @@ See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.i
 
 ## Tutorials
 
+#### Active Row
+
+The Hovercast interface has one active row (of type `HoverLayoutArcRow`) at a time, and switches between rows automatically during navigation events. Before starting a scene, the active row determines which row will be visible when the scene starts. To change the active row:
+
+1. Find the `HovercastInterface` component (attached to the main _Hovercast_ object).
+    1. Set the "Active Row" property to the desired `HoverLayoutArcRow` component.
+1. Disable the previously-active row's GameObject to hide it, so that it does not overlap the newly-active row. 
+
+#### New Rows
+
+The Hovercast interface is most useful when there are several rows of items, and the user can navigate between those rows. To add a new row:
+
+1. Create an empty GameObject named _MyRow_, as a child of the _Hovercast/TransformAdjuster/Rows_ object.
+1. Add the `HoverLayoutArcRow` component to _MyRow_.
+1. Add the `HovercastRowTitle` component to _MyRow_ (optional).
+1. Create items as children of _MyRow_ (see [Getting Started](Hover2-Getting-Started) for instructions).
+    1. Add the `HoverShapeArc` component to each item.
+
 #### Navigation
 
 Hovercast is a hierarchical menu interface, where each level of the hierarchy is a row layout. Typically, an item selection is the trigger for a navigation action. When discussing navigation: a "back" action means moving toward the root row, and a "forward" action means moving deeper into the hierarchy.
