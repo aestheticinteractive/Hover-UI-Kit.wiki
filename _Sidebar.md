@@ -7,6 +7,10 @@
 - [Cursors](Hover2-Cursors)
 - [Layouts](Hover2-Layouts)
 - [Input Modules](Hover2-Input-Modules)
+- [Interface Modules](Hover2-Interface-Modules)
+    - [Cast](Hover2-Interface-Modules%3A-Hovercast) (Hovercast)
+    - Key (Hoverkey)
+    - Panel (Hoverpanel)
 - [Licensing](Hover2-Licensing)
 
 **General**
