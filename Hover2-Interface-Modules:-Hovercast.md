@@ -57,6 +57,8 @@ The following steps describe how to make the Hovercast interface follow a differ
 
 1. Find the `HoverCursorFollower` component (attached to the main _Hovercast_ object).
     1. Set the "Cursor Type" property to the desired cursor.
+1. Find the `HovercastBackCursorTrigger` component (attached to the main _Hovercast_ object).
+    1. Recommended: the "Back Trigger Cursor Type" property should match the followed cursor.
 1. Find the `HovercastMirrorSwitcher` component (attached to the main _Hovercast_ object).
     1. Select the "Use Mirror Layout" property for right-handed usage; deselect it for left-handed usage.
 1. Find the cursors within the **HoverManagers** prefab.
@@ -64,59 +66,4 @@ The following steps describe how to make the Hovercast interface follow a differ
     1. For one (or more) cursors on the _opposite_ hand as the followed cursor, set the "Capability" property to "Full".
     1. For all other cursors (especially those on on the _same_ hand as the followed cursor), set the "Capability" property to "None".
 
-The `HovercastBuilder` component has a property for selecting which hand the Hovercast interface will follow (specifically, the selection is between the "Left Palm" and "Right Palm" cursors).
-
-
-
-
-## Components
-
-TODO: Decide whether per-component info should really be here, or (more likely) placed only in the code reference. Better content here would probably be to highlight common settings/tasks for this interface, providing quick direction about how to achieve it, and where to find more info.
-
-#### Builder
-
-TODO
-
-#### Interface
-
-TODO
-
-#### Open Transitioner
-
-TODO
-
-#### Row Transitioner
-
-TODO
-
-#### Highlight Preventer
-
-TODO
-
-#### Back Cursor Trigger
-
-TODO
-
-#### Active Direction
-
-TODO
-
-#### Mirror Switcher
-
-TODO
-
-#### Alpha Updater
-
-TODO
-
-#### Row Switching Info
-
-TODO
-
-#### Open Icons
-
-TODO
-
-#### Row Title
-
-TODO
+The `HovercastBuilder` component has a property for selecting which hand the Hovercast interface will follow (specifically, the selection is between the "Left Palm" and "Right Palm" cursors). This configures the interface once, at creation-time, for left or right handedness.
