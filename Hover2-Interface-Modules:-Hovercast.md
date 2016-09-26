@@ -21,14 +21,31 @@ Use a "builder" component to generate this interface in your scene:
     1. Click the "Build Interface" button.
 1. Modify the properties, if necessary, within the newly-generated components.
 
-#### Navigation
-
-TODO (how to setup navigation via item events)
-
 #### Reference
 
-[TODO](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html)
+See the [Hover.InputModules.Cast](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) namespace.
 
+
+
+
+## Tutorials
+
+#### Navigation
+
+Hovercast is a hierarchical menu interface, where each level of the hierarchy is a row layout. Typically, an item selection is the trigger for a navigation action. When discussing navigation: a "back" action means moving toward the root row, and a "forward" action means moving deeper into the hierarchy.
+
+The following steps describe how to connect an item's selection event to Hovercast's row-switching method, how to attach navigation information to the item, and how to adjust the item visually:
+
+1. Select the item that will trigger the navigation.
+1. Add the `HovercastRowSwitchingInfo` component to the item.
+    1. Choose the target row (a `HoverLayoutArcRow` component) for the "Navigate To Row" property.
+    1. Adjust the "Navigate Back" and "Row Entry Transition" properties, if desired.
+1. Find the item's `HoverItemDataX` component, where `X` is the item type (for example, `HoverItemDataSelector`).
+    1. Open the "Events" foldout section.
+    1. Add an "On Selected Event" that points to `HovercastInterface.OnRowSwitched()`.
+    1. Adjust the "Action" property to make the item's "arrow" icon appear. Recommended: use "Navigate In" for "forward" actions, and "Navigate Out" option for "back" actions.
+1. Find the item renderer's `HoverCanvas` component (attached to the _Canvas_ object within the renderer).
+    1. Adjust the "Alignment" property to set the position of the "arrow" icon. Recommended: use "Text Left And Icon Right" for "forward" actions, and "Left" for "back" actions.
 
 
 ## Components
