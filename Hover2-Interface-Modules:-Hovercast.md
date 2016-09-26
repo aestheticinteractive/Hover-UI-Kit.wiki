@@ -23,7 +23,7 @@ Use a "builder" component to generate this interface in your scene:
 
 #### Reference
 
-See the [Hover.InputModules.Cast](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) namespace.
+See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Cast.unity` for an example scene.
 
 
 
@@ -34,7 +34,7 @@ See the [Hover.InputModules.Cast](http://aestheticinteractive.github.io/Hover-VR
 
 Hovercast is a hierarchical menu interface, where each level of the hierarchy is a row layout. Typically, an item selection is the trigger for a navigation action. When discussing navigation: a "back" action means moving toward the root row, and a "forward" action means moving deeper into the hierarchy.
 
-The following steps describe how to connect an item's selection event to Hovercast's row-switching method, how to attach navigation information to the item, and how to adjust the item visually:
+The following steps describe how to connect an item's selection event to Hovercast's row-switching method, attach navigation information to the item, and adjust the item visually:
 
 1. Select the item that will trigger the navigation.
 1. Add the `HovercastRowSwitchingInfo` component to the item.
@@ -46,6 +46,27 @@ The following steps describe how to connect an item's selection event to Hoverca
     1. Adjust the "Action" property to make the item's "arrow" icon appear. Recommended: use "Navigate In" for "forward" actions, and "Navigate Out" option for "back" actions.
 1. Find the item renderer's `HoverCanvas` component (attached to the _Canvas_ object within the renderer).
     1. Adjust the "Alignment" property to set the position of the "arrow" icon. Recommended: use "Text Left And Icon Right" for "forward" actions, and "Left" for "back" actions.
+
+By default, the `HovercastBuilder` component will create example rows. These rows contain items that are configured for "back" and "forward" navigation.
+
+#### Hand Switching
+
+Switching sides requires a mirroring of the interface and its content, without mirroring the text. Occasionally, an app may give the user an option to switch hands. The Hovercast interface will follow the position and orientation of one cursor, which is typically the "Palm" cursor of either the left or right hand ("LeftPalm" or "RightPalm").
+
+The following steps describe how to make the Hovercast interface follow a different cursor, mirror the interface orientation, and enable an opposite-hand interaction cursor:
+
+1. Find the `HoverCursorFollower` component (attached to the main _Hovercast_ object).
+    1. Set the "Cursor Type" property to the desired cursor.
+1. Find the `HovercastMirrorSwitcher` component (attached to the main _Hovercast_ object).
+    1. Select the "Use Mirror Layout" property for right-handed usage; deselect it for left-handed usage.
+1. Find the cursors within the **HoverManagers** prefab.
+    1. Ensure that the followed cursor is enabled, and set its "Capability" property to "Transform Only".
+    1. For one (or more) cursors on the _opposite_ hand as the followed cursor, set the "Capability" property to "Full".
+    1. For all other cursors (especially those on on the _same_ hand as the followed cursor), set the "Capability" property to "None".
+
+The `HovercastBuilder` component has a property for selecting which hand the Hovercast interface will follow (specifically, the selection is between the "Left Palm" and "Right Palm" cursors).
+
+
 
 
 ## Components
