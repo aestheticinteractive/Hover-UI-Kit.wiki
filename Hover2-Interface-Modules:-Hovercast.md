@@ -85,3 +85,11 @@ The following steps describe how to make the Hovercast interface follow a differ
     1. For all other cursors (especially those on on the _same_ hand as the followed cursor), set the "Capability" property to "None".
 
 The `HovercastBuilder` component has a property for selecting which hand the Hovercast interface will follow (specifically, the selection is between the "Left Palm" and "Right Palm" cursors). This configures the interface once, at creation-time, for left or right handedness.
+
+#### Adjustments
+
+The `HovercastRowTransitioner` component has properties that affect the interface's size and its row-switching animations.
+
+The `HovercastOpenTransitioner` component has properties that affect the interface's open/close animations.
+
+The `HovercastActiveDirection` component has properties that control how the interface fades in/out based upon the direction it is facing (typically, it should fade in when facing the user). These properties may require adjustment for use with certain [input modules](Hover2-Input-Modules).
