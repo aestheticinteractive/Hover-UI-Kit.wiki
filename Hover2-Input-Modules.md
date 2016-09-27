@@ -29,6 +29,8 @@ Each input module includes a scene that contains everything needed to use that p
 
 To use an input module, drag the module's scene from the Unity "Project" window into the "Hierarchy" window ([learn about Multi-Scene Editing](https://docs.unity3d.com/Manual/MultiSceneEditing.html)). In many cases (especially for VR-related modules) the module's scene will contain cameras, so cameras in the main scene can be disabled.
 
+Input module scenes can be loaded into your scene automatically. To enable this, attach the [`HoverSceneLoader`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_hover_scene_loader.html) component to any object in your main scene. You'll need to replace the "NAME" placeholders in the string properties to match the input module name (like "LeapMotion" or "Vive"). When this script is present, the target input module scene is loaded whenever your open your main scene in the Unity editor, and whenever your scene starts executing (which is useful for creating app builds). You can also use the component's "Reload Scene" button to manually trigger the loading process.
+
 _Note: an alternative approach would have been to create a single prefab for each input module. However, this would break any device-specific prefab references (for example, Leap Motion's "head-mounted rig" prefab). The scene-based approach maintains those prefab references, which should make it easier to upgrade to new device SDKs._
 
 #### Define Symbols
@@ -38,6 +40,10 @@ An input module **will not work** until its "Scripting Define Symbol" has been d
 To set the symbol in Unity, go to Player settings > Other Settings > Scipting Define Symbols, add the symbol name, and hit `Enter` to confirm it ([learn more](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)).
 
 All device-specific input module code is contained within `#if HOVER_INPUT_X` [preprocessor directives](https://msdn.microsoft.com/en-us/library/4y6tbswk.aspx). That code is _not_ included in compilation until the symbol is defined. This allows code from multiple input modules to be present even when your project does not include the relevant input device SDK.
+
+#### Scene Copies
+
+It is possible to copy the contents of an input module scene, then paste those contents into another scene. This avoids the use of Unity's multi-scene editing feature. This is not recommended, however. The contents of an input module scene may change over time, and referencing the scene itself (rather than copying its contents) will ensure the content stays up-to-date.
 
 
 
