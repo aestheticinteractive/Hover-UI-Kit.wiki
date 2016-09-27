@@ -1,4 +1,4 @@
-**v2.0 Pages** _(not released yet)_
+﻿**v2.0 Pages** _(not released yet)_
 - [Getting Started](Hover2-Getting-Started)
 - [Releases and Packages](Hover2-Releases-and-Packages)
 - [Themes](Hover2-Themes)
@@ -8,9 +8,9 @@
 - [Layouts](Hover2-Layouts)
 - [Input Modules](Hover2-Input-Modules)
 - [Interface Modules](Hover2-Interface-Modules)
-    - [Cast](Hover2-Interface-Modules%3A-Hovercast) (Hovercast)
+    - [Cast](Hover2-Interface-Modules꞉-Hovercast) (Hovercast)
     - Key (Hoverkey)
-    - Panel (Hoverpanel)
+    - [Panel](Hover2-Interface-Modules꞉-Hoverpanel) (Hoverpanel)
 - [Licensing](Hover2-Licensing)
 
 **General**
