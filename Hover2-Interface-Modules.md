@@ -2,6 +2,6 @@ An interface module provides components and helpers for building specific types 
 
 Modules:
 
-- **[Cast](Hover2-Interface-Modules%3A-Hovercast)** (Hovercast)
-- TODO: **Key** (Hoverkey)
-- TODO: **Panel** (Hoverpanel)
+- **[Cast](Hover2-Interface-Modules꞉-Hovercast)** (Hovercast)
+- **Key** (Hoverkey) **TODO:link**
+- **[Panel](Hover2-Interface-Modules꞉-Hoverpanel)** (Hoverpanel)
