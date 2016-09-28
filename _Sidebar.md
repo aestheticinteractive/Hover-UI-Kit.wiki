@@ -9,7 +9,7 @@
 - [Input Modules](Hover2-Input-Modules)
 - [Interface Modules](Hover2-Interface-Modules)
     - [Cast](Hover2-Interface-Modules꞉-Hovercast) (Hovercast)
-    - Key (Hoverkey)
+    - [Key](Hover2-Interface-Modules꞉-Hoverkey) (Hoverkey)
     - [Panel](Hover2-Interface-Modules꞉-Hoverpanel) (Hoverpanel)
 - [Licensing](Hover2-Licensing)
 
