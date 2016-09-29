@@ -29,13 +29,13 @@
     - [x] Data
     - [x] Idle
     - [x] Components
-- [ ] Renderers
+- [ ] :clock3: Renderers
+    - [x] Updaters
+    - [x] Interfaces
     - [ ] Shapes
     - [ ] Meshes
     - [ ] Fills
-    - [ ] Updaters
-    - [ ] Items
-    - [ ] Cursors
+    - [ ] Element-Specific Info?
 - [x] Layouts
     - [x] Arc
     - [x] Rect
