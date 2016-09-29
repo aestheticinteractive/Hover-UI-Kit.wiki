@@ -18,3 +18,23 @@ For example, each item object uses the [`HoverRendererUpdater`](http://aesthetic
 #### Renderer Programming Interface
 
 Each renderer prefab has a [`HoverRenderer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_renderer.html)-based component (like [`HoverRendererButton`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_buttons_1_1_hover_renderer_button.html)) attached to its root object. This component is responsible for providing a consistent programming interface for querying and updating the renderer. There are currently four of these components: Button (for non-slider-type items), Slider, Cursor, and Idle.
+
+#### Proximity
+
+TODO (each renderer knows how to calculate the nearest point)
+
+#### Indicators
+
+TODO (passes highlight/selection progress through the renderer hierarchy)
+
+#### Fills
+
+TODO (controls visual layers, like background, highlight, selection, and edge)
+
+#### Meshes
+
+TODO (generates a mesh and continually updates it based on various factors)
+
+#### Shapes
+
+TODO (last because there are shape-specific components for fills, meshes, etc.)
