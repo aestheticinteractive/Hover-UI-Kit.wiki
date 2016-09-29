@@ -6,6 +6,7 @@
 - [Items](Hover2-Items)
 - [Cursors](Hover2-Cursors)
 - [Layouts](Hover2-Layouts)
+- [Renderers](Hover2-Renderers)
 - [Input Modules](Hover2-Input-Modules)
 - [Interface Modules](Hover2-Interface-Modules)
     - [Cast](Hover2-Interface-Modules꞉-Hovercast) (Hovercast)
