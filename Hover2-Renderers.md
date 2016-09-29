@@ -1,0 +1,5 @@
+Renderers provide size, shape, and graphics for a target element (like an [item](Hover2-Items) or [cursor](Hover2-Cursors)). Each renderer creates a visual representation of their element, allows significant customization of its own behavior and appearance, and constantly updates (based on the element's interaction state) to display dynamic visual feedback for users.
+
+A renderer is typically packaged as a Unity prefab, and applied to an element as a complete unit. Each renderer prefab contains a hierarchy of objects, which are primarily controlled by standardized components, and sometimes adjusted or extended using [renderer module](TODO) **TODO:link** components.
+
+The renderer itself does not have a direct reference to its target element. Instead, the element is responsible for passing its data and state information into the renderer. The element does not need to know any details about the renderer; all element-specific renderers (like a cursor renderer) share a particular interface, allowing elements to swap between different renderer styles (regardless of appearance or internal structure).
