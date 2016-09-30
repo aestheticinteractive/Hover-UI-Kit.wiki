@@ -21,7 +21,9 @@ Each renderer prefab has a [`HoverRenderer`](http://aestheticinteractive.github.
 
 #### Indicators
 
-TODO (passes highlight/selection progress through the renderer hierarchy)
+Renderers use the [`HoverIndicator`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_indicator.html) component to pass highlight and selection progress through their object hierarchy. Each component within the renderer can use this information to adjust its appearance. For example, an item renderer typically shows visual effects for both highlight and selection progress, growing or changing based upon the information provided by the indicator component.
+
+The interactions in **Hover UI Kit** depend on visual indicators to make interactive items more discoverable to users, to clearly communicate cursor proximity, to help orient the user in 3D space, and to show when the item's selection event will occur. See the [Themes](Hover2-Themes) page for more details.
 
 #### Fills
 
