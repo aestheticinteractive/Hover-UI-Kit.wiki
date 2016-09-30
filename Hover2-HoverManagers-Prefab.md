@@ -42,7 +42,7 @@ This section describes cursor-related components that are attached below the roo
 
 The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is responsible for maintaining a list of all the cursors. It serves as a shared interface for all other components to obtain cursors (and their data).
 
-This component provides methods for obtaining cursors by cursor type. It also provides methods, which are typically used by [input modules](TODO) **TODO:link**, to report whether each particular cursor is available.
+This component provides methods for obtaining cursors by cursor type. It also provides methods, which are typically used by [input modules](Hover2-Input-Modules), to report whether each particular cursor is available.
 
 #### Cursor Objects
 
