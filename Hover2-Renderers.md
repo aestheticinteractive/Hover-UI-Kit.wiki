@@ -13,7 +13,7 @@ The renderer itself does not have a direct reference to its target element. Inst
 
 Each renderer type (currently: item, cursor, and idle) has an "updater" component. This component is responsible for instantiating the renderer (via prefab) and continually passing information from the element into its renderer. The component attaches to the element itself (not the renderer).
 
-For example, each item object uses the [`HoverRendererItemUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_items_1_1_hover_renderer_item_updater.html) component to pass item-related information into the renderer.
+For example, each item object uses the [`HoverRendererItemUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component to pass item-related information into the renderer.
 
 #### Renderer Programming Interface
 
