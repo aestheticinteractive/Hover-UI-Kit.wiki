@@ -15,7 +15,7 @@ Each renderer type (currently: item, cursor, and idle) has an "updater" componen
 
 For example, each item object uses the [`HoverItemRendererUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component to pass item-related information into the renderer.
 
-#### Renderer Programming Interface
+#### Programming Interface
 
 Each renderer prefab has a [`HoverRenderer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_renderer.html)-based component (like [`HoverRendererButton`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_items_1_1_buttons_1_1_hover_renderer_button.html)) attached to its root object. This component is responsible for providing a consistent programming interface for querying and updating the renderer. There are currently four of these components: Button (for non-slider-type items), Slider, Cursor, and Idle.
 
@@ -25,17 +25,19 @@ Renderers use the [`HoverIndicator`](http://aestheticinteractive.github.io/Hover
 
 The interactions in **Hover UI Kit** depend on visual indicators to make interactive items more discoverable to users, to clearly communicate cursor proximity, to help orient the user in 3D space, and to show when the item's selection event will occur. See the [Themes](Hover2-Themes) page for more details.
 
-#### Fills
+#### Shapes
 
-TODO (controls visual layers, like background, highlight, selection, and edge)
+TODO (shape-specific components for fills, meshes, etc.)
 
 #### Meshes
 
 TODO (generates a mesh and continually updates it based on various factors)
 
-#### Shapes
+#### Fills
 
-TODO (last because there are shape-specific components for fills, meshes, etc.)
+Renderers use a "fill" component to manage the meshes that draw the renderer's shape. These meshes form "layers" (overlapping or not) that should move and resize in a coordinated manner. A typical list includes background, highlight, and selection layers.
+
+The [`HoverFill`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_fill.html) base component provides standardized methods for obtaining the fill's mesh and shape components. Subclasses (like [`HoverFillButton`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_items_1_1_buttons_1_1_hover_fill_button.html)) provide semantic access to the meshes, and sometimes provide additional properties needed for its specific usage scenarios.
 
 #### Proximity
 
