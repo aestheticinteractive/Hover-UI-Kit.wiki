@@ -13,7 +13,7 @@ The renderer itself does not have a direct reference to its target element. Inst
 
 Each renderer type (currently: item, cursor, and idle) has an "updater" component. This component is responsible for instantiating the renderer (via prefab) and continually passing information from the element into its renderer. The component attaches to the element itself (not the renderer).
 
-For example, each item object uses the [`HoverRendererItemUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component to pass item-related information into the renderer.
+For example, each item object uses the [`HoverItemRendererUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component to pass item-related information into the renderer.
 
 #### Renderer Programming Interface
 
@@ -39,7 +39,7 @@ TODO (last because there are shape-specific components for fills, meshes, etc.)
 
 #### Proximity
 
-An item's size and shape is determined by its renderer, so the renderer must calculate proximity-to-cursor information for the item. The `HoverRendererItemUpdater`component (attached to the item object, not the renderer) implements the [`IProximityProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_renderers_1_1_i_proximity_provider.html) interface, allowing the item to request proximity calculations based on a cursor's position or a cursor's raycast.
+An item's size and shape is determined by its renderer, so the renderer must calculate proximity-to-cursor information for the item. The `HoverItemRendererUpdater`component (attached to the item object, not the renderer) implements the [`IProximityProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_renderers_1_1_i_proximity_provider.html) interface, allowing the item to request proximity calculations based on a cursor's position or a cursor's raycast.
 
 Internally, the renderer typically passes the proximity calculations into its "shape" component. The result of an item's proximity request varies based upon the cursor behavior:
 
