@@ -17,7 +17,7 @@ Raycast mode offers some interesting options for interactions. When used with a 
 
 #### Input
 
-The position and state of each cursor is typically controlled by a 3D input device (for example, a Leap Motion Controller, a Vive Controller, a VR/AR headset, etc.). The use of cursors makes it possible to implement **Hover UI Kit** support any 3D input device (via [input modules](TODO)) **TODO:link**.
+The position and state of each cursor is typically controlled by a 3D input device (for example, a Leap Motion Controller, a Vive Controller, a VR/AR headset, etc.). The use of cursors makes it possible to implement **Hover UI Kit** support any 3D input device (via [input modules](Hover2-Input-Modules)).
 
 #### Interaction
 
@@ -25,7 +25,7 @@ In **Hover UI Kit**, user interactions are greatly simplified by the use of sing
 
 #### Idle
 
-Cursors support an "idle" feature for Sticky and Slider item types. A "sticky-selected" item typically requires the cursor to move away from the item to deselect it. With the idle feature, however, the item can become deselected simply by holding the cursor still. The distance threshold and duration of the idle interaction are configurable. The idle feature has its own visual indicator within a [cursor renderer](TODO) **TODO:link**.
+Cursors support an "idle" feature for Sticky and Slider item types. A "sticky-selected" item typically requires the cursor to move away from the item to deselect it. With the idle feature, however, the item can become deselected simply by holding the cursor still. The distance threshold and duration of the idle interaction are configurable. The idle feature has its own visual indicator within a [cursor renderer](Hover2-Renderers).
 
 For Slider items, the idle feature makes it easier to deselect the slider handle without changing the desired slider value. With the typical pull-away interaction, it can sometimes be difficult to choose a slider value accurately.
 
@@ -48,7 +48,7 @@ The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-I
 
 #### Cursor Data
 
-The [`HoverCursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component is responsible for maintaining user-input and interaction information about a cursor. The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). Cursor data is exposed to [input modules](TODO) **TODO:link** via the [`ICursorDataForInput`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data_for_input.html) interface, and exposed to the rest of the scene via the [`ICursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html) interface.
+The [`HoverCursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component is responsible for maintaining user-input and interaction information about a cursor. The [**HoverManagers** prefab](Hover2-HoverManagers-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). Cursor data is exposed to [input modules](Hover2-Input-Modules) via the [`ICursorDataForInput`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data_for_input.html) interface, and exposed to the rest of the scene via the [`ICursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html) interface.
 
 This component has properties that affect the cursor's functionality:
 
@@ -56,7 +56,7 @@ This component has properties that affect the cursor's functionality:
 - The "Is Raycast" property toggles the cursor into Raycast mode, which enables "laser-pointer" style interactions.
 - The "Raycast Local Direction" property specifies which direction the cursor will shoot its "laser-pointer". It is specified in local space (relative to the cursor itself), and defaults to the `Vector3.forward` direction.
 
-This component has other properties that are typically controlled by an [input module](TODO) **TODO:link**:
+This component has other properties that are typically controlled by an [input module](Hover2-Input-Modules):
 
 - The "Size" property specifies how large the cursor renderer should be, and may vary based upon the input device. Interfaces and other interactions may use this value in various ways (for example, a hand-based menu could adjust its size based on the "Palm" cursor's size).
 - The "Trigger Strength" property is a numerical value (between 0 and 1). The source of this value, or the user action required to generate it, may vary based upon the input device (for example, it might be controlled by grab strength, or a controller's analog trigger button). Interfaces and other interactions may use this value in various ways (for example, a menu could perform an action when the trigger strength crosses a threshold).
