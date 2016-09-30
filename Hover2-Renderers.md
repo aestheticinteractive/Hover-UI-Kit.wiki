@@ -19,10 +19,6 @@ For example, each item object uses the [`HoverRendererItemUpdater`](http://aesth
 
 Each renderer prefab has a [`HoverRenderer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_renderer.html)-based component (like [`HoverRendererButton`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_items_1_1_buttons_1_1_hover_renderer_button.html)) attached to its root object. This component is responsible for providing a consistent programming interface for querying and updating the renderer. There are currently four of these components: Button (for non-slider-type items), Slider, Cursor, and Idle.
 
-#### Proximity
-
-TODO (each renderer knows how to calculate the nearest point)
-
 #### Indicators
 
 TODO (passes highlight/selection progress through the renderer hierarchy)
@@ -38,3 +34,12 @@ TODO (generates a mesh and continually updates it based on various factors)
 #### Shapes
 
 TODO (last because there are shape-specific components for fills, meshes, etc.)
+
+#### Proximity
+
+An item's size and shape is determined by its renderer, so the renderer must calculate proximity-to-cursor information for the item. The `HoverRendererItemUpdater`component (attached to the item object, not the renderer) implements the [`IProximityProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_renderers_1_1_i_proximity_provider.html) interface, allowing the item to request proximity calculations based on a cursor's position or a cursor's raycast.
+
+Internally, the renderer typically passes the proximity calculations into its "shape" component. The result of an item's proximity request varies based upon the cursor behavior:
+
+- For standard cursors, the result is the nearest point (relative to the cursor position) on the "surface" of the renderer. For example, an "arc" shape would find a point on the arc's 3D plane, constrained within the arc's angles and radii.
+- For raycast cursors, the result is the nearest point (relative to the cursor's ray) on the "surface" of the renderer. The ray will not always intersect the renderer's "surface", so additional information (like the "is hit" state, the nearest position in the vicinity of the renderer, etc.) is included in the result.
