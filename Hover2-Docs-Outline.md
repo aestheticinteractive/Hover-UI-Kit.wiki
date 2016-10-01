@@ -29,12 +29,12 @@
     - [x] Data
     - [x] Idle
     - [x] Components
-- [ ] :clock9: Renderers
+- [x] Renderers
     - [x] Updaters
     - [x] Interfaces
     - [x] Indicators
-    - [ ] Shapes
-    - [ ] Meshes
+    - [x] Shapes
+    - [x] Meshes
     - [x] Fills
     - [x] Proximity
 - [x] Layouts
