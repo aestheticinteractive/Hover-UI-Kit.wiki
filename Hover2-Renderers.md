@@ -27,7 +27,9 @@ The interactions in **Hover UI Kit** depend on visual indicators to make interac
 
 #### Shapes
 
-TODO (shape-specific components for fills, meshes, etc.)
+Renderers use [`HoverShape`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_hover_shape.html)-based components to define the size and shape of their graphics, to become discoverable for [layouts](Hover2-Layouts), and to calculate proximity-to-cursor values. Shape components automatically pass information to child shape components, and are typically present throughout the renderer's object hierarchy.
+
+There are currently two main shape types. "Rect" shapes use the [`HoverShapeRect`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_rect_1_1_hover_shape_rect.html) component, which provides properties for the width and height of the rectangle. "Arc" shapes use the [`HoverShapeArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_arc_1_1_hover_shape_arc.html) component, which provides properties for the inner radius, outer radius, and total degrees of the radial segment.
 
 #### Meshes
 
