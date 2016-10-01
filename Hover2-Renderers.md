@@ -33,7 +33,11 @@ There are currently two main shape types. "Rect" shapes use the [`HoverShapeRect
 
 #### Meshes
 
-TODO (generates a mesh and continually updates it based on various factors)
+Renderers use [`HoverMesh`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_mesh.html)-based components to create meshes for drawing the renderer's graphics. These components modify their meshes procedurally (via code) based on various factors, including changes to the "shape" information, "indicator" information, colors, or other mesh-related properties.
+
+Each mesh type is based on a specific shape type (like "Rect" or "Arc"). There may be several different mesh components for any one shape type. For example, one "Rect" shaped mesh type may build a standard rectangular mesh, while another may build one with rounded corners, and another may build one with a small "tab" triangle pointing out of it. Some mesh types may even be built to interlock seamlessly with, or to wrap around, other meshes of the same type.
+
+Most mesh types will listen to values from a `HoverIndicator` component, providing properties that define how the mesh should react to those values. For example, an increasing "highlight" value from the indicator could optionally cause the inner radius of the "Arc" mesh to grow smaller. This allows renderers to easily use meshes for drawing dynamic visual indicators (like cursor proximity and item selection).
 
 #### Fills
 
