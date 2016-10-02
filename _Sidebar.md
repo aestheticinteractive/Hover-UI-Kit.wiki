@@ -12,6 +12,7 @@
     - [Cast](Hover2-Interface-Modules꞉-Hovercast) (Hovercast)
     - [Key](Hover2-Interface-Modules꞉-Hoverkey) (Hoverkey)
     - [Panel](Hover2-Interface-Modules꞉-Hoverpanel) (Hoverpanel)
+- [Renderer Modules](Hover2-Renderer-Modules)
 - [Licensing](Hover2-Licensing)
 
 **General**
