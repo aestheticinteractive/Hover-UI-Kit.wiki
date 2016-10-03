@@ -23,6 +23,10 @@ Renderer module prefab names use the format: _Hover{Module}{Element}{Shape}Rende
 
 The item and cursor ["updater" components](Hover2-Renderers#updaters) provide properties for specifying these prefabs, and the "updater" immediately instantiates the prefab (maintaining the prefab reference) into the scene. Once the prefab is placed into the scene, it can be modified individually (for example, a particular button may need a red background).
 
+#### Vertex Coloring
+
+Renderer modules typically apply vertex-colored materials to the renderer's mesh components. This allows all meshes to use the same material, while still allowing meshes to be colored independently. By sharing the same material, Unity can draw these meshes together, in a single draw-call, via [dynamic batching](https://docs.unity3d.com/Manual/DrawCallBatching.html).
+
 
 
 
