@@ -42,4 +42,6 @@ Transparent materials can cause rendering issues in various scenarios (notably, 
 
 #### Opaque
 
-TODO
+The "Opaque" renderer module provides support for applying non-transparent vertex colors to a renderer's mesh components. This module is much simpler than the "Alpha" module, since opaque materials do not need special control over alpha values or the depth-sorting order.
+
+Components for this module are located in the [`Hover.RendererModules.Opaque`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_renderer_modules_1_1_opaque.html) namespace.
