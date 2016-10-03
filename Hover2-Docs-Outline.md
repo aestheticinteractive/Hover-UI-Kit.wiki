@@ -49,9 +49,9 @@
     - [x] Cast
     - [x] Key
     - [x] Panel
-- [ ] :clock5: Renderer Module
-    - [ ] :clock1: Alpha
-    - [ ] :clock1: Opaque
+- [x] Renderer Module
+    - [x] Alpha
+    - [x] Opaque
 - [ ] Customization
     - [ ] Renderer Modules
     - [ ] Input Modules
