@@ -50,35 +50,10 @@ It is possible to copy the contents of an input module scene, then paste those c
 
 ## Modules
 
-#### None
 
-It is possible to use **Hover UI Kit** without an input module. This is often useful for testing and debugging.
-
-Without an input module installed, you are free to control the cursors manually. You can move each cursor via its transform, and adjust its behavior via component properties (in the Unity inspector). See the [Cursors](Hover2-Cursors) page to learn more.
-
-#### LeapMotion
-
-This module converts fingertips and palms into cursors. It references the "Orion" SDK, which is not compatible with previous versions. The module's main component provides properties for using stabilized positions and for extending cursors beyond the ends of the fingers.
-
-- Scene: HoverInputModule-LeapMotion
-- Symbol: `HOVER_INPUT_LEAPMOTION`
-- SDK: [Leap Motion (Orion/v3+)](https://developer.leapmotion.com/get-started)
-- Main Component: [`HoverInputLeapMotion`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_leap_motion_1_1_hover_input_leap_motion.html)
-
-#### LeapMotionOld
-
-This module converts fingertips and palms into cursors. It references the "Pre-Orion" SDK, which is not compatible with later versions. The module's main component provides properties for using stabilized positions and for extending cursors beyond the ends of the fingers.
-
-- Scene: HoverInputModule-LeapMotionOld
-- Symbol: `HOVER_INPUT_LEAPMOTIONOLD`
-- SDK: [Leap Motion (v2)](https://developer.leapmotion.com/v2)
-- Main Component: [`HoverInputLeapMotionOld`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_leap_motion_old_1_1_hover_input_leap_motion_old.html)
-
-#### Vive
-
-This module converts various positions on the Vive controllers into cursors. The module's main component provides properties to configure the local offsets (relative to the controller) that determine the cursor positions.
-
-- Scene: HoverInputModule-Vive
-- Symbol: `HOVER_INPUT_VIVE`
-- SDK: [SteamVR](https://www.assetstore.unity3d.com/en/#!/content/32647)
-- Main Component: [`HoverInputVive`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_vive_1_1_hover_input_vive.html)
+|Name/Link|Description|
+|:---|:---|
+|**[None](Hover2-Input-Modules꞉-None)**|Allows cursors to be controlled via their transforms.|
+|**[LeapMotion](Hover2-Input-Modules꞉-LeapMotion)**|Converts fingertips and palms into cursors (Orion/v3+).|
+|**[LeapMotionOld](Hover2-Input-Modules꞉-LeapMotionOld)**|Converts fingertips and palms into cursors (v2).|
+|**[Vive](Hover2-Input-Modules꞉-Vive)**|Converts various positions on the Vive controllers into cursors.|
