@@ -43,7 +43,7 @@ All device-specific input module code is contained within `#if HOVER_INPUT_X` [p
 
 #### Scene Copies
 
-It is possible to copy the contents of an input module scene, then paste those contents into another scene. This avoids the use of Unity's multi-scene editing feature. This is not recommended, however. The contents of an input module scene may change over time, and referencing the scene itself (rather than copying its contents) will ensure the content stays up-to-date.
+It is possible to copy or rebuild the contents of an input module scene, then place those contents directly into your scene. This avoids the use of Unity's multi-scene editing feature. However, note that the contents of an input module scene may change over time, and referencing the scene itself (rather than copying its contents) will ensure the content stays up-to-date.
 
 
 
