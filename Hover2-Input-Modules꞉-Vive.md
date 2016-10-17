@@ -4,3 +4,9 @@ This module converts various positions on the Vive controllers into cursors. The
 - Symbol: `HOVER_INPUT_VIVE`
 - SDK: [SteamVR](https://www.assetstore.unity3d.com/en/#!/content/32647)
 - Main Component: [`HoverInputVive`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_vive_1_1_hover_input_vive.html)
+
+#### Cursors
+[[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
+
+#### Raycast Cursors
+[[Images/InputModule-Vive-Raycast.gif|alt=Vive Raycasts]]
