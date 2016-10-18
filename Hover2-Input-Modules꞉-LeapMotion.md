@@ -42,5 +42,6 @@ To install this module manually:
 
 #### Raycast Cursors
 [[Images/InputModule-LeapMotion-Raycast.gif|alt=Vive Raycasts]]
+:camera: _All cursors set to "Is Raycast" mode_
 
 This animation shows all the available cursors projecting raycast lines. Typically, a scene the requires raycast functionality would enable only one cursor per hand. Note that the "Palm" cursors use the hand's forward direction (which is perpendicular to the palm normal) as their raycast direction.
