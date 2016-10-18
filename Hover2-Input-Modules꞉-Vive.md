@@ -10,6 +10,10 @@ This animation shows all the available cursors enabled simultaneously. A more co
 
 This input module is compatible with the [SteamVR](https://www.assetstore.unity3d.com/en/#!/content/32647) SDK.
 
+#### Scene 
+
+The input module scene is named **HoverInputModule-Vive**, located in the `/Assets/Hover/InputModules/Vive/Scenes` folder.
+
 #### Installation
 
 See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
@@ -21,7 +25,7 @@ See the [Input Modules](Hover2 Input Modules) page for details about loading inp
 
 To install this module manually:
 
-1. Add the *[CameraRig]* prefab to the scene.
+1. Add the **[CameraRig]** prefab to the scene.
 1. Attach the [`HoverInputVive`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_vive_1_1_hover_input_vive.html)
  component to the prefab's root object.
 1. Define the `HOVER_INPUT_VIVE` symbol.
