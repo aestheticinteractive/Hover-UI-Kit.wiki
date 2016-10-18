@@ -13,3 +13,20 @@ This module converts various positions on the Vive controllers into cursors. The
 
 #### Raycast Cursors
 [[Images/InputModule-Vive-Raycast.gif|alt=Vive Raycasts]]
+
+----
+
+|[[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]|
+|:---|
+|Test caption|
+
+----
+
+[[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
+> _Test caption_
+
+----
+
+[[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
+
+`Test caption`
