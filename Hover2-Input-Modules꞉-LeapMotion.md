@@ -10,6 +10,10 @@ This animation shows all the available cursors enabled simultaneously. A more co
 
 This input module is compatible with the [Leap Motion (Orion/v3+)](https://developer.leapmotion.com/get-started) SDK.
 
+#### Scene 
+
+The input module scene is named **HoverInputModule-LeapMotion**, located in the `/Assets/Hover/InputModules/LeapMotion/Scenes` folder.
+
 #### Installation
 
 See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
@@ -25,8 +29,6 @@ To install this module manually:
 1. Attach the [`HoverInputLeapMotion`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_leap_motion_1_1_hover_input_leap_motion.html)
  component to the prefab's root object.
 1. Define the `HOVER_INPUT_LEAPMOTION` symbol.
-
-The input module scene is called **HoverInputModule-LeapMotion**, located in the `/Assets/Hover/InputModules/LeapMotion/Scenes` folder.
 
 #### Component
 [[Images/InputModule-LeapMotion-Component.png|alt=LeapMotion Component]]
