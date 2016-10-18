@@ -4,6 +4,8 @@ This module converts various positions on the Vive controllers into cursors. The
 [[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
 :camera: _Default cursor positions for the Vive controllers_
 
+This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Hover2-Interface-Modules꞉-Hovercast) interface.
+
 #### SDK
 
 This input module is compatible with the [SteamVR](https://www.assetstore.unity3d.com/en/#!/content/32647) SDK.
@@ -26,6 +28,7 @@ To install this module manually:
 
 #### Input Component
 [[Images/InputModule-Vive-Component.png|alt=Vive Component]]
+
 :camera: _The `HoverInputVive` component, with per-cursor properties_
 
 - The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverManagers prefab](Hover2 HoverManagers Prefab)).
