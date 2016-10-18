@@ -16,17 +16,10 @@ This module converts various positions on the Vive controllers into cursors. The
 
 ----
 
-|[[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]|
-|:---|
-|Test caption|
-
-----
-
 [[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
 > _Test caption_
 
 ----
 
 [[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
-
-`Test caption`
+_Test caption_
