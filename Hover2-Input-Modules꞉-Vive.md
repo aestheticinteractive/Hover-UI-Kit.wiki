@@ -32,7 +32,6 @@ To install this module manually:
 
 #### Input Component
 [[Images/InputModule-Vive-Component.png|alt=Vive Component]]
-
 :camera: _The `HoverInputVive` component, with per-cursor properties_
 
 - The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverManagers prefab](Hover2 HoverManagers Prefab)).
