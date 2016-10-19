@@ -1,7 +1,7 @@
 This module converts fingertips and palms into cursors. It references the "Orion" SDK, which is not compatible with previous versions. The module's main component provides properties for using stabilized positions and for extending cursors beyond the ends of the fingers.
 
 #### Cursors
-[[Images/InputModule-LeapMotion-Cursor.gif|alt=Vive Cursors]]
+[[Images/InputModule-LeapMotion-Cursor.gif|alt=LeapMotion Cursors]]
 :camera: _Cursors attached to specific points on the LeapMotion hands_
 
 This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per hand.
@@ -41,7 +41,7 @@ To install this module manually:
 - The "Extend Fingertip Distance" property pushes the cursors outward from the fingertips, in the forward-pointing direction of the finger.
 
 #### Raycast Cursors
-[[Images/InputModule-LeapMotion-Raycast.gif|alt=Vive Raycasts]]
+[[Images/InputModule-LeapMotion-Raycast.gif|alt=LeapMotion Raycasts]]
 :camera: _All cursors set to "Is Raycast" mode_
 
 This animation shows all the available cursors projecting raycast lines. Typically, a scene the requires raycast functionality would enable only one cursor per hand. Note that the "Palm" cursors use the hand's forward direction (which is perpendicular to the palm normal) as their raycast direction.
