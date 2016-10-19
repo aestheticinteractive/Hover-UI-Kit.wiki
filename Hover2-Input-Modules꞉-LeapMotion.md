@@ -32,7 +32,6 @@ To install this module manually:
 
 #### Component
 [[Images/InputModule-LeapMotion-Component.png|alt=LeapMotion Component]]
-
 :camera: _The `HoverInputLeapMotion` component_
 
 - The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverManagers prefab](Hover2 HoverManagers Prefab)).
