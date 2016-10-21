@@ -16,7 +16,7 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 #### Scene Setup
 
-[![Scene Setup](../Images/GettingStarted-SceneSetup.gif)](Hover2-Getting-Started꞉-Scene-Setup)
+[![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Hover2-Getting-Started꞉-Scene-Setup)
 
 :mortar_board: [Step-by-step instructions](Hover2-Getting-Started꞉-Scene-Setup)
 
