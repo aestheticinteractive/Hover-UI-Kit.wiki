@@ -1,5 +1,9 @@
 ﻿**v2.0 Pages** _(not released yet)_
 - [Getting Started](Hover2-Getting-Started)
+    - [Scene Setup](Hover2-Getting-Started꞉-Scene-Setup)
+    - [Checkbox Item](Hover2-Getting-Started꞉-Checkbox-Item)
+    - [Slider Item](Hover2-Getting-Started꞉-Slider-Item)
+    - [Play Scene](Hover2-Getting-Started꞉-Play-Scene)
 - [Releases and Packages](Hover2-Releases-and-Packages)
 - [Themes](Hover2-Themes)
 - [HoverManagers Prefab](Hover2-HoverManagers-Prefab)
