@@ -12,42 +12,19 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 
 
-## Instructions
+## Quick Start
 
 #### Scene Setup
 
 [![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Hover2-Getting-Started꞉-Scene-Setup)
 
-:mortar_board: [Step-by-step instructions](Hover2-Getting-Started꞉-Scene-Setup)
+:mortar_board: ["Scene Setup" instructions](Hover2-Getting-Started꞉-Scene-Setup)
 
+#### Checkbox Item
 
+[![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Hover2-Getting-Started꞉-Checkbox-Item)
 
-
-## Checkbox Item
-
-In the following steps, you'll use a convenient "builder" component to create a checkbox item and its renderer.
-
-1. Complete the **Scene Setup** steps above.
-1. Create an empty GameObject named _CheckboxItem_.
-1. Add the `HoverItemBuilder` component to _CheckboxItem_.
-    1. Change the "Item Type" property to "Checkbox".
-    1. Click the "Build Item and Renderer" button.
-1. Find the `HoverItemDataCheckbox` component that on _CheckboxItem_.
-    1. Change the "Label" property to "Item A".
-1. Adjust the _CheckboxItem_ transform to the desired position and rotation.
-
-#### Optional
-
-- Adjust the `HoverItemBuilder` component's "Renderer Prefab" properties. The names of the renderer prefabs include "Rect" or "Arc", which describes the shape of the graphics.
-- Toggle the `HoverItemDataCheckbox` component's "Checkbox Value" property.
-- Change the `HoverItem` component's "Item Type" property. The item (and possibly its renderer) will automatically update to support the selected type.
-
-#### Details
-
-- The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
-- The [**Renderers**](Hover2-Renderers) page describes how to adjust the item's appearance.
-- See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
-
+:mortar_board: ["Checkbox Item" instructions](Hover2-Getting-Started꞉-Checkbox-Item)
 
 
 
