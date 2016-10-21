@@ -1,13 +1,9 @@
 On this page, you'll learn how to prepare a scene to use **Hover UI Kit**.
 
-## Instructions
-
-#### Visual
+#### Instructions
 
 [[Images/GettingStarted-SceneSetup.gif|alt=Scene Setup]]
 :camera: _Adding the manager prefab and cursor renderers to a scene_
-
-#### List
 
 1. Place the **HoverManagers** prefab into your scene.
 1. Create an empty GameObject named _CursorRenderers_.
