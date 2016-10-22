@@ -14,4 +14,4 @@ In the animation above, note that the white rings are cursor renderers. These re
 [[Images/InputModule-None-Debugging.gif|alt=Cursor Debugging]]
 :camera: _Enabling the cursor's debugging sphere for easier selection_
 
-By d3fault, each cursor in the [HoverManagers prefab](Hover2-HoverManagers-Prefab) contains a sphere mesh and a disabled `MeshRenderer` component. Enabling a cursor's `MeshRenderer` component makes its sphere mesh visible, allowing you to quickly and easily select the cursor via the Unity "Game" view.
+By default, each cursor in the [HoverManagers prefab](Hover2-HoverManagers-Prefab) contains a sphere mesh and a disabled `MeshRenderer` component. Enabling a cursor's `MeshRenderer` component makes its sphere mesh visible, allowing you to quickly and easily select the cursor via the Unity "Game" view.
