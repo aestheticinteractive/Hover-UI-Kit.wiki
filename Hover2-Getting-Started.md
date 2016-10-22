@@ -18,12 +18,16 @@ Click the following links to view step-by-step instructions for getting started.
 
 #### [Scene Setup](Hover2-Getting-Started꞉-Scene-Setup)
 [![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Hover2-Getting-Started꞉-Scene-Setup)
+:camera: _Adding the manager prefab and cursor renderers to a scene_
 
 #### [Checkbox Item](Hover2-Getting-Started꞉-Checkbox-Item)
 [![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Hover2-Getting-Started꞉-Checkbox-Item)
+:camera: _Building a new checkbox item_
 
 #### [Slider Item](Hover2-Getting-Started꞉-Slider-Item)
 [![Slider Item](Images/GettingStarted-SliderItem.gif)](Hover2-Getting-Started꞉-Slider-Item)
+:camera: _Building a new slider item_
 
 #### [Play Scene](Hover2-Getting-Started꞉-Play-Scene)
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Hover2-Getting-Started꞉-Play-Scene)
+:camera: _Using cursors to interact with items (in a playing scene)_
