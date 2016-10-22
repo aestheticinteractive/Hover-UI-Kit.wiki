@@ -2,7 +2,7 @@ On this page, you'll learn how to interact with items by manually moving a curso
 
 #### Instructions
 
-[[Images/GettingStarted-PlayScene.gif|alt=PlayScene]]
+[![Play Scene](Images/GettingStarted-PlayScene.gif)](Images/GettingStarted-PlayScene.gif)
 :camera: _Using cursors to interact with items (in a playing scene)_
 
 1. Complete the [**Scene Setup**](Hover2-Getting-Started꞉-Scene-Setup), [**Checkbox Item**](Hover2-Getting-Started꞉-Checkbox-Item), and [**Slider Item**](Hover2-Getting-Started꞉-Slider-Item) steps.
@@ -22,6 +22,3 @@ On this page, you'll learn how to interact with items by manually moving a curso
 1. Move and rotate _Look_ (via transform). Note that _Look_ is configured to be a "raycast" cursor.
     1. As the _Look_ transform changes, notice how its ray does (or doesn't) collide with an item.
     1. Notice how the items behave as if the cursor is placed at the collision point between the item and the cursor's ray.
-
-Testing clickable image...
-[![Play Scene](Images/GettingStarted-PlayScene.gif)](Images/GettingStarted-PlayScene.gif)
