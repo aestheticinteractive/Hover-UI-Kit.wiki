@@ -2,7 +2,7 @@ On this page, you'll learn how to create a slider item and its renderer.
 
 #### Instructions
 
-[[Images/GettingStarted-SliderItem.gif|alt=Slider Item]]
+[![Slider Item](Images/GettingStarted-SliderItem.gif)](Images/GettingStarted-SliderItem.gif)
 :camera: _Building a new slider item_
 
 1. Complete the [**Scene Setup**](Hover2-Getting-Started꞉-Scene-Setup) steps.
