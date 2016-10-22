@@ -16,14 +16,14 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 Click the following links to view step-by-step instructions for getting started. Each page uses an animation to visually demonstrate the performance (and result) of these instructions.
 
-[Scene Setup](Hover2-Getting-Started꞉-Scene-Setup):
+#### [Scene Setup](Hover2-Getting-Started꞉-Scene-Setup)
 [![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Hover2-Getting-Started꞉-Scene-Setup)
 
-[Checkbox Item](Hover2-Getting-Started꞉-Checkbox-Item):
+#### [Checkbox Item](Hover2-Getting-Started꞉-Checkbox-Item)
 [![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Hover2-Getting-Started꞉-Checkbox-Item)
 
-[Slider Item](Hover2-Getting-Started꞉-Slider-Item):
+#### [Slider Item](Hover2-Getting-Started꞉-Slider-Item)
 [![Slider Item](Images/GettingStarted-SliderItem.gif)](Hover2-Getting-Started꞉-Slider-Item)
 
-[Play Scene](Hover2-Getting-Started꞉-Play-Scene):
+#### [Play Scene](Hover2-Getting-Started꞉-Play-Scene)
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Hover2-Getting-Started꞉-Play-Scene)
