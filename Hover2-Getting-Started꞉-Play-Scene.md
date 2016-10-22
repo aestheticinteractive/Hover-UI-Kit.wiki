@@ -2,6 +2,9 @@ On this page, you'll learn how to interact with items by manually moving a curso
 
 #### Instructions
 
+[[Images/GettingStarted-PlayScene.gif|alt=PlayScene]]
+:camera: _Using cursors to interact with items (in a playing scene)_
+
 1. Complete the [**Scene Setup**](Hover2-Getting-Started꞉-Scene-Setup), [**Checkbox Item**](Hover2-Getting-Started꞉-Checkbox-Item), and [**Slider Item**](Hover2-Getting-Started꞉-Slider-Item) steps.
 1. Set the _CheckboxItem_ and _SliderItem_ transform positions so that they are at least 0.2 units in front of the cursors, and roughly 0.2 units above them. The goal here is to avoid immediate interactions (upon hitting play) between the items and the cursors.
 1. Hit "play" in Unity.
