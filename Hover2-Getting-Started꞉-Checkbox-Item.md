@@ -2,7 +2,7 @@ On this page, you'll learn how to create a checkbox item and its renderer.
 
 #### Instructions
 
-[[Images/GettingStarted-CheckboxItem.gif|alt=Checkbox Item]]
+[![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Images/GettingStarted-CheckboxItem.gif)
 :camera: _Building a new checkbox item_
 
 1. Complete the [**Scene Setup**](Hover2-Getting-Started꞉-Scene-Setup) steps.
