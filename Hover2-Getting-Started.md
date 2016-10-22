@@ -28,4 +28,4 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 #### [Play Scene>](Hover2-Getting-Started꞉-Play-Scene)
 
-**TODO:animation**
+[![Play Scene](Images/GettingStarted-PlayScene.gif)](Hover2-Getting-Started꞉-Play-Scene)
