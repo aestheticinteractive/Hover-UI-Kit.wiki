@@ -2,7 +2,11 @@ The Hovercast interface provides an arc-shaped, hierarchical menu structure that
 
 The interface includes a button for opening and closing the menu, a button and gesture for navigating "back" in the menu hierarchy, and a non-interactive element for displaying the title of the active menu level. It displays one arc-shaped row of items at a time, and (upon item selections or other events) smoothly animates transitions between these rows.
 
+[[Images/InterfaceModule-Hovercast-LeapMotion.gif|alt=Hovercast with Leap Motion]]
+:camera: _Using the Hovercast interface with Leap Motion hands_
 
+[[Images/InterfaceModule-Hovercast-Vive.gif|alt=Hovercast with Vive]]
+:camera: _Using the Hovercast interface with Vive controllers_
 
 
 ## Overview
