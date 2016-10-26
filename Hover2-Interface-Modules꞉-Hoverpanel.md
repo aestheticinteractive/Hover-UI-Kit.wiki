@@ -1,5 +1,7 @@
 The Hoverpanel interface provides an rectangular-shaped, hierarchical menu structure that can be placed anywhere in the virtual world. It displays one rectangular-shaped row of items at a time, and (upon item selections or other events) smoothly animates transitions between these rows.
 
+[[Images/InterfaceModule-Hoverpanel-LeapMotion.gif|alt=Hoverpanel with Leap Motion]]
+:camera: _Using the Hoverpanel interface with Leap Motion hands_
 
 
 
