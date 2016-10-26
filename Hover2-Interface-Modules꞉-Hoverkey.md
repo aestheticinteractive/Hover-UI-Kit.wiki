@@ -2,6 +2,8 @@ The Hoverkey interface provides a standard computer-keyboard layout, including s
 
 The interface is composed of rectangular-shaped [items](Hover2-Items) and [layouts](Hover2-Layouts). It provides interface-level event handlers, functional "Shift" and "Caps Lock" keys, and a script that can pass the keyboard input into a Unity `InputField`.
 
+[[Images/InterfaceModule-Hoverkey-LeapMotion.gif|alt=Hoverkey with Leap Motion]]
+:camera: _Using the Hoverkey interface with Leap Motion hands_
 
 
 
