@@ -110,7 +110,8 @@ The following steps describe how to make the Hovercast interface follow a differ
 1. Find the `HoverCursorFollower` component (attached to the main _Hovercast_ object).
     1. Set the "Cursor Type" property to the desired cursor.
 1. Find the `HovercastBackCursorTrigger` component (attached to the main _Hovercast_ object).
-    1. Recommended: the "Back Trigger Cursor Type" property should match the followed cursor.
+    1. Recommended: keep the the "Use Followed Cursor Type" property enabled.
+    1. Otherwise: set the "Cursor Type" property to use a cursor from the opposite hand.
 1. Find the `HovercastMirrorSwitcher` component (attached to the main _Hovercast_ object).
     1. Select the "Use Mirror Layout" property for right-handed usage; deselect it for left-handed usage.
 1. Find the cursors within the **HoverManagers** prefab.
