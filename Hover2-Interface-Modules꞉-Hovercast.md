@@ -5,8 +5,7 @@ The interface includes a button for opening and closing the menu, a button and g
 [[Images/InterfaceModule-Hovercast-LeapMotion.gif|alt=Hovercast with Leap Motion]]
 :camera: _Using the Hovercast interface with Leap Motion hands_
 
-[[Images/InterfaceModule-Hovercast-Vive.gif|alt=Hovercast with Vive]]
-:camera: _Using the Hovercast interface with Vive controllers_
+
 
 
 ## Overview
@@ -24,6 +23,7 @@ Use a "builder" component to generate this interface in your scene:
     1. Modify the properties, if necessary.
     1. Click the "Build Interface" button.
 1. Modify the properties, if necessary, within the newly-generated components.
+1. Adjust the cursor capabilities based upon the desired input module.
 
 #### Reference
 
@@ -33,6 +33,36 @@ See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.i
 
 
 ## Tutorials
+
+#### Input Module: LeapMotion, LeapMotionOld
+
+[[Images/InterfaceModule-Hovercast-LeapMotion.gif|alt=Hovercast with Leap Motion]]
+:camera: _Using the Hovercast interface with Leap Motion hands_
+
+When using Leap Motion hands, Hovercast is designed to extend from the palm of the left hand, and to be controlled with a single cursor from the opposite hand (or the "Look" cursor, if desired). The recommended cursor setup:
+
+|Object|Component|Property|Value|
+|:---|:---|:---|:---|
+|_HoverManagers/.../LeftPalm_|`HoverCursorData`|Capability|Transform Only|
+|_HoverManagers/.../RightIndex_|`HoverCursorData`|Capability|Full|
+|_HoverManagers/..._ (all others)|`HoverCursorData`|Capability|None|
+|_CursorRenderers/LeftPalm_|Disable entire GameObject|---|---|
+|_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Palm|
+
+#### Input Module: Vive
+
+[[Images/InterfaceModule-Hovercast-Vive.gif|alt=Hovercast with Vive]]
+:camera: _Using the Hovercast interface with Vive controllers_
+
+When using Vive controllers, Hovercast is designed to extend from the inside edge of the left controller, and to be controlled with a single cursor from the opposite controller (or the "Look" cursor, if desired). The recommended cursor setup:
+
+|Object|Component|Property|Value|
+|:---|:---|:---|:---|
+|_HoverManagers/.../LeftPinky_|`HoverCursorData`|Capability|Transform Only|
+|_HoverManagers/.../RightMiddle_|`HoverCursorData`|Capability|Full|
+|_HoverManagers/..._ (all others)|`HoverCursorData`|Capability|None|
+|_CursorRenderers/LeftPinky_|Disable entire GameObject|---|---|
+|_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Pinky|
 
 #### Active Row
 
