@@ -25,5 +25,5 @@ Hoverkey provides a standard computer-keyboard layout.
 
 Hoverpanel provides an rectangular-shaped, hierarchical menu structure.
 
-[![Hoverpanel](Images/InterfaceModule-Hoverpanel.gif)](Hover2-Interface-Modules꞉-Hoverpanel)
+[![Hoverpanel](Images/InterfaceModule-Hoverpanel-LeapMotion.gif)](Hover2-Interface-Modules꞉-Hoverpanel)
 :camera: _Using the Hoverpanel interface with Leap Motion hands_
