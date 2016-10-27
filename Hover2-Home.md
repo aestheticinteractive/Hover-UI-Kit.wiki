@@ -14,8 +14,8 @@ Every virtual reality (VR) or augmented reality (AR) application must provide wa
 
 Every VR/AR application requires user interaction, but how? This can be an extremely difficult problem, and solving it presents a natural conflict between the _familiar_ and the _abstract_. The ideal solution always varies, based on many factors, and always requires a balance. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
 
-Experiences and interfaces that mimic the real world are _familiar_. This often reduces learning curves, increases intuitiveness, and feels "natural" to users. The familiar tends toward increased user motion, physical affordances, direct/manual interaction with objects, and a one-to-one ratio with the capabilities of the real world.
+Experiences and interfaces that mimic the real world are _familiar_. This often reduces learning curves, increases intuitiveness, and feels "natural" to users. The familiar tends toward increased user motion, physical affordances, direct/manual interaction with objects, flatter/simpler organization of information, and a one-to-one ratio with the capabilities of the real world.
 
-Experiences and interfaces that condense and symbolize information are _abstract_. This often improves efficiency, bypasses physical limitations, and feels "powerful" to users. The abstract tends toward minimal user motion, dynamic audio/visual affordances, indirect/conceptual interaction with objects, and multiplying/automating the capabilities of the real world.
+Experiences and interfaces that condense and symbolize information are _abstract_. This often improves efficiency, bypasses physical limitations, and feels "powerful" to users. The abstract tends toward minimal user motion, dynamic audio/visual affordances, indirect/conceptual interaction with objects, hierarchical/complex organization of information, and multiplying the capabilities of the real world.
 
 **TODO: continue writing...**
