@@ -20,8 +20,8 @@ Experiences and interfaces that condense and symbolize information are _abstract
 
 ||Familiar|Abstract|
 |:---|:---|:---|
-|Overview|Mimic the real world|Condense, symbolize information|
+|Traits|Realistic, physical|Condensed, symbolized|
 |Benefits|Reduces learning curves<br/>Increases intuitiveness<br/>Feels "natural"|Improves efficiency<br/>Bypasses physical limitations<br/>Feels "powerful"|
-|Tendencies|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world capabilities|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world capabilities|
+|Tendencies|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world|
 
 **TODO: continue writing...**
