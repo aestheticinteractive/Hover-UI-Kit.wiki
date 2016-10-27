@@ -18,4 +18,10 @@ Experiences and interfaces that mimic the real world are _familiar_. This often 
 
 Experiences and interfaces that condense and symbolize information are _abstract_. This often improves efficiency, bypasses physical limitations, and feels "powerful" to users. The abstract tends toward minimal user motion, dynamic audio/visual affordances, indirect/conceptual interaction with objects, hierarchical/complex organization of information, and multiplying the capabilities of the real world.
 
+||Familiar|Abstract|
+|:---|:---|:---|
+|Overview|Mimic the real world|Condense, symbolize information|
+|Benefits|Reduces learning curves<br/>Increases intuitiveness<br/>Feels "natural"|Improves efficiency<br/>Bypasses physical limitations<br/>Feels "powerful"|
+|Tendencies|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world capabilities|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world capabilities|
+
 **TODO: continue writing...**
