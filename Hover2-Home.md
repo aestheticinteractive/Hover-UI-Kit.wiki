@@ -13,6 +13,9 @@ Virtual reality (VR) or augmented reality (AR) applications must provide ways fo
 
 **Hover UI Kit** uses 3D [cursors](Hover2-Cursors) to interact with button and slider [items](Hover2-Items). It includes support for any [3D input device](Hover2-Input-Modules), completely customizable [item and cursor visuals](Hover2-Renderers), several pre-built [interface concepts](Hover2-Interface-Modules), and [layout systems](Hover2-Layouts) for each item shape. [**Get started>**](Hover2-Getting-Started)
 
+#### Author
+
+This project is designed and implemented by Zach Kinstner ([Twitter](http://twitter.com/zachkinstner), [YouTube](http://youtube.com/aestheticinteractive/videos), [GitHub](http://github.com/zachkinstner), [email](mailto:hover@aestheticinteractive.com)). Zach's work combines the worlds of software, design, interaction, and user experience. He has provided consulting services via [Aesthetic Interactive](http://aestheticinteractive.com) since 2007, specializing in VR/AR experiences since 2014.
 
 
 
