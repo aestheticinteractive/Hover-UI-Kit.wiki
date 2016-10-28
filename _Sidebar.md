@@ -1,4 +1,5 @@
 ﻿**v2.0 Pages** _(not released yet)_
+- [Home](Hover2-Home)
 - [Getting Started](Hover2-Getting-Started)
     - [Scene Setup](Hover2-Getting-Started꞉-Scene-Setup)
     - [Checkbox Item](Hover2-Getting-Started꞉-Checkbox-Item)
