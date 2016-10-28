@@ -12,7 +12,7 @@ Virtual reality (VR) or augmented reality (AR) applications must provide ways fo
 
 #### Familiar vs. Abstract
 
-Every VR/AR application requires user interaction, but how? This can be an extremely difficult problem, and solving it presents a natural conflict between the _familiar_ and the _abstract_. The ideal solution can vary for each unique application, but it almost always requires a balance. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
+Designing interactions for a VR/AR application can be very challenging, and this process almost always requires a balance between the _familiar_ and the _abstract_. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
 
 ||Familiar|Abstract|
 |:---|:---|:---|
@@ -22,6 +22,6 @@ Every VR/AR application requires user interaction, but how? This can be an extre
 
 As a standardized interface system, meant for consistent usage across any scenario, **Hover UI Kit** tends toward the _abstract_ side of this spectrum. There is an element of the _familiar_, of course, with the touch-like "hover" interaction to select items, and visual feedback to make interactions discoverable and intuitive.
 
-Consider a "desk" application as an example. Its core interactions are highly _familiar_: grab the coffee mug to move it, lift a book's cover to open it, hold a pen to draw with it, and so on. Instead of complicating these core interactions, additional features and controls are added via **Hover UI Kit** interfaces. These non-core interactions are performed in a more _abstract_ manner: save and load desk layouts, change the color and size of any item, choose the weather outside, choose the room's decor, search for a particular email, and so on.
+Consider a "desk" application as an example. Its core interactions are highly _familiar_: grab the coffee mug to move it, lift a book's cover to open it, hold a pen to draw with it, and so on. Instead of complicating these core interactions, additional features and controls are added via **Hover UI Kit** interfaces. These non-core interactions are mostly _abstract_: save and load desk layouts, change the color and size of any item, choose the weather outside, choose the room's decor, search for a particular email, and so on.
 
 **TODO: continue writing...**
