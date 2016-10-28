@@ -12,16 +12,12 @@ Virtual reality (VR) or augmented reality (AR) applications must provide ways fo
 
 #### Familiar vs. Abstract
 
-Every VR/AR application requires user interaction, but how? This can be an extremely difficult problem, and solving it presents a natural conflict between the _familiar_ and the _abstract_. The ideal solution always varies, based on many factors, and always requires a balance. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
-
-Experiences and interfaces that mimic the real world are _familiar_. This often reduces learning curves, increases intuitiveness, and feels "natural" to users. The familiar tends toward increased user motion, physical affordances, direct/manual interaction with objects, flatter/simpler organization of information, and a one-to-one ratio with the capabilities of the real world.
-
-Experiences and interfaces that condense and symbolize information are _abstract_. This often improves efficiency, bypasses physical limitations, and feels "powerful" to users. The abstract tends toward minimal user motion, dynamic audio/visual affordances, indirect/conceptual interaction with objects, hierarchical/complex organization of information, and multiplying the capabilities of the real world.
+Every VR/AR application requires user interaction, but how? This can be an extremely difficult problem, and solving it presents a natural conflict between the _familiar_ and the _abstract_. The ideal solution can vary for each unique application, but it almost always requires a balance. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
 
 ||Familiar|Abstract|
 |:---|:---|:---|
-|Traits|Realistic, physical|Condensed, symbolized|
+|Traits|Realistic, physical, specialized|Condensed, symbolic, standardized|
 |Benefits|Reduces learning curves<br/>Increases intuitiveness<br/>Feels "natural"|Improves efficiency<br/>Bypasses physical limitations<br/>Feels "powerful"|
-|Tendencies|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world|
+|Experience|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world|
 
 **TODO: continue writing...**
