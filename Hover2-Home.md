@@ -1,6 +1,6 @@
-Every virtual reality (VR) or augmented reality (AR) application must provide ways for users to interact -- to select items, move them, modify them, to trigger actions, to control their virtual world. 
+Virtual reality (VR) or augmented reality (AR) applications must provide ways for users to interact -- to select items, to move them, to modify them, to trigger actions, to control their virtual world. The user experience (UX) can become increasingly complex as new features are introduced, leading to a long list of application-specific interactions that can conflict with each other and can be difficult for users to learn. 
 
-**Hover UI Kit** is built to solve this problem. It is a tool for creating beautiful, customizable, dynamic user interfaces. These interfaces are designed specifically for immersive VR/AR applications, controlled with any 3D input device, with features that address the complex user experience (UX) challenges of these environments. 
+**Hover UI Kit** is built to solve this problem. It is a tool for creating beautiful, customizable, dynamic user interfaces. All interface interactions utilize a simple and consistent mechanism -- the "hover" -- which users can perform with any 3D input device. These interfaces are designed specifically for VR/AR applications, addressing the complex UX challenges of these immersive environments. 
 
 [[Images/InterfaceModule-Hovercast-LeapMotion.gif|alt=Hovercast with Leap Motion]]
 :camera: _Using the Hovercast interface with Leap Motion hands_
