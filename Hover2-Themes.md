@@ -1,4 +1,7 @@
-The interfaces and features of **Hover UI Kit** share several common themes. They follow a particular vision for usability and user experience (UX) in virtual reality (VR) and augmented reality (AR) applications.
+**Hover UI Kit** follows a particular vision for usability and user experience (UX) in virtual reality (VR) and augmented reality (AR) applications. The themes present throughout **Hover UI Kit** reflect a core philosophy about interactions in virtual environments.
+
+
+
 
 ## Interaction
 
@@ -16,6 +19,11 @@ As a standardized interface system, meant for consistent usage across any scenar
 
 Consider a "desk" application as an example. Its core interactions are highly _familiar_: grab the coffee mug to move it, lift a book's cover to open it, hold a pen to draw with it, and so on. Instead of complicating these core interactions, additional features and controls are added via **Hover UI Kit** interfaces. These non-core interactions are mostly _abstract_: save and load desk layouts, change the color and size of any item, choose the weather outside, choose the room's decor, search for a particular email, and so on.
 
+#### Practicality
+
+To be successful, user interactions must always consider technical limitations. This includes the capabilities of the input device, the quality and reliability of that input, the visual quality and depth perception provided by the VR/AR glasses, the lack of haptic or motion-resistant feedback, and so on.
+
+**TODO:** continue writing...
 
 
 
