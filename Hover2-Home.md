@@ -28,26 +28,39 @@ This project is designed and implemented by Zach Kinstner ([Twitter](http://twit
 
 ## Features
 
-#### Cursors
+#### HoverManagers Prefab
 
-TODO [**Cursors>**](Hover2-Cursors)
+The HoverManagers prefab contains the core components for adding **Hover UI Kit** into a scene. The prefab's properties affect interactions and behavior for the entire scene, and these properties can be adjusted for the needs of each application. [**HoverManagers Prefab>**](Hover2-HoverManagers-Prefab)
 
 #### Items
 
-TODO [**Items>**](Hover2-Items)
+Items are interactive elements, like buttons and sliders. Applications can listen for each item's events, and react accordingly. Items are highly customizable, both visually and functionally. [**Items>**](Hover2-Items)
 
-#### Renderers
+#### Cursors
 
-TODO [**Renderers>**](Hover2-Renderers)
+Cursors interact with items, based on the distance between the two, to make selections. Each cursor's position and rotation maps to a particular point on a 3D input device (typically, a hand or controller). [**Cursors>**](Hover2-Cursors)
 
 #### Layouts
 
-TODO [**Layouts>**](Hover2-Layouts)
+Layouts control the size and position of items to arrange them into a particular pattern. There are various layout styles for each item shape. Layouts can be nested to form more complex arrangements. [**Layouts>**](Hover2-Layouts)
+
+#### Renderers
+
+Renderers provide the shape, size, and graphics for a target element (an item or cursor). They are completely customizable, and update dynamically based on the state of its element. [**Renderers>**](Hover2-Renderers)
+
+
+
+
+## Modules
 
 #### Input Modules
 
-TODO [**Input Modules>**](Hover2-Input-Modules)
+Each input module provides support for a particular 3D input device, using the device's data to control cursors. [**Input Modules>**](Hover2-Input-Modules)
 
 #### Interface Modules
 
-TODO [**Interface Modules>**](Hover2-Interface-Modules)
+Each interface module uses items and layouts, combined with module-specific functionality, to create a particular type of interface. [**Interface Modules>**](Hover2-Interface-Modules)
+
+#### Renderer Modules
+
+Each renderer module contains tools for creating item and cursor renderers, often with a module-specific visual style or effect. [**Renderer Modules>**](Hover2-Renderer-Modules)
