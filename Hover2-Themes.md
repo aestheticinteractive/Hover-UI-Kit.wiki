@@ -1,28 +1,8 @@
-Interfaces built with the **Hover UI Kit** share several common themes. These themes promote a particular vision for usability and user experience in virtual reality and augmented reality. They also ensure that the products have consistent interactions and behaviors.
+The interfaces and features of **Hover UI Kit** share several common themes. They promote a particular vision for usability and user experience (UX) in virtual reality (VR) and augmented reality (AR).
 
-## Hover
+## Interaction
 
-The hover action is the key interaction element for all interface types. A hover begins when the cursor (for example, a fingertip) moves toward an item. Once the cursor moves within the item's selection threshold, a timer begins. If the cursor stays within the selection threshold for the duration of that timer, a selection event occurs.
-
-Hover actions encourage the use of visual indicators, and make it possible to simplify the requirements for three-dimensional input.
-
-## Visual Indicators
-
-Visual indicators communicate important information to the user. They help the user understand where they are in 3D space, their relative location/distance to an object, their progress for an action or gesture, etc.
-
-They also communicate that an item is interactive, guiding the user toward a complete action. This generally improves usability, and reduces the learning curve for new users.
-
-## Simple Input
-
-With the current state of three-dimensional input devices, the quality of motion tracking can vary greatly based on internal (within the app and computer) and external (the user's real-life environment) factors. Simplified input methods can compensate for potentially unpredictable and inaccurate tracking results. The "hover" action, which only requires one point to move near another point, is a good example.
-
-Three-dimensional input devices are often new and unfamiliar to users, and there are infinite movements, gestures, speeds, and actions the user could possibly perform. Given a lack of standard gestures, and the wide variability in which the user might perform them, it is vital to simplify input for general-use scenarios.
-
-
-
-
-
-## Familiar vs. Abstract
+#### Familiar vs. Abstract
 
 Designing interactions for a VR/AR application can be very challenging, and this process almost always requires a balance between the _familiar_ and the _abstract_. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
 
@@ -35,3 +15,26 @@ Designing interactions for a VR/AR application can be very challenging, and this
 As a standardized interface system, meant for consistent usage across any scenario, **Hover UI Kit** tends toward the _abstract_ side of this spectrum. There is an element of the _familiar_, of course, with the touch-like "hover" interaction to select items, and visual feedback to make interactions discoverable and intuitive.
 
 Consider a "desk" application as an example. Its core interactions are highly _familiar_: grab the coffee mug to move it, lift a book's cover to open it, hold a pen to draw with it, and so on. Instead of complicating these core interactions, additional features and controls are added via **Hover UI Kit** interfaces. These non-core interactions are mostly _abstract_: save and load desk layouts, change the color and size of any item, choose the weather outside, choose the room's decor, search for a particular email, and so on.
+
+
+
+
+## Themes
+
+#### Hover
+
+The hover action is the key interaction element for all interface types. A hover begins when the cursor (for example, a fingertip) moves toward an item. Once the cursor moves within the item's selection threshold, a timer begins. If the cursor stays within the selection threshold for the duration of that timer, a selection event occurs.
+
+Hover actions encourage the use of visual indicators, and make it possible to simplify the requirements for three-dimensional input.
+
+#### Visual Indicators
+
+Visual indicators communicate important information to the user. They help the user understand where they are in 3D space, their relative location/distance to an object, their progress for an action or gesture, etc.
+
+They also communicate that an item is interactive, guiding the user toward a complete action. This generally improves usability, and reduces the learning curve for new users.
+
+#### Simple Inputs
+
+With the current state of three-dimensional input devices, the quality of motion tracking can vary greatly based on internal (within the app and computer) and external (the user's real-life environment) factors. Simplified input methods can compensate for potentially unpredictable and inaccurate tracking results. The "hover" action, which only requires one point to move near another point, is a good example.
+
+Three-dimensional input devices are often new and unfamiliar to users, and there are infinite movements, gestures, speeds, and actions the user could possibly perform. Given a lack of standard gestures, and the wide variability in which the user might perform them, it is vital to simplify input for general-use scenarios.
