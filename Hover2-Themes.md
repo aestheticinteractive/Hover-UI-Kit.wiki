@@ -17,3 +17,21 @@ They also communicate that an item is interactive, guiding the user toward a com
 With the current state of three-dimensional input devices, the quality of motion tracking can vary greatly based on internal (within the app and computer) and external (the user's real-life environment) factors. Simplified input methods can compensate for potentially unpredictable and inaccurate tracking results. The "hover" action, which only requires one point to move near another point, is a good example.
 
 Three-dimensional input devices are often new and unfamiliar to users, and there are infinite movements, gestures, speeds, and actions the user could possibly perform. Given a lack of standard gestures, and the wide variability in which the user might perform them, it is vital to simplify input for general-use scenarios.
+
+
+
+
+
+## Familiar vs. Abstract
+
+Designing interactions for a VR/AR application can be very challenging, and this process almost always requires a balance between the _familiar_ and the _abstract_. Developers and designers must consider solutions in the context of each application's purpose, genre, audience, user experience, and technical limitations.
+
+||Familiar|Abstract|
+|:---|:---|:---|
+|Traits|Realistic, physical, specialized|Condensed, symbolic, standardized|
+|Benefits|Reduces learning curves<br/>Increases intuitiveness<br/>Feels "natural"|Improves efficiency<br/>Bypasses physical limitations<br/>Feels "powerful"|
+|Experience|Increased user motion<br/>Physical affordances<br/>Direct/manual interaction<br/>Flatter/simpler organizations<br/>One-to-one ratio with real world|Minimal user motion<br/>Dynamic audio/visual affordances<br/>Indirect/conceptual interaction<br/>Hierarchical/complex organizations<br/>Multiplied effect over real world|
+
+As a standardized interface system, meant for consistent usage across any scenario, **Hover UI Kit** tends toward the _abstract_ side of this spectrum. There is an element of the _familiar_, of course, with the touch-like "hover" interaction to select items, and visual feedback to make interactions discoverable and intuitive.
+
+Consider a "desk" application as an example. Its core interactions are highly _familiar_: grab the coffee mug to move it, lift a book's cover to open it, hold a pen to draw with it, and so on. Instead of complicating these core interactions, additional features and controls are added via **Hover UI Kit** interfaces. These non-core interactions are mostly _abstract_: save and load desk layouts, change the color and size of any item, choose the weather outside, choose the room's decor, search for a particular email, and so on.
