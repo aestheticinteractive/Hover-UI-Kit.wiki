@@ -1,4 +1,4 @@
-The interfaces and features of **Hover UI Kit** share several common themes. They promote a particular vision for usability and user experience (UX) in virtual reality (VR) and augmented reality (AR).
+The interfaces and features of **Hover UI Kit** share several common themes. They follow a particular vision for usability and user experience (UX) in virtual reality (VR) and augmented reality (AR) applications.
 
 ## Interaction
 
