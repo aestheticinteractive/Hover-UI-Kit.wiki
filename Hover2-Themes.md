@@ -33,6 +33,13 @@ Many interaction ideas seem promising on the conceptual level, but fail on a pra
 
 The interactions in **Hover UI Kit** strive to be highly practical in the context of the current technical capabilities and limitations. Most 3D input devices can provide at least one reliable point per hand, and this becomes a cursor. From there, no specific pose, gesture, physical collision, or high-precision motion is required. Instead, the cursor must simply move near to an item, then stay there for a moment to complete the interaction.
 
+### Pleasantness
+
+It is not enough for user interactions to be functional, they should also be pleasant. This subjective quality -- whether an interaction "feels good" -- is very difficult to define in general terms. It varies based upon the context, the purpose, the audience, and so on.
+
+Crafting a pleasant interaction involves several notable factors. The interaction should be easy to perform, reliable, steady, and produce a result within the realm of user expectation. The user's physical state and ergonomics must be considered, to avoid unnecessary reaching, moving, or straining. The interaction should include dynamic visual cues to help the user discover interactivity and orient themselves in 3D space. And, of course, it involves nuance: smooth animations, reactive elements, and so on -- delightful subtleties that can transform an interaction from feeling mechanical to feeling alive and full of character.
+
+The interfaces and interactions in **Hover UI Kit** consider all of these factors. From being easy to perform and learn, to providing strong visual cues, to smooth animated transitions -- every feature is built with a pleasant user experience in mind. Of course, in its effort for standardization, **Hover UI Kit** may miss some opportunities for pleasantness. This is open for customization, however, as each unique application may benefit from different techniques.
 
 
 
