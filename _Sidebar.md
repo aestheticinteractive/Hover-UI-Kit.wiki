@@ -6,7 +6,7 @@
     - [Slider Item](Hover2-Getting-Started꞉-Slider-Item)
     - [Play Scene](Hover2-Getting-Started꞉-Play-Scene)
 - [Releases and Packages](Hover2-Releases-and-Packages)
-- [Themes](Hover2-Themes)
+- [Interaction Philosophy](Hover2-Interaction-Philosophy)
 - [HoverManagers Prefab](Hover2-HoverManagers-Prefab)
 - [Items](Hover2-Items)
 - [Cursors](Hover2-Cursors)
