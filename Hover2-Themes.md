@@ -23,11 +23,16 @@ Consider a "desk" application as an example. Its core interactions are highly _f
 
 To be successful, user interactions must always consider technical limitations. This includes the capabilities of the input device, the quality and reliability of that input, the visual quality and depth perception provided by the VR/AR glasses, the lack of haptic or motion-resistant feedback, and so on.
 
-Many interaction ideas seem promising on the conceptual level, but fail on a practical level. This can occur for physical interactions, as an input device is not always accurate for every scenario, nor is the relationship between the input device and the physics system. This can occur for interactions that require a high degree of precision, as most input devices introduce some amount of jitter, most visual devices provide imperfect small-scale depth perception, and users do not receive haptic or motion-resistive feedback that would otherwise guide and stabilize the interaction.
+Many interaction ideas seem promising on the conceptual level, but fail on a practical level. This can occur for a variety of interaction types. This does not mean these interactions are inherently bad, it just means that the designer or developer must work around the limitations for each scenario.
 
-The interactions in **Hover UI Kit** strive to be highly practical in the context of the current technical capabilities and limitations. Most 3D input devices can provide at least one reliable point per hand, and this becomes a cursor. From there, no specific pose, gesture, physical collision, or high-precision motion is required. Instead, the cursor must simply move near to an item, and stay there for a moment to complete the interaction.
+|Interaction|Limitations|Results|
+|:---|:---|:---|
+|Physical|Input device accuracy<br/>Input/physics interplay<br/>Physical realism|Users can become disillusioned or frustrated when physical reactions do not occur as expected.|
+|High-Precision|Input device jitter<br/>Imperfect depth perception<br/>No haptics/friction|Users can have difficulty stabilizing their motion and gauging their target's position.|
+|Gestural|Input device accuracy<br/>User performance reliability<br/>User training|Users can have difficulty learning gestures and performing (either physically or virtually) them consistently.|
 
-**TODO:** continue writing...
+The interactions in **Hover UI Kit** strive to be highly practical in the context of the current technical capabilities and limitations. Most 3D input devices can provide at least one reliable point per hand, and this becomes a cursor. From there, no specific pose, gesture, physical collision, or high-precision motion is required. Instead, the cursor must simply move near to an item, then stay there for a moment to complete the interaction.
+
 
 
 
