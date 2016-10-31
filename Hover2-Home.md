@@ -14,9 +14,9 @@ Virtual reality (VR) or augmented reality (AR) applications must provide ways fo
 
 **Hover UI Kit** uses 3D [cursors](Hover2-Cursors) to interact with button and slider [items](Hover2-Items). It includes support for any [3D input device](Hover2-Input-Modules), completely customizable [item and cursor visuals](Hover2-Renderers), several pre-built [interface concepts](Hover2-Interface-Modules), and [layout systems](Hover2-Layouts) for each item shape. [**Getting Started>**](Hover2-Getting-Started)
 
-#### Themes
+#### Interaction Philosophy
 
-The interactions in **Hover UI Kit** are designed to be simple, easy to discover, easy to learn, and easy to perform. They strive to be consistent across different usage scenarios, application types, and 3D input devices. [**Themes>**](Hover2-Themes)
+The interactions in **Hover UI Kit** are based upon a core vision and philosophy for interactions in virtual envronments. They are designed to be simple, easy to discover, easy to learn, and easy to perform. They strive to be consistent across different usage scenarios, application types, and 3D input devices. [**Interaction Philosophy>**](Hover2-Interaction-Philosophy)
 
 #### Author
 
