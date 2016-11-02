@@ -1,6 +1,6 @@
 The Hoverkey interface provides a standard computer-keyboard layout, including sections for the number pad, arrow keys, and function keys. The sections, layouts, and individual keys can all be moved, changed, disabled, and/or customized.
 
-The interface is composed of rectangular-shaped [items](Hover2-Items) and [layouts](Hover2-Layouts). It provides interface-level event handlers, functional "Shift" and "Caps Lock" keys, and a script that can pass the keyboard input into a Unity `InputField`.
+The interface is composed of rectangular-shaped [items](Items) and [layouts](Layouts). It provides interface-level event handlers, functional "Shift" and "Caps Lock" keys, and a script that can pass the keyboard input into a Unity `InputField`.
 
 [[Images/InterfaceModule-Hoverkey-LeapMotion.gif|alt=Hoverkey with Leap Motion]]
 :camera: _Using the Hoverkey interface with Leap Motion hands_
@@ -45,7 +45,7 @@ In many scenarios, you may not need a complete keyboard layout. To hide and disa
 Each keyboard section of the Hoverkey interface is contained within a `HoverLayoutRectRow` layout. To add a new item to a keyboard section:
 
 1. Choose a section GameObject, or event make a new one.
-1. Create an item, called _MyItem_, as a child of the section GameObject (see [Getting Started](Hover2-Getting-Started) for instructions).
+1. Create an item, called _MyItem_, as a child of the section GameObject (see [Getting Started](Getting-Started) for instructions).
 1. Add the `HoverShapeRect` component to _MyItem_
 1. Add the `HoverkeyItemLabels` component to _MyItem_
     1. Set its properties according to the desired key type.

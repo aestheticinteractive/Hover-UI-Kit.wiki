@@ -1,4 +1,4 @@
-Renderers provide size, shape, and graphics for a target element (like an [item](Hover2-Items) or [cursor](Hover2-Cursors)). Each renderer creates a visual representation of their element, allows significant customization of its own behavior and appearance, and constantly updates (based on the element's interaction state) to display dynamic visual feedback for users.
+Renderers provide size, shape, and graphics for a target element (like an [item](Items) or [cursor](Cursors)). Each renderer creates a visual representation of their element, allows significant customization of its own behavior and appearance, and constantly updates (based on the element's interaction state) to display dynamic visual feedback for users.
 
 A renderer is typically packaged as a Unity prefab, and applied to an element as a complete unit. Each renderer prefab contains a hierarchy of objects, which are primarily controlled by standardized components, and sometimes adjusted or extended using [renderer module](TODO) **TODO:link** components.
 
@@ -23,11 +23,11 @@ Each renderer prefab has a [`HoverRenderer`](http://aestheticinteractive.github.
 
 Renderers use the [`HoverIndicator`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_hover_indicator.html) component to pass highlight and selection progress through their object hierarchy. Each component within the renderer can use this information to adjust its appearance. For example, an item renderer typically shows visual effects for both highlight and selection progress, growing or changing based upon the information provided by the indicator component.
 
-The interactions in **Hover UI Kit** depend on visual indicators to make interactive items more discoverable to users, to clearly communicate cursor proximity, to help orient the user in 3D space, and to show when the item's selection event will occur. See the [Themes](Hover2-Themes) page for more details.
+The interactions in **Hover UI Kit** depend on visual indicators to make interactive items more discoverable to users, to clearly communicate cursor proximity, to help orient the user in 3D space, and to show when the item's selection event will occur. See the [Themes](Themes) page for more details.
 
 #### Shapes
 
-Renderers use [`HoverShape`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_hover_shape.html)-based components to define the size and shape of their graphics, to become discoverable for [layouts](Hover2-Layouts), and to calculate proximity-to-cursor values. Shape components automatically pass information to child shape components, and are typically present throughout the renderer's object hierarchy.
+Renderers use [`HoverShape`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_hover_shape.html)-based components to define the size and shape of their graphics, to become discoverable for [layouts](Layouts), and to calculate proximity-to-cursor values. Shape components automatically pass information to child shape components, and are typically present throughout the renderer's object hierarchy.
 
 There are currently two main shape types. "Rect" shapes use the [`HoverShapeRect`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_rect_1_1_hover_shape_rect.html) component, which provides properties for the width and height of the rectangle. "Arc" shapes use the [`HoverShapeArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_arc_1_1_hover_shape_arc.html) component, which provides properties for the inner radius, outer radius, and total degrees of the radial segment.
 

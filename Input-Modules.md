@@ -1,4 +1,4 @@
-An input module provides support for a particular input device, using device-specific data to control the [cursors](Hover2-Cursors) in a scene.
+An input module provides support for a particular input device, using device-specific data to control the [cursors](Cursors) in a scene.
 
 
 
@@ -53,7 +53,7 @@ It is possible to copy or rebuild the contents of an input module scene, then pl
 
 |Name/Link|Description|
 |:---|:---|
-|**[None](Hover2-Input-Modules꞉-None)**|Allows cursors to be controlled via their transforms.|
-|**[LeapMotion](Hover2-Input-Modules꞉-LeapMotion)**|Converts fingertips and palms into cursors (Orion/v3+).|
-|**[LeapMotionOld](Hover2-Input-Modules꞉-LeapMotionOld)**|Converts fingertips and palms into cursors (v2).|
-|**[Vive](Hover2-Input-Modules꞉-Vive)**|Converts various positions on the Vive controllers into cursors.|
+|**[None](Input-Modules꞉-None)**|Allows cursors to be controlled via their transforms.|
+|**[LeapMotion](Input-Modules꞉-LeapMotion)**|Converts fingertips and palms into cursors (Orion/v3+).|
+|**[LeapMotionOld](Input-Modules꞉-LeapMotionOld)**|Converts fingertips and palms into cursors (v2).|
+|**[Vive](Input-Modules꞉-Vive)**|Converts various positions on the Vive controllers into cursors.|

@@ -11,7 +11,7 @@ This section describes components that are attached at the root level of the pre
 
 #### Items Manager
 
-The [`HoverItemsManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_manager.html) component is responsible for maintaining a list of all the [items](Hover2-Items) in your scene. It finds an initial list of items at startup, and then tracks items as they are added or removed during runtime. It provides methods for querying the item list in various ways.
+The [`HoverItemsManager`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_items_manager.html) component is responsible for maintaining a list of all the [items](Items) in your scene. It finds an initial list of items at startup, and then tracks items as they are added or removed during runtime. It provides methods for querying the item list in various ways.
 
 This component triggers events when the item list is first initialized, when an item is added at runtime, and when an item is removed at runtime.
 
@@ -42,7 +42,7 @@ This section describes cursor-related components that are attached below the roo
 
 The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is responsible for maintaining a list of all the cursors. It serves as a shared interface for all other components to obtain cursors (and their data).
 
-This component provides methods for obtaining cursors by cursor type. It also provides methods, which are typically used by [input modules](Hover2-Input-Modules), to report whether each particular cursor is available.
+This component provides methods for obtaining cursors by cursor type. It also provides methods, which are typically used by [input modules](Input-Modules), to report whether each particular cursor is available.
 
 #### Cursor Objects
 
@@ -52,6 +52,6 @@ Individual cursors are child objects of the _HoverKit/Cursors_ object, such as:
 - _HoverKit/Cursors/RightHand/RightThumb_
 - _HoverKit/Cursors/Look_
 
-For more detailed discussion, please see the [cursor](Hover2-Cursors) documentation.
+For more detailed discussion, please see the [cursor](Cursors) documentation.
 
 Note that each cursor object contains a sphere mesh, which can be made visible by enabling the cursor's `MeshRenderer` component. This can be helpful for debugging. It also allows you to select a cursor object by clicking its sphere in the Unity "scene" view (rather than selecting it via the Unity inspector).

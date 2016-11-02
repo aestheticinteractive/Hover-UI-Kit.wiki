@@ -1,4 +1,4 @@
-Items are interactive elements (like buttons, checkboxes, and sliders) that react to [cursors](Hover2-Cursors). 
+Items are interactive elements (like buttons, checkboxes, and sliders) that react to [cursors](Cursors). 
 
 
 
@@ -39,7 +39,7 @@ Each item type provides a different behavior. The item type is also reflected in
 
 Use the item's transform (not the renderer's transform) to move and rotate the item. 
 
-Note: when items are grouped within a [layout](Hover2-Layouts), the layout will control some aspects of the item's position and rotation.
+Note: when items are grouped within a [layout](Layouts), the layout will control some aspects of the item's position and rotation.
 
 
 
@@ -72,7 +72,7 @@ The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-I
 
 The item-to-cursor distances are calculated by determining the nearest point, compared to each cursor, that falls within the item's "hit area". Because the renderer controls the item's size and shape, the renderer (via the "ProximityProvider" property) is responsible for calculating the nearest point.
 
-This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverKit** prefab](Hover2-HoverKit-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
+This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverKit** prefab](HoverKit-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
 
 This component also provides read-only information in the Unity inspector's "Item Highlight Information" foldout.
 

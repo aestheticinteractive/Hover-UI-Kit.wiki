@@ -4,7 +4,7 @@ This module converts various positions on the Vive controllers into cursors. The
 [[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
 :camera: _Default cursor positions for the Vive controllers_
 
-This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Hover2-Interface-Modules꞉-Hovercast) interface.
+This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Interface-Modules꞉-Hovercast) interface.
 
 #### SDK
 

@@ -44,7 +44,7 @@ The Hoverpanel interface is most useful when there are several rows of items, an
 
 1. Create an empty GameObject named _MyRow_, as a child of the _Hoverpanel/RowRoot_ object.
 1. Add the `HoverLayoutRectRow` component to _MyRow_.
-1. Create items as children of _MyRow_ (see [Getting Started](Hover2-Getting-Started) for instructions).
+1. Create items as children of _MyRow_ (see [Getting Started](Getting-Started) for instructions).
     1. Add the `HoverShapeRect` component to each item.
 
 #### Navigation

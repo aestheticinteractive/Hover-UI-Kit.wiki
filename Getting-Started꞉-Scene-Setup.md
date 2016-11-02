@@ -19,7 +19,7 @@ On this page, you'll learn how to prepare a scene to use **Hover UI Kit**.
 
 #### Details
 
-- The [**HoverKit** prefab](Hover2-HoverKit-Prefab) and its components.
-- The [**Cursors**](Hover2-Cursors) page describes how cursors work.
+- The [**HoverKit** prefab](HoverKit-Prefab) and its components.
+- The [**Cursors**](Cursors) page describes how cursors work.
 - See the [**GettingStarted-SceneSetup**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
 

@@ -1,4 +1,4 @@
-The Hovercast interface provides an arc-shaped, hierarchical menu structure that attaches to a [cursor](Hover2-Cursors). By default, the interface follows the "Left Palm" cursor, and fades into view only when the cursor is facing the user's eyes.
+The Hovercast interface provides an arc-shaped, hierarchical menu structure that attaches to a [cursor](Cursors). By default, the interface follows the "Left Palm" cursor, and fades into view only when the cursor is facing the user's eyes.
 
 The interface includes a button for opening and closing the menu, a button and gesture for navigating "back" in the menu hierarchy, and a non-interactive element for displaying the title of the active menu level. It displays one arc-shaped row of items at a time, and (upon item selections or other events) smoothly animates transitions between these rows.
 
@@ -79,7 +79,7 @@ The Hovercast interface is most useful when there are several rows of items, and
 1. Create an empty GameObject named _MyRow_, as a child of the _Hovercast/TransformAdjuster/Rows_ object.
 1. Add the `HoverLayoutArcRow` component to _MyRow_.
 1. Add the `HovercastRowTitle` component to _MyRow_ (optional).
-1. Create items as children of _MyRow_ (see [Getting Started](Hover2-Getting-Started) for instructions).
+1. Create items as children of _MyRow_ (see [Getting Started](Getting-Started) for instructions).
     1. Add the `HoverShapeArc` component to each item.
 
 #### Navigation
@@ -127,4 +127,4 @@ The `HovercastRowTransitioner` component has properties that affect the interfac
 
 The `HovercastOpenTransitioner` component has properties that affect the interface's open/close animations.
 
-The `HovercastActiveDirection` component has properties that control how the interface fades in/out based upon the direction it is facing (typically, it should fade in when facing the user). These properties may require adjustment for use with certain [input modules](Hover2-Input-Modules).
+The `HovercastActiveDirection` component has properties that control how the interface fades in/out based upon the direction it is facing (typically, it should fade in when facing the user). These properties may require adjustment for use with certain [input modules](Input-Modules).

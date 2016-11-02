@@ -5,7 +5,7 @@ On this page, you'll learn how to create a slider item and its renderer.
 [![Slider Item](Images/GettingStarted-SliderItem.gif)](Images/GettingStarted-SliderItem.gif)
 :camera: _Building a new slider item_
 
-1. Complete the [**Scene Setup**](Hover2-Getting-Started꞉-Scene-Setup) steps.
+1. Complete the [**Scene Setup**](Getting-Started꞉-Scene-Setup) steps.
 1. Create an empty GameObject named _SliderItem_.
 1. Add the `HoverItemBuilder` component to _SliderItem_.
     1. Change the "Item Type" property to "Slider".
@@ -22,6 +22,6 @@ On this page, you'll learn how to create a slider item and its renderer.
 
 #### Details
 
-- The [**Items**](Hover2-Items) page describes how to adjust the item's data, events, etc.
-- The [**Renderers**](Hover2-Renderers) page describes how to adjust the item's appearance.
+- The [**Items**](Items) page describes how to adjust the item's data, events, etc.
+- The [**Renderers**](Renderers) page describes how to adjust the item's appearance.
 - See the [**GettingStarted-CheckboxAndSliderItems**](../tree/master/Unity/Assets/HoverExamples/Scenes/) example scene.
