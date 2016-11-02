@@ -1,13 +1,15 @@
 ![Hovercast Slider Animation](http://www.aestheticinteractive.com/clients/hovercast/Hovercast-Slider.gif)
 
-**[Hover VR Interface Kit](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit)** helps developers make better, more complete virtual reality experiences. We also want users to discover these projects, so this page showcases apps, games, and demos that feature **Hover VR** interfaces.
+**[Hover UI Kit](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit)** helps developers make better, more complete virtual reality experiences. We also want users to discover these projects, so this page showcases apps, games, and demos that feature **Hover UI Kit** interfaces.
 
 **Want to see your project in this list?** Please **[contact the developer](mailto:hover@aestheticinteractive.com)** with details!
 
----
-### [Firework Factory VR](https://www.youtube.com/watch?v=pJXiKb_R_2s)
 
-[Aesthetic Interactive](http://www.aestheticinteractive.com) / 2015-06-03
+
+
+## Firework Factory VR
+
+[**Video**](https://www.youtube.com/watch?v=pJXiKb_R_2s) / [Aesthetic Interactive](http://www.aestheticinteractive.com) / 2015-06-03
 
 ![Firework Factory VR screenshot](http://www.aestheticinteractive.com/clients/hovercast/showcase/Firework-Factory-VR-Hoverboard.jpg)
 
@@ -17,10 +19,13 @@ _Thoughts on Hoverboard:_
 
 > Overall, I see the fireworks as being a cool/enticing aspect of the app, but my primary focus is creating a really nice, next-generation UI using Hoverboard. For this project, I have built some custom Hoverboard renderers to display 3D icons on buttons, created some flip/slide/fade panel animations, etc.
 
----
-### [Graffiti 3D](http://jscottk.itch.io/graffiti-3d)
 
-[Scott Kuehnert](http://jscottk.net) / 2015-02-16
+
+
+
+## Graffiti 3D
+
+[**Website**](http://jscottk.itch.io/graffiti-3d) / [Scott Kuehnert](http://jscottk.net) / 2015-02-16
 
 ![Graffiti 3D screenshot](http://www.aestheticinteractive.com/clients/hovercast/showcase/Graffiti-3D-Hovercast.png)
 
