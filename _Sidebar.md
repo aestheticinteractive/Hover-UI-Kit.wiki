@@ -26,9 +26,9 @@
     - [LeapMotionOld](Input-Modules꞉-LeapMotionOld)
     - [Vive](Input-Modules꞉-Vive)
 - [Interface Modules](Interface-Modules)
-    - [Cast](Interface-Modules꞉-Hovercast) (Hovercast)
-    - [Key](Interface-Modules꞉-Hoverkey) (Hoverkey)
-    - [Panel](Interface-Modules꞉-Hoverpanel) (Hoverpanel)
+    - [Cast](Interface-Modules꞉-Cast) (Hovercast)
+    - [Key](Interface-Modules꞉-Key) (Hoverkey)
+    - [Panel](Interface-Modules꞉-Panel) (Hoverpanel)
 - [Renderer Modules](Renderer-Modules)
 
 **Other**
