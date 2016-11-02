@@ -16,18 +16,18 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 Click the following links to view step-by-step instructions for getting started. Each page uses an animation to visually demonstrate the performance (and result) of these instructions.
 
-#### [Scene Setup](Getting-Started꞉-Scene-Setup)
+### [Scene Setup](Getting-Started꞉-Scene-Setup)
 [![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Getting-Started꞉-Scene-Setup)
 :camera: _Adding the manager prefab and cursor renderers to a scene_
 
-#### [Checkbox Item](Getting-Started꞉-Checkbox-Item)
+### [Checkbox Item](Getting-Started꞉-Checkbox-Item)
 [![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Getting-Started꞉-Checkbox-Item)
 :camera: _Building a new checkbox item_
 
-#### [Slider Item](Getting-Started꞉-Slider-Item)
+### [Slider Item](Getting-Started꞉-Slider-Item)
 [![Slider Item](Images/GettingStarted-SliderItem.gif)](Getting-Started꞉-Slider-Item)
 :camera: _Building a new slider item_
 
-#### [Play Scene](Getting-Started꞉-Play-Scene)
+### [Play Scene](Getting-Started꞉-Play-Scene)
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Getting-Started꞉-Play-Scene)
 :camera: _Using cursors to interact with items (in a playing scene)_

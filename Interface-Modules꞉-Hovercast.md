@@ -10,11 +10,11 @@ The interface includes a button for opening and closing the menu, a button and g
 
 ## Overview
 
-#### Location
+### Location
 
 The "Cast" input module is contained in the `/Assets/Hover/InterfaceModules/Cast` folder.
 
-#### Installation
+### Installation
 
 Use a "builder" component to generate this interface in your scene:
 
@@ -25,7 +25,7 @@ Use a "builder" component to generate this interface in your scene:
 1. Modify the properties, if necessary, within the newly-generated components.
 1. Adjust the cursor capabilities based upon the desired input module.
 
-#### Reference
+### Reference
 
 See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Cast.unity` for an example scene.
 
@@ -34,7 +34,7 @@ See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.i
 
 ## Tutorials
 
-#### Input Module: LeapMotion, LeapMotionOld
+### Input Module: LeapMotion, LeapMotionOld
 
 [[Images/InterfaceModule-Hovercast-LeapMotion.gif|alt=Hovercast with Leap Motion]]
 :camera: _Using the Hovercast interface with Leap Motion hands_
@@ -49,7 +49,7 @@ When using Leap Motion hands, Hovercast is designed to extend from the palm of t
 |_CursorRenderers/LeftPalm_|Disable entire GameObject|---|---|
 |_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Palm|
 
-#### Input Module: Vive
+### Input Module: Vive
 
 [[Images/InterfaceModule-Hovercast-Vive.gif|alt=Hovercast with Vive]]
 :camera: _Using the Hovercast interface with Vive controllers_
@@ -64,7 +64,7 @@ When using Vive controllers, Hovercast is designed to extend from the inside edg
 |_CursorRenderers/LeftPinky_|Disable entire GameObject|---|---|
 |_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Pinky|
 
-#### Active Row
+### Active Row
 
 The Hovercast interface has one active row (of type `HoverLayoutArcRow`) at a time, and switches between rows automatically during navigation events. Before starting a scene, the active row determines which row will be visible when the scene starts. To change the active row:
 
@@ -72,7 +72,7 @@ The Hovercast interface has one active row (of type `HoverLayoutArcRow`) at a ti
     1. Set the "Active Row" property to the desired `HoverLayoutArcRow` component.
 1. Disable the previously-active row's GameObject to hide it, so that it does not overlap the newly-active row. 
 
-#### New Rows
+### New Rows
 
 The Hovercast interface is most useful when there are several rows of items, and the user can navigate between those rows. To add a new row:
 
@@ -82,7 +82,7 @@ The Hovercast interface is most useful when there are several rows of items, and
 1. Create items as children of _MyRow_ (see [Getting Started](Getting-Started) for instructions).
     1. Add the `HoverShapeArc` component to each item.
 
-#### Navigation
+### Navigation
 
 Hovercast is a hierarchical menu interface, where each level of the hierarchy is a row layout. Typically, an item selection is the trigger for a navigation action. When discussing navigation: a "back" action means moving toward the root row, and a "forward" action means moving deeper into the hierarchy.
 
@@ -101,7 +101,7 @@ The following steps describe how to connect an item's selection event to Hoverca
 
 By default, the `HovercastBuilder` component will create example rows. These rows contain items that are configured for "back" and "forward" navigation.
 
-#### Hand Switching
+### Hand Switching
 
 Switching sides requires a mirroring of the interface and its content, without mirroring the text. Occasionally, an app may give the user an option to switch hands. The Hovercast interface will follow the position and orientation of one cursor, which is typically the "Palm" cursor of either the left or right hand ("LeftPalm" or "RightPalm").
 
@@ -121,7 +121,7 @@ The following steps describe how to make the Hovercast interface follow a differ
 
 The `HovercastBuilder` component has a property for selecting which hand the Hovercast interface will follow (specifically, the selection is between the "Left Palm" and "Right Palm" cursors). This configures the interface once, at creation-time, for left or right handedness.
 
-#### Adjustments
+### Adjustments
 
 The `HovercastRowTransitioner` component has properties that affect the interface's size and its row-switching animations.
 

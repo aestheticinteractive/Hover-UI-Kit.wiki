@@ -1,20 +1,20 @@
 This module converts fingertips and palms into cursors. It references the "Orion" SDK, which is not compatible with previous versions. The module's main component provides properties for using stabilized positions and for extending cursors beyond the ends of the fingers.
 
-#### Cursors
+### Cursors
 [[Images/InputModule-LeapMotion-Cursor.gif|alt=LeapMotion Cursors]]
 :camera: _Cursors attached to specific points on the LeapMotion hands_
 
 This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per hand.
 
-#### SDK
+### SDK
 
 This input module is compatible with the [Leap Motion (Orion/v3+)](https://developer.leapmotion.com/get-started) SDK.
 
-#### Scene 
+### Scene 
 
 The input module scene is named **HoverInputModule-LeapMotion**, located in the `/Assets/Hover/InputModules/LeapMotion/Scenes` folder.
 
-#### Installation
+### Installation
 
 See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
 
@@ -30,7 +30,7 @@ To install this module manually:
  component to the prefab's root object.
 1. Define the `HOVER_INPUT_LEAPMOTION` symbol.
 
-#### Component
+### Component
 [[Images/InputModule-LeapMotion-Component.png|alt=LeapMotion Component]]
 :camera: _The `HoverInputLeapMotion` component_
 
@@ -39,7 +39,7 @@ To install this module manually:
 - The "Use Stabilized Positions" property enables smoother cursor motion, but introduces lag.
 - The "Extend Fingertip Distance" property pushes the cursors outward from the fingertips, in the forward-pointing direction of the finger.
 
-#### Raycast Cursors
+### Raycast Cursors
 [[Images/InputModule-LeapMotion-Raycast.gif|alt=LeapMotion Raycasts]]
 :camera: _All cursors set to "Is Raycast" mode_
 

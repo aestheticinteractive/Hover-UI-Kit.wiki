@@ -4,7 +4,7 @@ Items are interactive elements (like buttons, checkboxes, and sliders) that reac
 
 ## Item Overview
 
-#### Capabilities
+### Capabilities
 
 Items are provide a variety of functionality, and are extremely flexible. You can:
 
@@ -14,7 +14,7 @@ Items are provide a variety of functionality, and are extremely flexible. You ca
 - Position, rotate, arrange, and animate them within any layout.
 - Modify functionality or appearance in the Unity editor and at runtime.
 
-#### Structure
+### Structure
 
 Each item has one main GameObject with several item-specific components attached to it. These components handle the item's functionality -- data, states, events, etc. This functional portion is typically referred to simply as the **item**.
 
@@ -22,7 +22,7 @@ The item's main GameObject has a child GameObject (often a prefab reference), wi
 
 Each item needs a compatible renderer (for example, the renderer provides a "hit area" for item selections). However, the item is not dependent upon any particular structure or graphics within the renderer.
 
-#### Types
+### Types
 
 Each item type provides a different behavior. The item type is also reflected in the visual display provided by a renderer. The following list describes the available item types:
 
@@ -35,7 +35,7 @@ Each item type provides a different behavior. The item type is also reflected in
 |Slider|A "track" that represents a range of values, with a "handle" (a sub-item "Sticky" button) that moves along the track to select a value within the range.|Slider. Contains a track with segments and tick marks, and a handle that shows a slider icon.|
 |Text|A non-selectable item.|Button. Shows no icon.|
 
-#### Transform
+### Transform
 
 Use the item's transform (not the renderer's transform) to move and rotate the item. 
 
@@ -48,17 +48,17 @@ Note: when items are grouped within a [layout](Layouts), the layout will control
 
 The following sections describe the components that are attached to the item's main GameObject.
 
-#### Tree Updater
+### Tree Updater
 
 The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame. This is a general-use component.
 
-#### Item
+### Item
 
 The [`HoverItem`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item.html) component is responsible for selecting the item type, and maintaining the data (as much as possible) after a change to the item type.
 
 This component has an "Item Type" property that can be changed at any time (in the Unity editor or during runtime). The item (and sometimes, its renderer) will automatically update to support the new item type.
 
-#### Item Data (and Events)
+### Item Data (and Events)
 
 Each item type has its own data component, such as [`HoverItemDataCheckbox`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_checkbox.html) and [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html). These components are responsible for maintaining their item's values, and for triggering the item's events.
 
@@ -66,7 +66,7 @@ These components all have the same two properties, "Id" and "Label". Each compon
 
 These components all provide type-specific events, which you can use to trigger actions in your scene. These are in the Unity inspector's "Events" foldout. These components also provide read-only information in the Unity inspector's "Info" foldout.
 
-#### Highlight State
+### Highlight State
 
 The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) progress. 
 
@@ -76,13 +76,13 @@ This component has an "Interaction Settings" property, which is pre-set to the [
 
 This component also provides read-only information in the Unity inspector's "Item Highlight Information" foldout.
 
-#### Selection State
+### Selection State
 
 The [`HoverItemSelectionState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_selection_state.html) component is responsible for calculating the item's selection progress. This progress can only occur while the item has 100% highlight progress, and (unlike the highlight progress) it grows based on time duration.
 
 This component also provides read-only information in the Unity inspector's "Item Selection Information" foldout.
 
-#### Renderer Updater
+### Renderer Updater
 
 The [`HoverItemRendererUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component is responsible for instantiating the item's renderer (via prefab reference), switching between renderers when the item type changes, and updating the renderer with item-related data.
 

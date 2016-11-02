@@ -1,6 +1,6 @@
 On this page, you'll learn how to prepare a scene to use **Hover UI Kit**.
 
-#### Instructions
+### Instructions
 
 [![Scene Setup](Images/GettingStarted-SceneSetup.gif)](Images/GettingStarted-SceneSetup.gif)
 :camera: _Adding the manager prefab and cursor renderers to a scene_
@@ -10,14 +10,14 @@ On this page, you'll learn how to prepare a scene to use **Hover UI Kit**.
 1. Add the `HoverCursorRenderersBuilder` component to _CursorRenderers_.
     1. Click the "Build Cursor Renderers" button.
 
-#### Optional
+### Optional
 
 - Adjust the **HoverKit** prefab's cursor properties (in particular, to disable unwanted cursors).
 - Adjust the `HoverCursorRenderersBuilder` component's properties (before clicking the "Build" button).
 - Double-click _CursorRenderers_ in the Hierarchy to show all of the renderers in the Scene view.
 
 
-#### Details
+### Details
 
 - The [**HoverKit** prefab](HoverKit-Prefab) and its components.
 - The [**Cursors**](Cursors) page describes how cursors work.

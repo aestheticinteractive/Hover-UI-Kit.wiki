@@ -1,6 +1,6 @@
 It is possible to use **Hover UI Kit** without an input module. This is often useful for testing and debugging.
 
-#### Transforms
+### Transforms
 
 [[Images/InputModule-None-Transforms.gif|alt=Cursor Transforms]]
 :camera: _Moving and rotating the cursors via transforms_
@@ -9,7 +9,7 @@ Without an input module installed, you are free to control the cursors manually.
 
 In the animation above, note that the white rings are cursor renderers. These renderers are separate objects that follow the cursor transform; they are not applied directly to (or as a child of) the cursor objects.
 
-#### Debugging Spheres
+### Debugging Spheres
 
 [[Images/InputModule-None-Debugging.gif|alt=Cursor Debugging]]
 :camera: _Enabling the cursor's debugging sphere for easier selection_

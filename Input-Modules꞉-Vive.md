@@ -1,20 +1,20 @@
 This module converts various positions on the Vive controllers into cursors. The module's main component provides properties to configure the local offsets (relative to the controller) that determine the cursor positions.
 
-#### Cursors
+### Cursors
 [[Images/InputModule-Vive-Cursor.gif|alt=Vive Cursors]]
 :camera: _Default cursor positions for the Vive controllers_
 
 This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Interface-Modules꞉-Hovercast) interface.
 
-#### SDK
+### SDK
 
 This input module is compatible with the [SteamVR](https://www.assetstore.unity3d.com/en/#!/content/32647) SDK.
 
-#### Scene 
+### Scene 
 
 The input module scene is named **HoverInputModule-Vive**, located in the `/Assets/Hover/InputModules/Vive/Scenes` folder.
 
-#### Installation
+### Installation
 
 See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
 
@@ -30,7 +30,7 @@ To install this module manually:
  component to the prefab's root object.
 1. Define the `HOVER_INPUT_VIVE` symbol.
 
-#### Input Component
+### Input Component
 [[Images/InputModule-Vive-Component.png|alt=Vive Component]]
 :camera: _The `HoverInputVive` component, with per-cursor properties_
 
@@ -38,7 +38,7 @@ To install this module manually:
 - The "Steam Controllers" and "Look Cursor Transform" properties will be set automatically.
 - The per-cursor properties (like "Left Palm" and "Right Index") are pre-configured with default values.
 
-#### Raycast Cursors
+### Raycast Cursors
 [[Images/InputModule-Vive-Raycast.gif|alt=Vive Raycasts]]
 :camera: _All cursors set to "Is Raycast" mode_
 

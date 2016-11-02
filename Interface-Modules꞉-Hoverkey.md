@@ -9,11 +9,11 @@ The interface is composed of rectangular-shaped [items](Items) and [layouts](Lay
 
 ## Overview
 
-#### Location
+### Location
 
 The "Key" input module is contained in the `/Assets/Hover/InterfaceModules/Key` folder.
 
-#### Installation
+### Installation
 
 Use a "builder" component to generate this interface in your scene:
 
@@ -23,7 +23,7 @@ Use a "builder" component to generate this interface in your scene:
     1. Click the "Build Interface" button.
 1. Modify the properties, if necessary, within the newly-generated components.
 
-#### Reference
+### Reference
 
 See the [Hover.InputModules.Key namespace](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_key.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Key.unity` for an example scene.
 
@@ -32,7 +32,7 @@ See the [Hover.InputModules.Key namespace](http://aestheticinteractive.github.io
 
 ## Tutorials
 
-#### Hide Keyboard Section
+### Hide Keyboard Section
 
 In many scenarios, you may not need a complete keyboard layout. To hide and disable a keyboard section:
 
@@ -40,7 +40,7 @@ In many scenarios, you may not need a complete keyboard layout. To hide and disa
     1. Disable the GameObject. The section will disappear, and will not be included in any interactions or events.
     1. Optional: Delete the GameObject.
 
-#### New Item
+### New Item
 
 Each keyboard section of the Hoverkey interface is contained within a `HoverLayoutRectRow` layout. To add a new item to a keyboard section:
 
@@ -53,7 +53,7 @@ Each keyboard section of the Hoverkey interface is contained within a `HoverLayo
     1. Open the "Events" foldout section.
     1. Add an "On Selected Event" that points to `HoverkeyInterface.HandleItemSelected()`.
 
-#### Keyboard Input
+### Keyboard Input
 
 The items within the keyboard sections all broadcast their selection events to their parent Hoverkey interface. The interface provides event handlers (via the `HoverkeyInterface` component) to listen for these events directly. 
 

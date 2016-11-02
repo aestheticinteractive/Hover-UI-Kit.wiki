@@ -1,6 +1,6 @@
 On this page, you'll learn how to interact with items by manually moving a cursor via its transforms. This is useful for simulating the use of a 3D input device, like the Leap Motion Controller.
 
-#### Instructions
+### Instructions
 
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Images/GettingStarted-PlayScene.gif)
 :camera: _Using cursors to interact with items (in a playing scene)_

@@ -5,11 +5,11 @@ An input module provides support for a particular input device, using device-spe
 
 ## Overview
 
-#### Location
+### Location
 
 All input modules are contained within the `/Assets/Hover/InputModules/` folder.
 
-#### Installation
+### Installation
 
 There are three main steps for installing an input module in your project:
 
@@ -17,13 +17,13 @@ There are three main steps for installing an input module in your project:
 1. Use "multi-scene editing" to load the input module's scene.
 1. Set the input module's "Scripting Define Symbol".
 
-#### Input Device SDKs
+### Input Device SDKs
 
 An input module **will not work** until you install the SDK(s) required for the input device.
 
 Input modules typically depend on assets from a third-party SDK (for example, the "Leap Motion" input module uses a prefab, components, and the API from the Leap Motion SDK). These SDKs are not included within a **Hover UI Kit** release (or within its source repository).
 
-#### Multiple Scenes
+### Multiple Scenes
 
 Each input module includes a scene that contains everything needed to use that particular input device. These scenes follow the naming convention "HoverInputModule-X", where "X" is the input module name.
 
@@ -33,7 +33,7 @@ Input module scenes can be loaded into your scene automatically. To enable this,
 
 _Note: an alternative approach would have been to create a single prefab for each input module. However, this would break any device-specific prefab references (for example, Leap Motion's "head-mounted rig" prefab). The scene-based approach maintains those prefab references, which should make it easier to upgrade to new device SDKs._
 
-#### Define Symbols
+### Define Symbols
 
 An input module **will not work** until its "Scripting Define Symbol" has been defined. Each module scene includes a disabled GameObject (with a name starting with "NOTE:") that provides the symbol name. Symbol names follow the naming convention "HOVER_INPUT_X", where "X" is the input module name (all capital letters).
 
@@ -41,7 +41,7 @@ To set the symbol in Unity, go to Player settings > Other Settings > Scipting De
 
 All device-specific input module code is contained within `#if HOVER_INPUT_X` [preprocessor directives](https://msdn.microsoft.com/en-us/library/4y6tbswk.aspx). That code is _not_ included in compilation until the symbol is defined. This allows code from multiple input modules to be present even when your project does not include the relevant input device SDK.
 
-#### Scene Copies
+### Scene Copies
 
 It is possible to copy or rebuild the contents of an input module scene, then place those contents directly into your scene. This avoids the use of Unity's multi-scene editing feature. However, note that the contents of an input module scene may change over time, and referencing the scene itself (rather than copying its contents) will ensure the content stays up-to-date.
 

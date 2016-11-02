@@ -7,11 +7,11 @@ The Hoverpanel interface provides an rectangular-shaped, hierarchical menu struc
 
 ## Overview
 
-#### Location
+### Location
 
 The "Panel" input module is contained in the `/Assets/Hover/InterfaceModules/Panel` folder.
 
-#### Installation
+### Installation
 
 Use a "builder" component to generate this interface in your scene:
 
@@ -21,7 +21,7 @@ Use a "builder" component to generate this interface in your scene:
     1. Click the "Build Interface" button.
 1. Modify the properties, if necessary, within the newly-generated components.
 
-#### Reference
+### Reference
 
 See the [Hover.InputModules.Panel namespace](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_panel.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Panel.unity` for an example scene.
 
@@ -30,7 +30,7 @@ See the [Hover.InputModules.Panel namespace](http://aestheticinteractive.github.
 
 ## Tutorials
 
-#### Active Row
+### Active Row
 
 The Hoverpanel interface has one active row (of type `HoverLayoutRectRow`) at a time, and switches between rows automatically during navigation events. Before starting a scene, the active row determines which row will be visible when the scene starts. To change the active row:
 
@@ -38,7 +38,7 @@ The Hoverpanel interface has one active row (of type `HoverLayoutRectRow`) at a 
     1. Set the "Active Row" property to the desired `HoverLayoutRectRow` component.
 1. Disable the previously-active row's GameObject to hide it, so that it does not overlap the newly-active row. 
 
-#### New Rows
+### New Rows
 
 The Hoverpanel interface is most useful when there are several rows of items, and the user can navigate between those rows. To add a new row:
 
@@ -47,7 +47,7 @@ The Hoverpanel interface is most useful when there are several rows of items, an
 1. Create items as children of _MyRow_ (see [Getting Started](Getting-Started) for instructions).
     1. Add the `HoverShapeRect` component to each item.
 
-#### Navigation
+### Navigation
 
 Hoverpanel is a hierarchical menu interface, where each level of the hierarchy is a row layout. Typically, an item selection is the trigger for a navigation action. When discussing navigation: a "back" action means moving toward the root row, and a "forward" action means moving deeper into the hierarchy.
 
@@ -66,7 +66,7 @@ The following steps describe how to connect an item's selection event to Hoverpa
 
 By default, the `HoverpanelBuilder` component will create example rows. These rows contain items that are configured for "back" and "forward" navigation.
 
-#### Adjustments
+### Adjustments
 
 The `HoverShapeRect` component (attached to the main _Hoverpanel_ object) has properties that control the interface's size.
 
