@@ -7,7 +7,7 @@
     - [Play Scene](Hover2-Getting-Started꞉-Play-Scene)
 - [Releases and Packages](Hover2-Releases-and-Packages)
 - [Interaction Philosophy](Hover2-Interaction-Philosophy)
-- [HoverManagers Prefab](Hover2-HoverManagers-Prefab)
+- [HoverKit Prefab](Hover2-HoverKit-Prefab)
 - [Items](Hover2-Items)
 - [Cursors](Hover2-Cursors)
 - [Layouts](Hover2-Layouts)

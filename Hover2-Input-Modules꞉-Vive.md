@@ -34,7 +34,7 @@ To install this module manually:
 [[Images/InputModule-Vive-Component.png|alt=Vive Component]]
 :camera: _The `HoverInputVive` component, with per-cursor properties_
 
-- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverManagers prefab](Hover2 HoverManagers Prefab)).
+- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](Hover2 HoverKit Prefab)).
 - The "Steam Controllers" and "Look Cursor Transform" properties will be set automatically.
 - The per-cursor properties (like "Left Palm" and "Right Index") are pre-configured with default values.
 

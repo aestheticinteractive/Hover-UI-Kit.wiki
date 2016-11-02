@@ -43,9 +43,9 @@ When using Leap Motion hands, Hovercast is designed to extend from the palm of t
 
 |Object|Component|Property|Value|
 |:---|:---|:---|:---|
-|_HoverManagers/.../LeftPalm_|`HoverCursorData`|Capability|Transform Only|
-|_HoverManagers/.../RightIndex_|`HoverCursorData`|Capability|Full|
-|_HoverManagers/..._ (all others)|`HoverCursorData`|Capability|None|
+|_HoverKit/.../LeftPalm_|`HoverCursorData`|Capability|Transform Only|
+|_HoverKit/.../RightIndex_|`HoverCursorData`|Capability|Full|
+|_HoverKit/..._ (all others)|`HoverCursorData`|Capability|None|
 |_CursorRenderers/LeftPalm_|Disable entire GameObject|---|---|
 |_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Palm|
 
@@ -58,9 +58,9 @@ When using Vive controllers, Hovercast is designed to extend from the inside edg
 
 |Object|Component|Property|Value|
 |:---|:---|:---|:---|
-|_HoverManagers/.../LeftPinky_|`HoverCursorData`|Capability|Transform Only|
-|_HoverManagers/.../RightMiddle_|`HoverCursorData`|Capability|Full|
-|_HoverManagers/..._ (all others)|`HoverCursorData`|Capability|None|
+|_HoverKit/.../LeftPinky_|`HoverCursorData`|Capability|Transform Only|
+|_HoverKit/.../RightMiddle_|`HoverCursorData`|Capability|Full|
+|_HoverKit/..._ (all others)|`HoverCursorData`|Capability|None|
 |_CursorRenderers/LeftPinky_|Disable entire GameObject|---|---|
 |_Hovercast_|`HoverCursorFollower`|Cursor Type|Left Pinky|
 
@@ -114,7 +114,7 @@ The following steps describe how to make the Hovercast interface follow a differ
     1. Otherwise: set the "Cursor Type" property to use a cursor from the opposite hand.
 1. Find the `HovercastMirrorSwitcher` component (attached to the main _Hovercast_ object).
     1. Select the "Use Mirror Layout" property for right-handed usage; deselect it for left-handed usage.
-1. Find the cursors within the **HoverManagers** prefab.
+1. Find the cursors within the **HoverKit** prefab.
     1. Ensure that the followed cursor is enabled, and set its "Capability" property to "Transform Only".
     1. For one (or more) cursors on the _opposite_ hand as the followed cursor, set the "Capability" property to "Full".
     1. For all other cursors (especially those on on the _same_ hand as the followed cursor), set the "Capability" property to "None".

@@ -28,9 +28,9 @@ This project is designed and implemented by Zach Kinstner ([Twitter](http://twit
 
 ## Features
 
-#### HoverManagers Prefab
+#### HoverKit Prefab
 
-The HoverManagers prefab contains the core components for adding **Hover UI Kit** into a scene. The prefab's properties affect interactions and behavior for the entire scene, and these properties can be adjusted for the needs of each application. [**HoverManagers Prefab>**](Hover2-HoverManagers-Prefab)
+The HoverKit prefab contains the core components for adding **Hover UI Kit** into a scene. The prefab's properties affect interactions and behavior for the entire scene, and these properties can be adjusted for the needs of each application. [**HoverKit Prefab>**](Hover2-HoverKit-Prefab)
 
 #### Items
 

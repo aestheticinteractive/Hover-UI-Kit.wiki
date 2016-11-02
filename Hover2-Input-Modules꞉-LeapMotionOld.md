@@ -34,7 +34,7 @@ To install this module manually:
 [[Images/InputModule-LeapMotionOld-Component.png|alt=LeapMotionOld Component]]
 :camera: _The `HoverInputLeapMotionOld` component_
 
-- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverManagers prefab](Hover2 HoverManagers Prefab)).
+- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](Hover2 HoverKit Prefab)).
 - The "Leap Service Provider" and "Look Cursor Transform" properties will be set automatically.
 - The "Use Stabilized Positions" property enables smoother cursor motion, but introduces lag.
 - The "Extend Fingertip Distance" property pushes the cursors outward from the fingertips, in the forward-pointing direction of the finger.

@@ -1,4 +1,4 @@
-The **HoverManagers** prefab contains components that provide manager, settings, and cursor components that are used to power **Hover UI Kit** within a Unity scene. Placing this prefab into your scene is the first step toward using **Hover UI Kit** in your app or project. 
+The **HoverKit** prefab contains components that provide manager, settings, and cursor components that are used to power **Hover UI Kit** within a Unity scene. Placing this prefab into your scene is the first step toward using **Hover UI Kit** in your app or project. 
 
 The following sections describe the purpose and configurable properties of each component.
 
@@ -7,7 +7,7 @@ The following sections describe the purpose and configurable properties of each 
 
 ## Root Level
 
-This section describes components that are attached at the root level of the prefab (the _HoverManagers_ object).
+This section describes components that are attached at the root level of the prefab (the _HoverKit_ object).
 
 #### Items Manager
 
@@ -36,7 +36,7 @@ The [`HoverItemsRadioManager`](http://aestheticinteractive.github.io/Hover-VR-In
 
 ## Cursor Level
 
-This section describes cursor-related components that are attached below the root level of the prefab (the _HoverManagers/Cursors_ object and its children).
+This section describes cursor-related components that are attached below the root level of the prefab (the _HoverKit/Cursors_ object and its children).
 
 #### Cursor Data Provider
 
@@ -46,11 +46,11 @@ This component provides methods for obtaining cursors by cursor type. It also pr
 
 #### Cursor Objects
 
-Individual cursors are child objects of the _HoverManagers/Cursors_ object, such as:
+Individual cursors are child objects of the _HoverKit/Cursors_ object, such as:
 
-- _HoverManagers/Cursors/LeftHand/LeftIndex_
-- _HoverManagers/Cursors/RightHand/RightThumb_
-- _HoverManagers/Cursors/Look_
+- _HoverKit/Cursors/LeftHand/LeftIndex_
+- _HoverKit/Cursors/RightHand/RightThumb_
+- _HoverKit/Cursors/Look_
 
 For more detailed discussion, please see the [cursor](Hover2-Cursors) documentation.
 

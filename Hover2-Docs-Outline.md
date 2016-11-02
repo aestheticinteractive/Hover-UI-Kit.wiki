@@ -19,7 +19,7 @@
         - [x] slider type
     - [x] move cursors via transform
     - [x] See example scenes
-- [x] HoverManagers prefab
+- [x] HoverKit prefab
 - [x] Items
     - [x] Types
     - [x] Managers
