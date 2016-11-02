@@ -2,7 +2,7 @@
 
 _Hover UI Kit v2.0 is now available to developers as an "alpha" release. It has not yet been tested in production-level applications, and there may be many breaking changes prior to the official v2.0 release. Please [post](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/issues) or [email](mailto:hover@aestheticinteractive.com) bug reports and other feedback!_
 
-Using a **Hover UI Kit** release build is the recommended way to get started. Download the `.unitypackage` files (including any optional modules) provided in the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), then import the package(s) into a Unity project. See details about the available packages below. No additional files from the code repository are needed.
+Using a **Hover UI Kit** release build is the recommended way to get started. Download the `.zip` file provided in the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), which contains several `.unitypackage` files. Import the desired packages into a Unity project (see details about these packages below). No additional files from the code repository are needed.
 
 ## Packages
 
