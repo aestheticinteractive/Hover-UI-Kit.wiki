@@ -1,4 +1,4 @@
-This page links to videos, animations, posts, and articles about the **Hover UI Kit**.
+Videos, animations, posts, and articles about **Hover UI Kit**:
 
 ---
 ### [Hovercast VR Menu: Demo](https://www.youtube.com/watch?v=Phn3Ix-YxPA)
