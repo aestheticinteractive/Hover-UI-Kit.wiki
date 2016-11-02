@@ -7,7 +7,7 @@ Please review the [licensing details](Licensing) for the **Hover UI Kit** projec
 
 ## Download and Import
 
-Download the [latest release build](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit/releases), including any optional modules, then import these packages into your Unity project. See details on the [Releases and Packages](Releases-And-Packages) page (recommended).
+Download the [latest release build](https://github.com/aestheticinteractive/Hover-UI-Kit/releases), including any optional modules, then import these packages into your Unity project. See details on the [Releases and Packages](Releases-And-Packages) page (recommended).
 
 
 

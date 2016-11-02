@@ -27,7 +27,7 @@ Use a "builder" component to generate this interface in your scene:
 
 ### Reference
 
-See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Cast.unity` for an example scene.
+See the [Hover.InputModules.Cast namespace](http://aestheticinteractive.github.io/Hover-UI-Kit/html/namespace_hover_1_1_interface_modules_1_1_cast.html) for technical reference, and `/Assets/HoverExamples/Scenes/InterfaceModules-Cast.unity` for an example scene.
 
 
 

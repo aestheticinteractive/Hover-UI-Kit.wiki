@@ -33,7 +33,7 @@ For Sticky items, the idle feature is useful as a secondary way to deselect the 
 
 For Sticky items that follow the cursor once selected, the idle feature might be the only possible way to deselect the item (and thus, end the cursor-following action). For example, a UI element has a Sticky item on its corner; once selected, it follows the cursor on the X/Y plane to resize the element. In another example, a 3D object has a Sticky item near it; once selected, it follows the cursor in all X/Y/Z directions to move the object. In these scenarios, it may be confusing or impossible for the user to perform the pull-away interaction correctly.
 
-The [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html) and [`HoverItemDataSticky`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_sticky.html) components both have an "Allow Idle Deselection" property. By default, this property is enabled for Slider items, but disabled for Sticky items.
+The [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html) and [`HoverItemDataSticky`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_sticky.html) components both have an "Allow Idle Deselection" property. By default, this property is enabled for Slider items, but disabled for Sticky items.
 
 
 
@@ -44,11 +44,11 @@ The following sections describe the components related to cursors.
 
 ### Cursor Data Provider
 
-The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is documented with the [**HoverKit** prefab](HoverKit-Prefab).
+The [`HoverCursorDataProvider`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data_provider.html) component is documented with the [**HoverKit** prefab](HoverKit-Prefab).
 
 ### Cursor Data
 
-The [`HoverCursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component is responsible for maintaining user-input and interaction information about a cursor. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). Cursor data is exposed to [input modules](Input-Modules) via the [`ICursorDataForInput`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data_for_input.html) interface, and exposed to the rest of the scene via the [`ICursorData`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html) interface.
+The [`HoverCursorData`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_data.html) component is responsible for maintaining user-input and interaction information about a cursor. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). Cursor data is exposed to [input modules](Input-Modules) via the [`ICursorDataForInput`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data_for_input.html) interface, and exposed to the rest of the scene via the [`ICursorData`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html) interface.
 
 This component has properties that affect the cursor's functionality:
 
@@ -63,13 +63,13 @@ This component has other properties that are typically controlled by an [input m
 
 ### Cursor Idle State
 
-The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component is responsible for tracking the cursor position over time, and determining how long it has remained within a particular distance threshold. This information is provided via the [`ICursorData.Data`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html#a0e4c7b50889a548b3d061254f8770b68) property. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). 
+The [`HoverCursorIdleState`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_idle_state.html) component is responsible for tracking the cursor position over time, and determining how long it has remained within a particular distance threshold. This information is provided via the [`ICursorData.Data`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_cursors_1_1_i_cursor_data.html#a0e4c7b50889a548b3d061254f8770b68) property. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components for each [`CursorType`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/namespace_hover_1_1_core_1_1_cursors.html#a2944183e84014f9de94a0ec5729dbf0a). 
 
 This component has an "Interaction Settings" property, which provides the threshold and duration settings, and is pre-set to the settings within the **HoverKit** prefab. It also has a "Drift Strength" property, which determines how rapidly the cursor's average recent position converges with its current position.
 
 ### Interaction Settings
 
-The [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component is responsible for providing interaction-related settings to the rest of the scene. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components with default values. 
+The [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component is responsible for providing interaction-related settings to the rest of the scene. The [**HoverKit** prefab](HoverKit-Prefab) includes one of these components with default values. 
 
 A scene may have multiple `HoverInteractionSettings` components. While it is not recommended (due to its lack of consistency), each item and cursor could potentially use a different settings component.
 
@@ -84,7 +84,7 @@ progress begins ("Min") and ends ("Max").
 
 ### Cursor Follower
 
-The [`HoverCursorFollower`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_follower.html) component is responsible for updating its GameObject's transform and active states based upon the specified cursor. As the name implies, this is useful for making objects (for example, a cursor renderer or a wearable menu interface) follow the cursor as it moves and rotates.
+The [`HoverCursorFollower`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_cursor_follower.html) component is responsible for updating its GameObject's transform and active states based upon the specified cursor. As the name implies, this is useful for making objects (for example, a cursor renderer or a wearable menu interface) follow the cursor as it moves and rotates.
 
 This component has several properties:
 

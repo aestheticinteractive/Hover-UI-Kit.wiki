@@ -15,7 +15,7 @@ In some scenarios, a parent layout can support a child layout of a different sha
 
 ### Shapes
 
-For an item to become a layout element, it must have a "shape" component (for example, [`HoverShapeRect`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_rect_1_1_hover_shape_rect.html) or [`HoverShapeArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_arc_1_1_hover_shape_arc.html)) attached to it. The shape to be attached to the item will typically match the item renderer's shape type. With a "shape" component attached to the item, the layout will include the item (due to the shape's "layoutable" interface) when sizing and positioning its layout elements.
+For an item to become a layout element, it must have a "shape" component (for example, [`HoverShapeRect`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_rect_1_1_hover_shape_rect.html) or [`HoverShapeArc`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_renderers_1_1_shapes_1_1_arc_1_1_hover_shape_arc.html)) attached to it. The shape to be attached to the item will typically match the item renderer's shape type. With a "shape" component attached to the item, the layout will include the item (due to the shape's "layoutable" interface) when sizing and positioning its layout elements.
 
 When creating a new item, a "shape" component is not attached by default. This is because the item itself, by default, is independent from the shape (and size, appearance, etc.) of its item renderer. The item's renderer will always have a "shape" component attached to it.
 
@@ -47,7 +47,7 @@ Rectangular-shaped layouts (which use "Rect" in their component names) always fo
 
 ### Rect Row
 
-The [`HoverLayoutRectRow`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_row.html) component is responsible for creating horizontal or vertical row arrangements. It can contain and arrange any GameObject with a component that implements [`ILayoutableRect`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_rect_1_1_i_layoutable_rect.html). This includes the `HoverLayoutRectRow` component itself, allowing for nested rectangular-shaped layouts.
+The [`HoverLayoutRectRow`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_row.html) component is responsible for creating horizontal or vertical row arrangements. It can contain and arrange any GameObject with a component that implements [`ILayoutableRect`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_rect_1_1_i_layoutable_rect.html). This includes the `HoverLayoutRectRow` component itself, allowing for nested rectangular-shaped layouts.
 
 This component has several properties:
 
@@ -58,7 +58,7 @@ This component has several properties:
 
 ### Rect Padding Settings
 
-The [`HoverLayoutRectPaddingSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_padding_settings.html) class provides padding-related settings for rect-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
+The [`HoverLayoutRectPaddingSettings`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_padding_settings.html) class provides padding-related settings for rect-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
 
 This component has several properties:
 
@@ -70,7 +70,7 @@ This component has several properties:
 
 ### Rect Relative Sizer
 
-The [`HoverLayoutRectRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_relative_sizer.html) component is responsible for adjusting the size and position of an element within a layout.
+The [`HoverLayoutRectRelativeSizer`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_rect_1_1_hover_layout_rect_relative_sizer.html) component is responsible for adjusting the size and position of an element within a layout.
 
 This component has several properties:
 
@@ -92,7 +92,7 @@ Arc-shaped layouts (which use "Arc" in their component names) always form a radi
 
 ### Arc Row
 
-The [`HoverLayoutArcRow`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_row.html) component is responsible for creating radial row arrangements, which divides elements via degrees. Each element in the layout receives a "slice" of the layout's available arc. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcRow` and `HoverLayoutArcStack` components, allowing for nested radial layouts.
+The [`HoverLayoutArcRow`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_row.html) component is responsible for creating radial row arrangements, which divides elements via degrees. Each element in the layout receives a "slice" of the layout's available arc. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcRow` and `HoverLayoutArcStack` components, allowing for nested radial layouts.
 
 This component has several properties:
 
@@ -106,7 +106,7 @@ This component has several properties:
 
 ### Arc Stack
 
-The [`HoverLayoutArcStack`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_stack.html) component is responsible for creating radial stack arrangements, which divides elements via radius. Each element in the layout receives a "slice" of the layout's available thickness. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcStack` and `HoverLayoutArcRow` components, allowing for nested radial layouts.
+The [`HoverLayoutArcStack`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_stack.html) component is responsible for creating radial stack arrangements, which divides elements via radius. Each element in the layout receives a "slice" of the layout's available thickness. This layout can contain and arrange any GameObject with a component that implements [`ILayoutableArc`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/interface_hover_1_1_core_1_1_layouts_1_1_arc_1_1_i_layoutable_arc.html). This includes both `HoverLayoutArcStack` and `HoverLayoutArcRow` components, allowing for nested radial layouts.
 
 This component has several properties:
 
@@ -120,7 +120,7 @@ This component has several properties:
 
 ### Arc Padding Settings
 
-The [`HoverLayoutArcPaddingSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_padding_settings.html) class provides padding-related settings for arc-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
+The [`HoverLayoutArcPaddingSettings`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_padding_settings.html) class provides padding-related settings for arc-shaped layouts. Padding is always applied to the interior of a layout; it never increases the layout's size.
 
 This component has several properties:
 
@@ -132,7 +132,7 @@ This component has several properties:
 
 ### Arc Relative Sizer
 
-The [`HoverLayoutArcRelativeSizer`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_relative_sizer.html) component is responsible for adjusting the thickness, angle, and position of an element within a layout.
+The [`HoverLayoutArcRelativeSizer`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_layouts_1_1_arc_1_1_hover_layout_arc_relative_sizer.html) component is responsible for adjusting the thickness, angle, and position of an element within a layout.
 
 This component has several properties:
 

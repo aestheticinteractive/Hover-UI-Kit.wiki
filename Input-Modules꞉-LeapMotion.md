@@ -26,7 +26,7 @@ See the [Input Modules](Hover2 Input Modules) page for details about loading inp
 To install this module manually:
 
 1. Add the **LMHeadMountedRig** prefab to the scene.
-1. Attach the [`HoverInputLeapMotion`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_input_modules_1_1_leap_motion_1_1_hover_input_leap_motion.html)
+1. Attach the [`HoverInputLeapMotion`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_input_modules_1_1_leap_motion_1_1_hover_input_leap_motion.html)
  component to the prefab's root object.
 1. Define the `HOVER_INPUT_LEAPMOTION` symbol.
 

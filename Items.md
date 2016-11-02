@@ -50,17 +50,17 @@ The following sections describe the components that are attached to the item's m
 
 ### Tree Updater
 
-The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame. This is a general-use component.
+The [`TreeUpdater`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_utils_1_1_tree_updater.html) component is responsible for ensuring that the item and its components update in the correct order during each frame. This is a general-use component.
 
 ### Item
 
-The [`HoverItem`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item.html) component is responsible for selecting the item type, and maintaining the data (as much as possible) after a change to the item type.
+The [`HoverItem`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item.html) component is responsible for selecting the item type, and maintaining the data (as much as possible) after a change to the item type.
 
 This component has an "Item Type" property that can be changed at any time (in the Unity editor or during runtime). The item (and sometimes, its renderer) will automatically update to support the new item type.
 
 ### Item Data (and Events)
 
-Each item type has its own data component, such as [`HoverItemDataCheckbox`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_checkbox.html) and [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html). These components are responsible for maintaining their item's values, and for triggering the item's events.
+Each item type has its own data component, such as [`HoverItemDataCheckbox`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_checkbox.html) and [`HoverItemDataSlider`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_types_1_1_hover_item_data_slider.html). These components are responsible for maintaining their item's values, and for triggering the item's events.
 
 These components all have the same two properties, "Id" and "Label". Each component also has several type-specific properties. For example, the Checkbox item type has a boolean "Checkbox Value" property, while the Slider item type has properties for its numerical range values and number of tick marks.
 
@@ -68,23 +68,23 @@ These components all provide type-specific events, which you can use to trigger 
 
 ### Highlight State
 
-The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) progress. 
+The [`HoverItemHighlightState`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_highlight_state.html) component is responsible for finding the distances between the item and each cursor, and converting those distances into a highlight (or proximity) progress. 
 
 The item-to-cursor distances are calculated by determining the nearest point, compared to each cursor, that falls within the item's "hit area". Because the renderer controls the item's size and shape, the renderer (via the "ProximityProvider" property) is responsible for calculating the nearest point.
 
-This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverKit** prefab](HoverKit-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
+This component has an "Interaction Settings" property, which is pre-set to the [`HoverInteractionSettings`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_cursors_1_1_hover_interaction_settings.html) component within the [**HoverKit** prefab](HoverKit-Prefab). You may set this property to give an item different interaction-related settings (for example, the proximity distance thresholds).
 
 This component also provides read-only information in the Unity inspector's "Item Highlight Information" foldout.
 
 ### Selection State
 
-The [`HoverItemSelectionState`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_selection_state.html) component is responsible for calculating the item's selection progress. This progress can only occur while the item has 100% highlight progress, and (unlike the highlight progress) it grows based on time duration.
+The [`HoverItemSelectionState`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_managers_1_1_hover_item_selection_state.html) component is responsible for calculating the item's selection progress. This progress can only occur while the item has 100% highlight progress, and (unlike the highlight progress) it grows based on time duration.
 
 This component also provides read-only information in the Unity inspector's "Item Selection Information" foldout.
 
 ### Renderer Updater
 
-The [`HoverItemRendererUpdater`](http://aestheticinteractive.github.io/Hover-VR-Interface-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component is responsible for instantiating the item's renderer (via prefab reference), switching between renderers when the item type changes, and updating the renderer with item-related data.
+The [`HoverItemRendererUpdater`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_core_1_1_items_1_1_hover_item_renderer_updater.html) component is responsible for instantiating the item's renderer (via prefab reference), switching between renderers when the item type changes, and updating the renderer with item-related data.
 
 This component has "Button Renderer Prefab" and "Slider Renderer Prefab" properties, which are pre-set with references to the default renderer prefabs. There are two separate renderer types here because the requirements for a "button" renderer and a "slider" renderer are very different. You can set these properties to use different prefab references. Note that the renderer prefabs also determine the item's shape (for example, there are "Rect" and "Arc" variants of all default renderer prefabs).
 

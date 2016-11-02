@@ -1,6 +1,6 @@
 ![Hovercast Slider Animation](http://www.aestheticinteractive.com/clients/hovercast/Hovercast-Slider.gif)
 
-**[Hover UI Kit](https://github.com/aestheticinteractive/Hover-VR-Interface-Kit)** helps developers make better, more complete virtual reality experiences. We also want users to discover these projects, so this page showcases apps, games, and demos that feature **Hover UI Kit** interfaces.
+**[Hover UI Kit](https://github.com/aestheticinteractive/Hover-UI-Kit)** helps developers make better, more complete virtual reality experiences. We also want users to discover these projects, so this page showcases apps, games, and demos that feature **Hover UI Kit** interfaces.
 
 **Want to see your project in this list?** Please **[contact the developer](mailto:hover@aestheticinteractive.com)** with details!
 
