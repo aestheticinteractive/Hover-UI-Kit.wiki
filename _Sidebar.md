@@ -7,6 +7,7 @@
     - [Checkbox Item](Getting-Started꞉-Checkbox-Item)
     - [Slider Item](Getting-Started꞉-Slider-Item)
     - [Play Scene](Getting-Started꞉-Play-Scene)
+    - [Customize Items](Getting-Started꞉-Customize-Items)
 - [Releases and Packages](Releases-and-Packages)
 - [GPLv3 Licensing](Licensing)
 
