@@ -2,7 +2,7 @@ On this page, you'll learn how to customize an item renderer by changing its mat
 
 ### Instructions
 
-[![Play Scene](Images/GettingStarted-Customize-ItemMaterial.gif)](Images/GettingStarted-Customize-ItemMaterial.gif)
+[![Customize Item Material](Images/GettingStarted-Customize-ItemMaterial.gif)](Images/GettingStarted-Customize-ItemMaterial.gif)
 :camera: _Setting new item renderer materials and testing them in the editor_
 
 1. Complete the [**Scene Setup**](Getting-Started꞉-Scene-Setup) step.
