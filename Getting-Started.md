@@ -31,3 +31,7 @@ Click the following links to view step-by-step instructions for getting started.
 ### [Play Scene](Getting-Started꞉-Play-Scene)
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Getting-Started꞉-Play-Scene)
 :camera: _Using cursors to interact with items (in a playing scene)_
+
+### [Customize Items](Getting-Started꞉-Customize-Items)
+[![Customize Items](Images/GettingStarted-Customize-ItemMaterial.gif)](Getting-Started꞉-Customize-Items)
+:camera: _Setting new item renderer materials and testing them in the editor_
