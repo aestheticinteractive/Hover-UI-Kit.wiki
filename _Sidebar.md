@@ -8,6 +8,7 @@
     - [Slider Item](Getting-Started꞉-Slider-Item)
     - [Play Scene](Getting-Started꞉-Play-Scene)
     - [Customize Items](Getting-Started꞉-Customize-Items)
+    - [Item Layouts](Getting-Started꞉-Item-Layouts)
 - [Releases and Packages](Releases-and-Packages)
 - [GPLv3 Licensing](Licensing)
 
