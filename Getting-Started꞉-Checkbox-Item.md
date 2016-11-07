@@ -1,5 +1,7 @@
 On this page, you'll learn how to create a checkbox item and its renderer.
 
+Please note that there are [other item types](https://github.com/aestheticinteractive/Hover-UI-Kit/wiki/Items#types) available, such as selector and radio-button items. These instructions create a checkbox item, but different item types can be created by choosing a different option during the "Item Type" step.
+
 ### Instructions
 
 [![Checkbox Item](Images/GettingStarted-CheckboxItem.gif)](Images/GettingStarted-CheckboxItem.gif)
@@ -8,7 +10,7 @@ On this page, you'll learn how to create a checkbox item and its renderer.
 1. Complete the [**Scene Setup**](Getting-Started꞉-Scene-Setup) steps.
 1. Create an empty GameObject named _CheckboxItem_.
 1. Add the `HoverItemBuilder` component to _CheckboxItem_.
-    1. Change the "Item Type" property to "Checkbox".
+    1. Change the "Item Type" property to "Checkbox". Note the other item types in this drop-down list.
     1. Click the "Build Item and Renderer" button.
 1. Find the `HoverItemDataCheckbox` component that on _CheckboxItem_.
     1. Change the "Label" property to "Item A".
