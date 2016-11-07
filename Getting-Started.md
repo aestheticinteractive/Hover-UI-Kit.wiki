@@ -48,3 +48,7 @@ Click the following links to view step-by-step instructions for getting started.
 ### [Customize Items](Getting-Started꞉-Customize-Items)
 [![Customize Items](Images/GettingStarted-Customize-ItemMaterial.gif)](Getting-Started꞉-Customize-Items)
 :camera: _Setting new item renderer materials and testing them in the editor_
+
+### [Item Layouts](Getting-Started꞉-Item-Layouts)
+[![Item "Rect" Layout](Images/GettingStarted-ItemLayout-Rect.gif)](Getting-Started꞉-Item-Layouts)
+:camera: _Arranging items manually, within a row layout, and within a nested column layout_
