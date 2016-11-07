@@ -12,6 +12,19 @@ Download the [latest release build](https://github.com/aestheticinteractive/Hove
 
 
 
+## Core Concepts
+
+**Hover UI Kit** uses 3D [cursors](Cursors) to interact with button and slider [items](Items). Cursors typically attach to 3D points provided by [3D input devices](Input-Modules). Items react to cursors based on the distance between them, and item selection events occur when the cursor stays near to an item for a short period of time. 
+
+There are various item types available, such as selectors, checkboxes, radio buttons, and sliders. All item types share common rules and behaviors. Of course, each type differs from the others in some way, including the data that the item maintains and the events that it exposes.
+
+Items can be created individually or as part of a larger [interface system](Interface-Modules) (like the "Hovercast" hand menu). The item's events, behaviors, and [customizable visuals](Renderers) remain the same, regardless of the structures that contain them. 
+
+Items can be placed anywhere in a scene, either in global space or attached to the coordinate space of some other (potentially-moving) object. Items can be positioned individually, or can be arranged automatically within a [layout](Layouts).
+
+
+
+
 ## Quick Start
 
 Click the following links to view step-by-step instructions for getting started. Each page uses an animation to visually demonstrate the performance (and result) of these instructions.
