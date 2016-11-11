@@ -1,4 +1,4 @@
-[[Images/HoverUiKit-Logo-276px-4f.gif|alt=Hover UI Kit]]
+[[Images/HoverUiKit-LogoWide-700px-4f.gif|alt=Hover UI Kit]]
 
 Virtual reality (VR) or augmented reality (AR) applications must provide ways for users to interact -- to select items, to move them, to modify them, to trigger actions, to control their virtual world. The user experience (UX) can become increasingly complex as new features are introduced, leading to a long list of application-specific interactions that can conflict with each other and can be difficult for users to learn. 
 
