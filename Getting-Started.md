@@ -1,3 +1,16 @@
+## Core Concepts
+
+**Hover UI Kit** uses 3D [cursors](Cursors) to interact with button and slider [items](Items). Cursors typically attach to 3D points provided by [3D input devices](Input-Modules). Items react to cursors based on the distance between them, and item selection events occur when the cursor stays near to an item for a short period of time. 
+
+There are various item types available, such as selectors, checkboxes, radio buttons, and sliders. All item types share common rules and behaviors. Of course, each type differs from the others in some way, including the data that the item maintains and the events that it exposes.
+
+Items can be created individually or as part of a larger [interface system](Interface-Modules) (like the "Hovercast" hand menu). The item's events, behaviors, and [customizable visuals](Renderers) remain the same, regardless of the structures that contain them. 
+
+Items can be placed anywhere in a scene, either in global space or attached to the coordinate space of some other (potentially-moving) object. Items can be positioned individually, or can be arranged automatically within a [layout](Layouts).
+
+
+
+
 ## Licensing
 
 Please review the [licensing details](Licensing) for the **Hover UI Kit** project. There are some scenarios where usage is free, some where usage requires permission, and others which require a formal/paid licensing agreement. In any case, don't hesitate to [email the developer](mailto:hover@aestheticinteractive.com) about project and usage ideas!
@@ -8,19 +21,6 @@ Please review the [licensing details](Licensing) for the **Hover UI Kit** projec
 ## Download and Import
 
 Download the [latest release build](https://github.com/aestheticinteractive/Hover-UI-Kit/releases), including any optional modules, then import these packages into your Unity project. See details on the [Releases and Packages](Releases-And-Packages) page (recommended).
-
-
-
-
-## Core Concepts
-
-**Hover UI Kit** uses 3D [cursors](Cursors) to interact with button and slider [items](Items). Cursors typically attach to 3D points provided by [3D input devices](Input-Modules). Items react to cursors based on the distance between them, and item selection events occur when the cursor stays near to an item for a short period of time. 
-
-There are various item types available, such as selectors, checkboxes, radio buttons, and sliders. All item types share common rules and behaviors. Of course, each type differs from the others in some way, including the data that the item maintains and the events that it exposes.
-
-Items can be created individually or as part of a larger [interface system](Interface-Modules) (like the "Hovercast" hand menu). The item's events, behaviors, and [customizable visuals](Renderers) remain the same, regardless of the structures that contain them. 
-
-Items can be placed anywhere in a scene, either in global space or attached to the coordinate space of some other (potentially-moving) object. Items can be positioned individually, or can be arranged automatically within a [layout](Layouts).
 
 
 
