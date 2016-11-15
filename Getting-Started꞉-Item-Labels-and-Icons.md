@@ -13,3 +13,10 @@ On this page, you'll learn how to customize the default item renderer's labels a
 1. Find the `RawImage` component of the renderer's _IconOuter_ or _IconInner_ objects.
     1. Set "Color" to control the color of the icon.
     1. Set the "Material" to change the icon graphic. For the default item renderer, the material's texture must follow the conventions of the [`StandardIconsTexture`](https://github.com/aestheticinteractive/Hover-UI-Kit/blob/master/Unity/Assets/Hover/Core/Resources/Textures/StandardIconsTexture.png) texture.
+
+
+
+
+### Related Assets
+
+This tutorial uses the [`GettingStarted-Customize-ItemCanvas`](https://github.com/aestheticinteractive/Hover-UI-Kit/tree/master/Unity/Assets/HoverDemos/Examples/Scenes) scene, from the "HoverDemos" folder. In the animation, the `ScanlineIconsMaterial` uses the [`ScanlineIconsTexture`](https://github.com/aestheticinteractive/Hover-UI-Kit/blob/master/Unity/Assets/HoverDemos/Examples/Textures/ScanlineIconsTexture.png) texture.
