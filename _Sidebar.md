@@ -9,6 +9,7 @@
     - [Play Scene](Getting-Started꞉-Play-Scene)
     - [Customize Items](Getting-Started꞉-Customize-Items)
     - [Item Labels and Icons](Getting-Started꞉-Item-Labels-and-Icons)
+    - [Item Canvas](Getting-Started꞉-Item-Canvas)
     - [Item Layouts](Getting-Started꞉-Item-Layouts)
 - [Releases and Packages](Releases-and-Packages)
 - [GPLv3 Licensing](Licensing)
