@@ -53,6 +53,10 @@ Click the following links to view step-by-step instructions for getting started.
 [![Item Labels and Icons](Images/GettingStarted-Customize-ItemLabelsAndIcons.gif)](Getting-Started꞉-Item-Labels-and-Icons)
 :camera: _Modifying the default item renderer's labels and icons_
 
+### [Item Canvas](Getting-Started꞉-Item-Canvas)
+[![Item Canvas](Images/GettingStarted-Customize-ItemCanvas.gif)](Getting-Started꞉-Item-Canvas)
+:camera: _Modifying the default item renderer's canvas elements_
+
 ### [Item Layouts](Getting-Started꞉-Item-Layouts)
 [![Item "Rect" Layout](Images/GettingStarted-ItemLayout-Rect.gif)](Getting-Started꞉-Item-Layouts)
 :camera: _Arranging items manually, within a row layout, and within a nested column layout_
