@@ -49,6 +49,10 @@ Click the following links to view step-by-step instructions for getting started.
 [![Customize Items](Images/GettingStarted-Customize-ItemMaterial.gif)](Getting-Started꞉-Customize-Items)
 :camera: _Setting new item renderer materials and testing them in the editor_
 
+### [Item Labels and Icons](Getting-Started꞉-Item-Labels-and-Icons)
+[![Item Labels and Icons](Images/GettingStarted-Customize-ItemLabelsAndIcons.gif)](Getting-Started꞉-Item-Labels-and-Icons)
+:camera: _Modifying the default item renderer's labels and icons_
+
 ### [Item Layouts](Getting-Started꞉-Item-Layouts)
 [![Item "Rect" Layout](Images/GettingStarted-ItemLayout-Rect.gif)](Getting-Started꞉-Item-Layouts)
 :camera: _Arranging items manually, within a row layout, and within a nested column layout_
