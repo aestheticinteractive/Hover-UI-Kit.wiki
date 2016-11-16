@@ -28,3 +28,6 @@ This tutorial shows one specific way to accomplish this, by assembling and addin
 1. Play the scene.
     1. Drag an active cursor near to the item.
     1. Notice the scale of the overall icon changing, based upon the item's highlight and selection progress.
+1. Review the code of the [`ScaleViaIndicator`](../blob/master/Unity/Assets/Hover/Core/Scripts/Renderers/Helpers/ScaleViaIndicator.cs) component. 
+    1. Notice its simplicity, using the indicator values to interpolate between scales.
+    1. Consider ways you could expand on this to perform more complex animations.
