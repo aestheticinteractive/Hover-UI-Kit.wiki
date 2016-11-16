@@ -7,10 +7,11 @@
     - [Checkbox Item](Getting-Started꞉-Checkbox-Item)
     - [Slider Item](Getting-Started꞉-Slider-Item)
     - [Play Scene](Getting-Started꞉-Play-Scene)
+    - [Item Layouts](Getting-Started꞉-Item-Layouts)
     - [Customize Items](Getting-Started꞉-Customize-Items)
     - [Item Labels and Icons](Getting-Started꞉-Item-Labels-and-Icons)
-    - [Item Canvas](Getting-Started꞉-Item-Canvas)
-    - [Item Layouts](Getting-Started꞉-Item-Layouts)
+    - [Item Canvas](Getting-Started꞉-Item-Canvas)Animated-3D-Icons
+    - [Animated 3D Icons](Getting-Started꞉-Animated-3D-Icons)
 - [Releases and Packages](Releases-and-Packages)
 - [GPLv3 Licensing](Licensing)
 
