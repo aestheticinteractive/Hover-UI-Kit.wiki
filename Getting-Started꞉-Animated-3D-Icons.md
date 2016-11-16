@@ -54,3 +54,7 @@ This tutorial shows one specific way to accomplish this, by assembling and addin
 1. Review the code of the [`ColorViaIndicator`](../blob/master/Unity/Assets/Hover/Core/Scripts/Renderers/Helpers/ColorViaIndicator.cs) and [`ShowViaItemBoolValue`](../blob/master/Unity/Assets/Hover/Core/Scripts/Renderers/Helpers/ShowViaItemBoolValue.cs) components.
     1. Notice its simplicity of the code in these components.
     1. Consider ways you could expand on this to perform more complex animations.
+
+### Related Assets
+
+This tutorial uses the [`GettingStarted-Customize-ItemIcon3D`](https://github.com/aestheticinteractive/Hover-UI-Kit/tree/master/Unity/Assets/HoverDemos/Examples/Scenes) scene, from the "HoverDemos" folder. The sections above include links for the components used in this tutorial.
