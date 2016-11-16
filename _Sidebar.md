@@ -10,7 +10,7 @@
     - [Item Layouts](Getting-Started꞉-Item-Layouts)
     - [Customize Items](Getting-Started꞉-Customize-Items)
     - [Item Labels and Icons](Getting-Started꞉-Item-Labels-and-Icons)
-    - [Item Canvas](Getting-Started꞉-Item-Canvas)Animated-3D-Icons
+    - [Item Canvas](Getting-Started꞉-Item-Canvas)
     - [Animated 3D Icons](Getting-Started꞉-Animated-3D-Icons)
 - [Releases and Packages](Releases-and-Packages)
 - [GPLv3 Licensing](Licensing)
