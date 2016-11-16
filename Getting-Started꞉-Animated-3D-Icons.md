@@ -14,3 +14,15 @@ On this page, you'll learn how to create custom, animated, three-dimensional ico
 1. Select the _CustomIcon_ object.
     1. Rotate the object, making it face straight forward (negate the item's rotation).
     1. Position the object, making it float above the item's flat plane.
+
+### Instructions: Animate Entire Icon
+
+[![Animate Entire Icon](Images/GettingStarted-Customize-Icon3D-AnimA.gif)](Images/GettingStarted-Customize-Icon3D-AnimA.gif)
+:camera: _Adding component to dynamically animate the entire icon_
+
+1. Add the `ScaleViaIndicator` component to the _CustomIcon_ object.
+    1. Set the scale-related properties to control the scale at start, at maximum highlight progress, and at maximum selection progress.
+    1. The scale will dynamically update based upon highlight and selection progress values, which are provided by the object set in the "Indicator" property.
+1. Play the scene.
+    1. Drag an active cursor near to the item.
+    1. Notice the scale of the overall icon changing, based upon the item's highlight and selection progress.
