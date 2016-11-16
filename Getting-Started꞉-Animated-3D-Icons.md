@@ -1,0 +1,16 @@
+On this page, you'll learn how to create custom, animated, three-dimensional icons. This tutorial shows one specific way to accomplish this, by assembling and adding components to simple "Cube" primitives. Of course, there are unlimited possibilities here -- using detailed 3D models, with complex animation paths, reacting to different values or events, and so on.
+
+### Instructions: Build Geometry
+
+[![Build Geometry](Images/GettingStarted-Customize-Icon3D-Geometry.gif)](Images/GettingStarted-Customize-Icon3D-Geometry.gif)
+:camera: _Building, sizing, and positioning the custom icon's geometry_
+
+1. Complete the [**Scene Setup**](Getting-Started꞉-Scene-Setup) step.
+1. Add a checkbox item to your scene. See the [**Checkbox Item**](Getting-Started꞉-Checkbox-Item) instructions for assistance.
+1. Create an empty GameObject named _CustomIcon_ as a child of the item renderer object.
+    1. Add five "Cube" primitives, named _Top_, _Bottom_, _Left_, _Right_, and _Center_.
+    1. Apply an appropriate size and position to each of the five cubes.
+1. Rotate the item object, making it face mostly upwards.
+1. Select the _CustomIcon_ object.
+    1. Rotate the object, making it face straight forward (negate the item's rotation).
+    1. Position the object, making it float above the item's flat plane.
