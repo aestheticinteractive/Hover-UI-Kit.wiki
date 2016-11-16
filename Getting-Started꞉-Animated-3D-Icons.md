@@ -1,6 +1,8 @@
-On this page, you'll learn how to create custom, animated, three-dimensional icons. This tutorial shows one specific way to accomplish this, by assembling and adding components to simple "Cube" primitives. Of course, there are unlimited possibilities here -- using detailed 3D models, with complex animation paths, reacting to different values or events, and so on.
+On this page, you'll learn how to create custom, animated, three-dimensional icons.
 
-### Instructions: Build Geometry
+This tutorial shows one specific way to accomplish this, by assembling and adding components to simple "Cube" primitives. Of course, there are unlimited possibilities here -- using detailed 3D models, with complex animation paths, reacting to different values or events, and so on.
+
+### Instructions, Part 1: Build Geometry
 
 [![Build Geometry](Images/GettingStarted-Customize-Icon3D-Geometry.gif)](Images/GettingStarted-Customize-Icon3D-Geometry.gif)
 :camera: _Building, sizing, and positioning the custom icon's geometry_
@@ -15,7 +17,7 @@ On this page, you'll learn how to create custom, animated, three-dimensional ico
     1. Rotate the object, making it face straight forward (negate the item's rotation).
     1. Position the object, making it float above the item's flat plane.
 
-### Instructions: Animate Entire Icon
+### Instructions, Part 2: Animate Entire Icon
 
 [![Animate Entire Icon](Images/GettingStarted-Customize-Icon3D-AnimA.gif)](Images/GettingStarted-Customize-Icon3D-AnimA.gif)
 :camera: _Adding component to dynamically animate the entire icon_
