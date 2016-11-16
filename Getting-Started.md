@@ -45,6 +45,10 @@ Click the following links to view step-by-step instructions for getting started.
 [![Play Scene](Images/GettingStarted-PlayScene.gif)](Getting-Started꞉-Play-Scene)
 :camera: _Using cursors to interact with items (in a playing scene)_
 
+### [Item Layouts](Getting-Started꞉-Item-Layouts)
+[![Item "Rect" Layout](Images/GettingStarted-ItemLayout-Rect.gif)](Getting-Started꞉-Item-Layouts)
+:camera: _Arranging items manually, within a row layout, and within a nested column layout_
+
 ### [Customize Items](Getting-Started꞉-Customize-Items)
 [![Customize Items](Images/GettingStarted-Customize-ItemMaterial.gif)](Getting-Started꞉-Customize-Items)
 :camera: _Setting new item renderer materials and testing them in the editor_
@@ -57,6 +61,6 @@ Click the following links to view step-by-step instructions for getting started.
 [![Item Canvas](Images/GettingStarted-Customize-ItemCanvas.gif)](Getting-Started꞉-Item-Canvas)
 :camera: _Modifying the default item renderer's canvas elements_
 
-### [Item Layouts](Getting-Started꞉-Item-Layouts)
-[![Item "Rect" Layout](Images/GettingStarted-ItemLayout-Rect.gif)](Getting-Started꞉-Item-Layouts)
-:camera: _Arranging items manually, within a row layout, and within a nested column layout_
+### [Animated 3D Icons](Getting-Started꞉-Animated-3D-Icons)
+[![Animate Icon Elements](Images/GettingStarted-Customize-Icon3D-AnimB.gif)](Getting-Started꞉-Animated-3D-Icons)
+:camera: _Adding components to dynamically animate a 3D icon_
