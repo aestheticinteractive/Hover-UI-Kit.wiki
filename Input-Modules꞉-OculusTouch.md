@@ -1,4 +1,4 @@
-### The "Oculus Touch" input module will be included in the _next_ Hover UI Kit release. If you need it immediately, it is currently present in the `master` branch. See [issue #52](../issues/52) for the latest status.
+### [2016-12-16] The "Oculus Touch" input module will be included in the _next_ Hover UI Kit release. If you need it immediately, it is currently present in the `master` branch. See [issue #52](../issues/52) for the latest status.
 
 ---
 
