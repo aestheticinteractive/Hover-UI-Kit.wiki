@@ -30,6 +30,7 @@
     - [LeapMotion](Input-Modules꞉-LeapMotion)
     - [LeapMotionOld](Input-Modules꞉-LeapMotionOld)
     - [Vive](Input-Modules꞉-Vive)
+    - [OculusTouch](Input-Modules꞉-OculusTouch)
 - [Interface Modules](Interface-Modules)
     - [Cast](Interface-Modules꞉-Cast) (Hovercast)
     - [Key](Interface-Modules꞉-Key) (Hoverkey)
