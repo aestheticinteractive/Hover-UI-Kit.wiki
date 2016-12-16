@@ -16,7 +16,7 @@ The input module scene is named **HoverInputModule-LeapMotion**, located in the 
 
 ### Installation
 
-See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
+See the [Input Modules](Input-Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
 
 1. Attach the `HoverSceneLoader` component to an object.
     1. For the "Scene Folder Path" and "Scene Name" properties, replace the "NAME" placeholder text with "LeapMotion".
@@ -34,7 +34,7 @@ To install this module manually:
 [[Images/InputModule-LeapMotion-Component.png|alt=LeapMotion Component]]
 :camera: _The `HoverInputLeapMotion` component_
 
-- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](Hover2 HoverKit Prefab)).
+- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](HoverKit-Prefab)).
 - The "Leap Service Provider" and "Look Cursor Transform" properties will be set automatically.
 - The "Use Stabilized Positions" property enables smoother cursor motion, but introduces lag.
 - The "Extend Fingertip Distance" property pushes the cursors outward from the fingertips, in the forward-pointing direction of the finger.

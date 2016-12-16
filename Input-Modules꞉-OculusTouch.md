@@ -8,7 +8,7 @@ This module converts various positions on the Oculus Touch controllers into curs
 [[Images/InputModule-OculusTouch-Cursor.gif|alt=Oculus Touch Cursors]]
 :camera: _Default cursor positions for the Oculus Touch controllers_
 
-This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Interface-Modules꞉-Hovercast) interface. This includes the use of a "push thumbstick to the outer edge" gesture for engaging the Hovercast "back" button.
+This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Interface-Modules꞉-Cast) interface. This includes the use of a "push thumbstick to the outer edge" gesture for engaging the Hovercast "back" button.
 
 ### SDK
 
@@ -20,7 +20,7 @@ The input module scene is named **HoverInputModule-OculusTouch**, located in the
 
 ### Installation
 
-See the [Input Modules](Hover2 Input Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
+See the [Input Modules](Input-Modules) page for details about loading input module scenes and defining symbols. To install this input module via its pre-built scene:
 
 1. Attach the `HoverSceneLoader` component to an object.
     1. For the "Scene Folder Path" and "Scene Name" properties, replace the "NAME" placeholder text with "OculusTouch".
@@ -39,7 +39,7 @@ To install this module manually:
 [[Images/InputModule-OculusTouch-Component.png|alt=Oculus Touch Component]]
 :camera: _The `HoverInputOculusTouch` component, with per-cursor properties_
 
-- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](Hover2 HoverKit Prefab)).
+- The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](HoverKit-Prefab)).
 - The "Avatar" and "Look Cursor Transform" properties will be set automatically.
 - The per-cursor property groups (like "Left Palm" or "Right Index") are pre-configured with default values.
 
