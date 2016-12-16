@@ -5,7 +5,7 @@
 This module converts various positions on the Oculus Touch controllers into cursors. The module's main component provides several per-cursor properties to configure positional offsets, the ability to follow "avatar" (OvrAvatar) transforms, and options for trigger/size input sources.
 
 ### Cursors
-[[Images/InputModule-X-Cursor.gif|alt=Oculus Touch Cursors]]
+[[Images/InputModule-OculusTouch-Cursor.gif|alt=Oculus Touch Cursors]]
 :camera: _Default cursor positions for the Oculus Touch controllers_
 
 This animation shows all the available cursors enabled simultaneously. A more common usage would be to enable only one or two cursors per controller. The "Pinky" cursors, which are placed on the "inside edge" of both controllers, are pre-configured for use with the [Hovercast](Interface-Modules꞉-Hovercast) interface. This includes the use of a "push thumbstick to the outer edge" gesture for engaging the Hovercast "back" button.
@@ -36,7 +36,7 @@ To install this module manually:
 1. Define the `HOVER_INPUT_OCULUSTOUCH` symbol.
 
 ### Input Component
-[[Images/InputModule-X-Component.png|alt=Oculus Touch Component]]
+[[Images/InputModule-OculusTouch-Component.png|alt=Oculus Touch Component]]
 :camera: _The `HoverInputOculusTouch` component, with per-cursor properties_
 
 - The "Cursor Data Provider" property will automatically attempt to find the `HoverCursorDataProvider` component (in the [HoverKit prefab](Hover2 HoverKit Prefab)).
@@ -73,7 +73,7 @@ The two "Input" properties allow the following selections:
 |*Thumbstick Right*|Uses the thumbstick's linear value from center to right.|
 
 ### Raycast Cursors
-[[Images/InputModule-X-Raycast.gif|alt=Oculus Touch Raycasts]]
+[[Images/InputModule-OculusTouch-Raycast.gif|alt=Oculus Touch Raycasts]]
 :camera: _All cursors set to "Is Raycast" mode_
 
 This animation shows all the available cursors projecting raycast lines. Typically, a scene the requires raycast functionality would enable only one cursor per controller.
