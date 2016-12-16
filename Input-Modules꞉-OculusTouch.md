@@ -14,6 +14,8 @@ This animation shows all the available cursors enabled simultaneously. A more co
 
 This input module is compatible with [Oculus Utilities for Unity 5](https://developer3.oculus.com/downloads/game-engines/1.10.0/Oculus_Utilities_for_Unity_5), and includes optional support for the [Oculus "Avatar" SDK](https://developer3.oculus.com/downloads/pc/1.10.1/Oculus_Avatar_SDK).
 
+**Important note:** The default "Avatar" hand and controller materials always render on top of transparent Hover UI items. This can be resolved by making a simple shader file change, and then applying a non-transparent material to the hand models. See [these detailed instructions](../issues/52#issuecomment-267657591).
+
 ### Scene 
 
 The input module scene is named **HoverInputModule-OculusTouch**, located in the `/Assets/Hover/InputModules/OculusTouch/Scenes` folder.
