@@ -27,6 +27,7 @@
 
 - [Input Modules](Input-Modules)
     - [None](Input-Modules꞉-None)
+    - [Follow](Input-Modules꞉-Follow)
     - [LeapMotion](Input-Modules꞉-LeapMotion)
     - [LeapMotionOld](Input-Modules꞉-LeapMotionOld)
     - [Vive](Input-Modules꞉-Vive)
