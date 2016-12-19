@@ -53,7 +53,8 @@ It is possible to copy or rebuild the contents of an input module scene, then pl
 
 |Name/Link|Description|
 |:---|:---|
-|**[None](Input-Modules꞉-None)**|Allows cursors to be controlled via their transforms.|
+|**[None](Input-Modules꞉-None)**|Allows cursors to be controlled via their own transforms.|
+|**[Follow](Input-Modules꞉-Follows)**|Allows cursors to be controlled via external transforms.|
 |**[LeapMotion](Input-Modules꞉-LeapMotion)**|Converts fingertips and palms into cursors (Orion/v3+).|
 |**[LeapMotionOld](Input-Modules꞉-LeapMotionOld)**|Converts fingertips and palms into cursors (v2).|
 |**[Vive](Input-Modules꞉-Vive)**|Converts various positions on the Vive controllers into cursors.|
