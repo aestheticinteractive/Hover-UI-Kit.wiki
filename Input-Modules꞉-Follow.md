@@ -1,7 +1,3 @@
-### [2016-12-19] The "Follow" input module will be included in the _next_ Hover UI Kit release. If you need it immediately, it is currently present in the `master` branch. See [issue #53](../issues/53) for the latest status.
-
----
-
 This module converts Unity transforms to cursors. This is typically used to map the "Look" cursor (with "Is Raycast" enabled) to the position and orientation of a VR/AR headset. This enables "look at" (or "gaze") selections, which are especially useful for **mobile VR**, where a 3D input device may not be available.
 
 ### Cursors
