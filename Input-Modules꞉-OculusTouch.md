@@ -29,7 +29,7 @@ To install this module manually:
 
 1. Add the **OVRCameraRig** prefab to the scene.
 1. Add the **LocalAvatar** prefab to your scene (optional).
-1. Attach the [`HoverInputOculusTouch`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_input_modules_1_1_oculustouch_1_1_hover_input_oculustouch.html)
+1. Attach the [`HoverInputOculusTouch`](http://aestheticinteractive.github.io/Hover-UI-Kit/html/class_hover_1_1_input_modules_1_1_oculus_touch_1_1_hover_input_oculus_touch.html)
  component to the **OVRCameraRig** prefab's root object.
 1. Define the `HOVER_INPUT_OCULUSTOUCH` symbol.
 
