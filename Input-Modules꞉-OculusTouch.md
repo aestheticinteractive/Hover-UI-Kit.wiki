@@ -1,7 +1,3 @@
-### [2016-12-16] The "Oculus Touch" input module will be included in the _next_ Hover UI Kit release. If you need it immediately, it is currently present in the `master` branch. See [issue #52](../issues/52) for the latest status.
-
----
-
 This module converts various positions on the Oculus Touch controllers into cursors. The module's main component provides several per-cursor properties to configure positional offsets, the ability to follow "avatar" (OvrAvatar) transforms, and options for trigger/size input sources.
 
 ### Cursors
