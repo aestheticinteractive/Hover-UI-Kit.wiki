@@ -1,7 +1,3 @@
-### [2016-12-16] New per-cursor settings in the "Vive" input module will be included in the _next_ Hover UI Kit release. If you need these immediately, they are currently present in the `master` branch. 
-
----
-
 This module converts various positions on the Vive controllers into cursors. The module's main component provides properties to configure the local offsets (relative to the controller) that determine the cursor positions.
 
 ### Cursors
