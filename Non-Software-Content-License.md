@@ -1,3 +1,0 @@
-The GitHub project for Hover UI Kit contains wiki pages, documentation, artwork, graphics, illustrations, bug tickets, issue descriptions, issue comments, and other content created by Aesthetic Interactive (called "Non-Software Content"). Non-Software Content is _not_ provided with an open-source license, and is contained outside of the project's main source repository. The project's Non-Software Content is copyrighted by Aesthetic Interactive, and it may not be copied or reproduced without written permission from Aesthetic Interactive.
-
-_Note: forking a GitHub project does not automatically copy the Non-Software Content, it only copies the project's main source repository. For example, the wiki pages and issues are not copied to the forked version._
