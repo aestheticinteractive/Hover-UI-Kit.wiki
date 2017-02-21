@@ -42,4 +42,4 @@
 
 - [Showcase](Showcase)
 - [News & Feedback](News-And-Feedback)
-- [Wiki/Content License](Wiki-Content-License)
+- [Non-Software Content License](Non-Software-Content-License)
