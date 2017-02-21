@@ -42,4 +42,3 @@
 
 - [Showcase](Showcase)
 - [News & Feedback](News-And-Feedback)
-- [Non-Software Content License](Non-Software-Content-License)
