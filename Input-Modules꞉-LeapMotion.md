@@ -8,11 +8,11 @@ This animation shows all the available cursors enabled simultaneously. A more co
 
 ### SDK
 
-This input module is compatible with the [Leap Motion (Orion/v3+)](https://developer.leapmotion.com/get-started) SDK.
+This input module is compatible with the [Leap Motion Core Assets v4.4.0+](https://developer.leapmotion.com/unity) SDK, with legacy support for Core Assets v3 through v4.3.4.
 
 ### Scene 
 
-The input module scene is named **HoverInputModule-LeapMotion**, located in the `/Assets/Hover/InputModules/LeapMotion/Scenes` folder.
+The input module scene is named **HoverInputModule-LeapMotion**, located in the `/Assets/Hover/InputModules/LeapMotion/Scenes` folder. An alternative scene with support for legacy Core Assets versions (with the "LMHeadMountedRig" prefab) is named **HoverInputModule-LeapMotion-Pre-4-4-0**, located in the same folder. 
 
 ### Installation
 
