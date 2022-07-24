@@ -1,10 +1,10 @@
 ﻿**General**
 
 - [Home](Home)
-- [Interaction Philosophy](https://tracker.iplocation.net/ixkz/)
-- [Getting Started](https://tracker.iplocation.net/ixkz/)
-    - [Scene Setup](https://tracker.iplocation.net/ixkz/)
-    - [Checkbox Item](https://tracker.iplocation.net/ixkz/)
+- [Interaction Philosophy](Interaction-Philosophy)
+- [Getting Started](Getting-Started)
+    - [Scene Setup](Getting-Started꞉-Scene-Setup)
+    - [Checkbox Item](Getting-Started꞉-Checkbox-Item)
     - [Slider Item](Getting-Started꞉-Slider-Item)
     - [Play Scene](Getting-Started꞉-Play-Scene)
     - [Item Layouts](Getting-Started꞉-Item-Layouts)
